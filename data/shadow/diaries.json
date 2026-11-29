@@ -1,6 +1,154 @@
 {
   "days": [
     {
+      "day": "2026-11-29",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 13.3,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "EVAA": -12.5,
+            "AKE": -12.5,
+            "SNDK": -12.5,
+            "CYS": -12.5,
+            "ENA": -12.5,
+            "BEAT": -12.5,
+            "ZEC": -12.5,
+            "WLD": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 3.16,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -12.0,
+            "ETH": -7.0,
+            "BNB": -4.0
+          },
+          "reason": "三筆空倉續抱，僅小幅加碼BTC與ETH；跌幅已深，保留77%現金防反彈。",
+          "outcome": 0.24,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -15.0,
+            "ETH": -10.0,
+            "WLD": -5.0,
+            "ENA": -5.0,
+            "CYS": -5.0
+          },
+          "reason": "整體市場維持明確空頭格局，續抱 BTC、ETH 主力幣與弱勢山寨（WLD、ENA、CYS）空單，總曝險控管於 40%。",
+          "outcome": 1.06,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": 10.0,
+            "SOL": -8.1,
+            "QNT": 8.1,
+            "ETH": -8.0,
+            "NVDA": -6.1,
+            "IRYS": 5.5,
+            "TAO": -5.1,
+            "NEAR": -5.0,
+            "DOGE": -4.2,
+            "UNI": -4.1,
+            "XRP": -3.1,
+            "LINK": 3.0,
+            "BNB": -3.0,
+            "AVAX": -2.9,
+            "BZ": 2.1,
+            "CL": 2.1,
+            "MMT": -2.0,
+            "1000PEPE": -1.9,
+            "MOVR": 1.9,
+            "MU": -1.1,
+            "EVAA": -1.0,
+            "INTC": -1.0,
+            "HYPE": -1.0,
+            "ZEC": -1.0,
+            "WLD": -1.0,
+            "ENA": -1.0,
+            "BEAT": -1.0,
+            "CYS": -0.9
+          },
+          "reason": "持倉均與規則訊號對齐。近5日波動(-1.32%最大損失),保持現倉位降低波動風險。多數短線空頭訊號強勢,但曝險已接近上限95%,維持原配置避免過度槓桿。現金5%作為緩衝。",
+          "outcome": -1.13,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "BTC": -11.6,
+            "SOL": -4.9
+          },
+          "reason": "維持現有BTC、SOL空倉；近30日走弱，但波動與資金費風險高，保留現金。",
+          "outcome": 0.25,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "BNB": -5.0,
+            "DOGE": -3.0,
+            "ZEC": -3.0,
+            "QNT": 3.0,
+            "LINK": 3.0,
+            "NVDA": 2.0,
+            "SOL": 2.0,
+            "MOVR": 2.0,
+            "BZ": 1.0,
+            "CL": 1.0,
+            "ENA": -3.0,
+            "BEAT": -3.0,
+            "HYPE": -2.0,
+            "XAU": -2.0
+          },
+          "reason": "持現有多頭(SOL/QNT/LINK抗跌穩),主做空主流弱勢幣(BTC/ETH/BNB),加入低波動做空ENA/BEAT/HYPE分散擁擠風險,總曝險45%留62%現金防守,近期虧損需控暴。",
+          "outcome": -0.08,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -1.24,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "EVAA": 10.0,
+            "AKE": 10.0,
+            "SNDK": 10.0,
+            "CYS": 10.0,
+            "ENA": 10.0,
+            "BEAT": 10.0,
+            "ZEC": 10.0,
+            "WLD": 10.0,
+            "IRYS": 10.0,
+            "NVDA": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -4.15,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-11-28",
       "next_day": null,
       "crowding": {
@@ -20614,5 +20762,5 @@
       }
     }
   ],
-  "total_days": 129
+  "total_days": 130
 }
