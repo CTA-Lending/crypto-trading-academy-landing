@@ -1,6 +1,31 @@
 {
- "days": 90,
+ "days": 91,
  "records": [
+  {
+   "asOf": "2026-11-29",
+   "changeD1": -4.6,
+   "changeD14": 1.5,
+   "changeD30": -9.1,
+   "changeD7": 4.8,
+   "dataOk": true,
+   "eventDefVersion": "event-definition-v1.0",
+   "generatedAtUtc": "2026-11-30T01:34:46Z",
+   "layers": {
+    "B": 49.6,
+    "L": 9.3,
+    "R": 54.2,
+    "S": 34.6,
+    "V": 44.0
+   },
+   "revision": 1,
+   "score": 37.9,
+   "scoreVersion": "score-v1.0",
+   "stageCode": "rotation",
+   "stageDesc": "一部分幣種開始轉強，整體仍由比特幣主導",
+   "stageName": "輪動初期",
+   "universeCount": 370,
+   "universeVersion": "universe-v1.1"
+  },
   {
    "asOf": "2026-11-28",
    "changeD1": -3.7,
@@ -2277,5 +2302,5 @@
    "universeVersion": "universe-v1.1"
   }
  ],
- "records_total": 91
+ "records_total": 92
 }

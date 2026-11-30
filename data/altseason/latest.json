@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-11-28 這一天，比特幣以外那些幣（總共納入 372 種）的市場溫度是 42.5 分，滿分 100，狀態算是「升溫中」——也就是說，漲得比比特幣好的幣明顯變多了，但還沒超過一半。從時間來看，這個溫度比 30 天前高了 7.1 分，比 7 天前高了 5.7 分。\n\n拆開五個面向看，真的成交的買單那部分（現貨訂單流）有 57.1 分，資金輪動 53.8 分、市場廣度 51.9 分，都在中間偏上一點；波動與結構 46.9 分，略低於中間。最弱的是流動性，只有 8.5 分，意思是市場一天的成交金額和可以拿來買幣的美元代幣，狀況相當不足。"
+  "text": "2026-11-29 這一天，比特幣以外那些幣的整體熱度是 37.9 分（滿分 100），算是偏冷的狀態，被歸類在「輪動初期」——也就是一小部分幣開始變得有活力，但整個市場的主角還是比特幣。拆開來看，五個面向裡「資金輪動」54.2 和「市場廣度」49.6 相對穩，「波動與結構」44.0 和「現貨訂單流」34.6 偏弱，而「流動性」只有 9.3，意思是整個市場一天下來成交的金額和能用來買幣的美元代幣都很少。跟一個月前比，分數掉了 9.1 分，但最近七天回升了 4.8 分。以上是把 370 種幣一起納入計算的結果。"
  },
- "asOf": "2026-11-28",
- "changeD1": -3.7,
- "changeD14": 12.9,
- "changeD30": 7.1,
- "changeD7": 5.7,
- "dataAsOfUtc": "2026-11-29T01:34:44Z",
+ "asOf": "2026-11-29",
+ "changeD1": -4.6,
+ "changeD14": 1.5,
+ "changeD30": -9.1,
+ "changeD7": 4.8,
+ "dataAsOfUtc": "2026-11-30T01:34:46Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 90,
+ "forwardLogDays": 91,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 91,
+ "forwardLogRecords": 92,
  "layers": {
-  "B": 51.9,
-  "L": 8.5,
-  "R": 53.8,
-  "S": 57.1,
-  "V": 46.9
+  "B": 49.6,
+  "L": 9.3,
+  "R": 54.2,
+  "S": 34.6,
+  "V": 44.0
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 8.5
+   "score": 9.3
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 53.8
+   "score": 54.2
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 51.9
+   "score": 49.6
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 57.1
+   "score": 34.6
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 46.9
+   "score": 44.0
   }
  ],
- "publishedAtUtc": "2026-11-29T06:00:17Z",
+ "publishedAtUtc": "2026-11-30T06:00:37Z",
  "revision": 1,
- "score": 42.5,
+ "score": 37.9,
  "scoreVersion": "score-v1.0",
- "stageCode": "heating",
- "stageDesc": "跑贏比例明顯上升，但尚未過半",
- "stageName": "升溫中",
- "universeCount": 372,
+ "stageCode": "rotation",
+ "stageDesc": "一部分幣種開始轉強，整體仍由比特幣主導",
+ "stageName": "輪動初期",
+ "universeCount": 370,
  "universeVersion": "universe-v1.1"
 }
