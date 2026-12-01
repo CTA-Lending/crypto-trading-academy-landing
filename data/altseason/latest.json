@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-11-29 這一天，比特幣以外那些幣的整體熱度是 37.9 分（滿分 100），算是偏冷的狀態，被歸類在「輪動初期」——也就是一小部分幣開始變得有活力，但整個市場的主角還是比特幣。拆開來看，五個面向裡「資金輪動」54.2 和「市場廣度」49.6 相對穩，「波動與結構」44.0 和「現貨訂單流」34.6 偏弱，而「流動性」只有 9.3，意思是整個市場一天下來成交的金額和能用來買幣的美元代幣都很少。跟一個月前比，分數掉了 9.1 分，但最近七天回升了 4.8 分。以上是把 370 種幣一起納入計算的結果。"
+  "text": "2026-11-30 這一天，比特幣以外那些幣的市場溫度是 41.9 分（滿分 100），狀態算是「升溫中」——跑贏比特幣的幣明顯變多了，但還沒超過一半。往前比，30 天只多了 0.2 分，可是最近 7 天多了 3.3 分，熱度集中在這一週。\n\n拆成五個面向看，市場廣度 55.2、波動與結構 59.1、資金輪動 53.2 都站在中間偏上；但流動性只有 16.8，現貨訂單流 31.2，也就是整個市場一天成交的錢和真正成交的買單都偏少。這次一共把 371 種幣算進來。"
  },
- "asOf": "2026-11-29",
- "changeD1": -4.6,
- "changeD14": 1.5,
- "changeD30": -9.1,
- "changeD7": 4.8,
- "dataAsOfUtc": "2026-11-30T01:34:46Z",
+ "asOf": "2026-11-30",
+ "changeD1": 4.0,
+ "changeD14": 14.4,
+ "changeD30": 0.2,
+ "changeD7": 3.3,
+ "dataAsOfUtc": "2026-12-01T01:34:10Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 91,
+ "forwardLogDays": 92,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 92,
+ "forwardLogRecords": 93,
  "layers": {
-  "B": 49.6,
-  "L": 9.3,
-  "R": 54.2,
-  "S": 34.6,
-  "V": 44.0
+  "B": 55.2,
+  "L": 16.8,
+  "R": 53.2,
+  "S": 31.2,
+  "V": 59.1
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 9.3
+   "score": 16.8
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 54.2
+   "score": 53.2
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 49.6
+   "score": 55.2
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 34.6
+   "score": 31.2
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 44.0
+   "score": 59.1
   }
  ],
- "publishedAtUtc": "2026-11-30T06:00:37Z",
+ "publishedAtUtc": "2026-12-01T06:00:12Z",
  "revision": 1,
- "score": 37.9,
+ "score": 41.9,
  "scoreVersion": "score-v1.0",
- "stageCode": "rotation",
- "stageDesc": "一部分幣種開始轉強，整體仍由比特幣主導",
- "stageName": "輪動初期",
- "universeCount": 370,
+ "stageCode": "heating",
+ "stageDesc": "跑贏比例明顯上升，但尚未過半",
+ "stageName": "升溫中",
+ "universeCount": 371,
  "universeVersion": "universe-v1.1"
 }

@@ -1,6 +1,31 @@
 {
- "days": 91,
+ "days": 92,
  "records": [
+  {
+   "asOf": "2026-11-30",
+   "changeD1": 4.0,
+   "changeD14": 14.4,
+   "changeD30": 0.2,
+   "changeD7": 3.3,
+   "dataOk": true,
+   "eventDefVersion": "event-definition-v1.0",
+   "generatedAtUtc": "2026-12-01T01:34:10Z",
+   "layers": {
+    "B": 55.2,
+    "L": 16.8,
+    "R": 53.2,
+    "S": 31.2,
+    "V": 59.1
+   },
+   "revision": 1,
+   "score": 41.9,
+   "scoreVersion": "score-v1.0",
+   "stageCode": "heating",
+   "stageDesc": "跑贏比例明顯上升，但尚未過半",
+   "stageName": "升溫中",
+   "universeCount": 371,
+   "universeVersion": "universe-v1.1"
+  },
   {
    "asOf": "2026-11-29",
    "changeD1": -4.6,
@@ -2302,5 +2327,5 @@
    "universeVersion": "universe-v1.1"
   }
  ],
- "records_total": 92
+ "records_total": 93
 }
