@@ -1,6 +1,153 @@
 {
   "days": [
     {
+      "day": "2026-12-02",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 13.9,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "EVAA": 12.5,
+            "FIGHT": 12.5,
+            "SNDK": -12.5,
+            "AKE": -12.5,
+            "CYS": -12.5,
+            "ENA": -12.5,
+            "BEAT": -12.5,
+            "WLD": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -2.15,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -14.0,
+            "ETH": -8.0,
+            "BNB": -5.0
+          },
+          "reason": "續抱並小幅加碼現有空單；趨勢偏空，但已大跌，保留73%現金防反彈。",
+          "outcome": -0.13,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -15.0,
+            "ETH": -10.0,
+            "CYS": -5.0,
+            "ENA": -5.0,
+            "WLD": -5.0
+          },
+          "reason": "加密市場整體維持空頭格局，主幣BTC/ETH與弱勢小幣空單訊號明確，續抱40%空頭部位。",
+          "outcome": -0.2,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": 10.0,
+            "SOL": 8.0,
+            "QNT": 7.2,
+            "ETH": -6.0,
+            "NVDA": -5.2,
+            "IRYS": 5.1,
+            "SNDK": -4.1,
+            "NEAR": -4.0,
+            "TAO": -4.0,
+            "EVAA": -3.6,
+            "AKE": -3.1,
+            "UNI": -3.0,
+            "DOGE": -3.0,
+            "MU": -2.1,
+            "CYS": -2.1,
+            "BNB": -2.0,
+            "ENA": -2.0,
+            "XRP": -2.0,
+            "XAU": -2.0,
+            "BEAT": -2.0,
+            "AVAX": -2.0,
+            "ZEC": 2.0,
+            "LINK": 1.9,
+            "CL": 1.6,
+            "BZ": 1.6,
+            "QQQ": -1.5,
+            "HYPE": -1.5,
+            "WLD": -1.5
+          },
+          "reason": "近4日跌幅累計-7.86%,高波動環境。維持現倉結構避免過度交易;現金6%作緩衝。做空EVAA、AKE極端短期漲幅後回跌,做多LINK、ZEC支撑強。總曝險94%合規。",
+          "outcome": 0.12,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "BTC": -10.0
+          },
+          "reason": "保留BTC 10%空單，平掉波動較高的SOL 3%空單；其餘持現金，防範反彈及資金費。",
+          "outcome": -0.04,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -3.0,
+            "ETH": -2.5,
+            "BNB": -2.0,
+            "XAU": -2.0,
+            "DOGE": -1.5,
+            "ENA": -1.5,
+            "BEAT": -1.0,
+            "ZEC": 3.0,
+            "QNT": 2.5,
+            "LINK": 2.5,
+            "SOL": 2.0,
+            "NVDA": 1.5,
+            "IRYS": 1.5,
+            "CL": 1.0,
+            "BZ": 1.0,
+            "XAG": 1.0
+          },
+          "reason": "虧損累積14.31%,減碼空頭(BTC/ETH/BNB)降暴險,多頭堅守基本盤。現金保留70%備戰,對沖擁擠風險。認賠止損機制優先於追單。",
+          "outcome": 0.03,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.31,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "EVAA": 10.0,
+            "FIGHT": 10.0,
+            "SNDK": 10.0,
+            "AKE": 10.0,
+            "CYS": 10.0,
+            "ENA": 10.0,
+            "BEAT": 10.0,
+            "WLD": 10.0,
+            "UNI": 10.0,
+            "ZEC": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -0.1,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-01",
       "next_day": null,
       "crowding": {
@@ -21045,5 +21192,5 @@
       }
     }
   ],
-  "total_days": 132
+  "total_days": 133
 }
