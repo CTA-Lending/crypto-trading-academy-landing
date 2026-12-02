@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-11-30 這一天，比特幣以外那些幣的市場溫度是 41.9 分（滿分 100），狀態算是「升溫中」——跑贏比特幣的幣明顯變多了，但還沒超過一半。往前比，30 天只多了 0.2 分，可是最近 7 天多了 3.3 分，熱度集中在這一週。\n\n拆成五個面向看，市場廣度 55.2、波動與結構 59.1、資金輪動 53.2 都站在中間偏上；但流動性只有 16.8，現貨訂單流 31.2，也就是整個市場一天成交的錢和真正成交的買單都偏少。這次一共把 371 種幣算進來。"
+  "text": "2026-12-01 這一天，比特幣以外那些幣（俗稱山寨幣）的市場溫度是 44.6 分，滿分 100，狀態算是「升溫中」——意思是漲得比比特幣好的幣明顯變多了，但還沒超過一半。從變化看，7 日淨變化 14.3 分、30 日淨變化 10.9 分，都是往上走的。\n\n細看五個面向，市場廣度 60.8 分和資金輪動 54.0 分表現比較好，代表不少幣相對比特幣轉強；波動與結構 46.4 分、現貨訂單流 43.2 分屬中間，而流動性只有 19.4 分，也就是全市場的成交金額和能拿來買幣的美元代幣偏少。這些數字是把 372 種幣一起納進來算出來的。"
  },
- "asOf": "2026-11-30",
- "changeD1": 4.0,
- "changeD14": 14.4,
- "changeD30": 0.2,
- "changeD7": 3.3,
- "dataAsOfUtc": "2026-12-01T01:34:10Z",
+ "asOf": "2026-12-01",
+ "changeD1": 2.8,
+ "changeD14": 8.4,
+ "changeD30": 10.9,
+ "changeD7": 14.3,
+ "dataAsOfUtc": "2026-12-02T01:36:35Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 92,
+ "forwardLogDays": 93,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 93,
+ "forwardLogRecords": 94,
  "layers": {
-  "B": 55.2,
-  "L": 16.8,
-  "R": 53.2,
-  "S": 31.2,
-  "V": 59.1
+  "B": 60.8,
+  "L": 19.4,
+  "R": 54.0,
+  "S": 43.2,
+  "V": 46.4
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 16.8
+   "score": 19.4
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 53.2
+   "score": 54.0
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 55.2
+   "score": 60.8
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 31.2
+   "score": 43.2
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 59.1
+   "score": 46.4
   }
  ],
- "publishedAtUtc": "2026-12-01T06:00:12Z",
+ "publishedAtUtc": "2026-12-02T06:00:12Z",
  "revision": 1,
- "score": 41.9,
+ "score": 44.6,
  "scoreVersion": "score-v1.0",
  "stageCode": "heating",
  "stageDesc": "跑贏比例明顯上升，但尚未過半",
  "stageName": "升溫中",
- "universeCount": 371,
+ "universeCount": 372,
  "universeVersion": "universe-v1.1"
 }
