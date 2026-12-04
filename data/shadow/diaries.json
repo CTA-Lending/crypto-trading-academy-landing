@@ -1,6 +1,159 @@
 {
   "days": [
     {
+      "day": "2026-12-04",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 11.0,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "EVAA": -12.5,
+            "FIGHT": 12.5,
+            "SNDK": 12.5,
+            "AKE": -12.5,
+            "CYS": -12.5,
+            "ENA": -12.5,
+            "BEAT": -12.5,
+            "IRYS": 12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -4.63,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -12.0,
+            "ETH": -8.0,
+            "BNB": -5.0,
+            "QQQ": 6.0,
+            "SOL": -4.0
+          },
+          "reason": "續抱BTC、ETH、BNB空單及QQQ多單，小幅加空SOL；保留65%現金防反彈。",
+          "outcome": 2.0,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -13.0,
+            "ETH": -10.0,
+            "WLD": -5.0,
+            "ENA": -5.0,
+            "CYS": -4.0
+          },
+          "reason": "整體市場維持空頭格局，現有空單表現穩定，繼續持有 BTC, ETH, WLD, ENA, CYS 空單並控制曝險。",
+          "outcome": 2.44,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": 6.0,
+            "SOL": 5.0,
+            "QNT": 4.5,
+            "ETH": -4.0,
+            "SNDK": -3.5,
+            "NVDA": -3.0,
+            "NEAR": 3.5,
+            "IRYS": 3.0,
+            "TAO": -3.0,
+            "EVAA": -3.0,
+            "DOGE": -2.0,
+            "UNI": -2.0,
+            "AKE": -2.0,
+            "ZEC": 2.0,
+            "MU": 2.0,
+            "XAG": 1.5,
+            "XAU": -1.5,
+            "FIGHT": 1.5,
+            "AVAX": -1.5,
+            "BEAT": -1.5,
+            "LINK": -1.5,
+            "BZ": 1.5,
+            "ENA": -1.5,
+            "CL": 1.0,
+            "BNB": -1.0,
+            "XRP": -1.0,
+            "CYS": -1.0,
+            "HYPE": -1.0,
+            "QQQ": 1.0,
+            "WLD": -0.5
+          },
+          "reason": "減碼虧損 BTC/SOL/NVDA,反手 EVAA/TAO 順空,增持 NEAR/SNDK 多單,降低總曝險至 78%應對連跌。保留高波動敞口,現金預留應急。",
+          "outcome": -2.49,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "BTC": -9.0
+          },
+          "reason": "BTC近30日跌31.8%，保留現有約9%空單；其餘持現金，防範反彈與空單資金費。",
+          "outcome": 1.01,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "SOL": -5.0,
+            "BNB": -4.0,
+            "DOGE": -3.0,
+            "LINK": -2.0,
+            "XAU": -2.0,
+            "ENA": -2.0,
+            "ZEC": 6.0,
+            "QNT": 5.0,
+            "NVDA": 4.0,
+            "QQQ": 4.0,
+            "CL": 3.0,
+            "BZ": 3.0,
+            "MU": 2.0,
+            "NEAR": 2.0,
+            "XAG": 2.0,
+            "IRYS": 1.0
+          },
+          "reason": "持久策略:降低現有做空曝險(BTC/ETH/SOL超買風險),轉向質量多頭(ZEC/QNT/NVDA)。保留現金30%應對波動。認錯LINK做多轉空。總曝險53%,符合分散要求。",
+          "outcome": 1.28,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -10.15,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "EVAA": 10.0,
+            "FIGHT": 10.0,
+            "SNDK": 10.0,
+            "AKE": 10.0,
+            "CYS": 10.0,
+            "ENA": 10.0,
+            "BEAT": 10.0,
+            "IRYS": 10.0,
+            "WLD": 10.0,
+            "UNI": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -3.6,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-03",
       "next_day": null,
       "crowding": {
@@ -21340,5 +21493,5 @@
       }
     }
   ],
-  "total_days": 134
+  "total_days": 135
 }
