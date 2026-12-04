@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-12-02 這一天，比特幣以外那些幣（俗稱山寨幣）的整體氣氛打出 42.1 分，狀態是「升溫中」——比較有活力的幣變多了，但數量還沒過半；跟一個月前比多了 7.5 分，跟一週前比多了 2.7 分。拆開來看，資金輪動 55.0 和市場廣度 55.0 都在中間偏上，波動與結構 65.4 最高，表示各種幣走勢比較不像綁在一起、各走各的。比較弱的是流動性 12.8，也就是整個市場一天成交的錢不算多、能拿來買幣的美元代幣也沒增加多少；現貨訂單流 31.2 也偏低，真正成交的買單比例不高。這些數字是把 371 種幣一起算出來的結果。"
+  "text": "2026-12-03 這一天，比特幣以外那些幣（俗稱山寨幣）的整體熱度是 46.8 分（滿分 100），狀態算是「升溫中」——比比特幣漲得更好的幣明顯變多了，但還沒超過一半。從細項來看，市場廣度 60.4 和資金輪動 57.9 都還不錯，表示有相當一部分幣表現比比特幣強；但流動性只有 30.3，代表整個市場一天下來成交的錢不算多，能拿來買幣的美元代幣也偏少，現貨訂單流 42.6 和波動與結構 37.1 同樣偏低。\n\n這些數字是從 372 種幣算出來的，和一個月前相比上升 9.4 分，和一週前相比上升 10.1 分。"
  },
- "asOf": "2026-12-02",
- "changeD1": -2.6,
- "changeD14": 10.8,
- "changeD30": 7.5,
- "changeD7": 2.7,
- "dataAsOfUtc": "2026-12-03T01:35:54Z",
+ "asOf": "2026-12-03",
+ "changeD1": 4.7,
+ "changeD14": 14.1,
+ "changeD30": 9.4,
+ "changeD7": 10.1,
+ "dataAsOfUtc": "2026-12-04T01:32:59Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 94,
+ "forwardLogDays": 95,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 95,
+ "forwardLogRecords": 96,
  "layers": {
-  "B": 55.0,
-  "L": 12.8,
-  "R": 55.0,
-  "S": 31.2,
-  "V": 65.4
+  "B": 60.4,
+  "L": 30.3,
+  "R": 57.9,
+  "S": 42.6,
+  "V": 37.1
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 12.8
+   "score": 30.3
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 55.0
+   "score": 57.9
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 55.0
+   "score": 60.4
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 31.2
+   "score": 42.6
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 65.4
+   "score": 37.1
   }
  ],
- "publishedAtUtc": "2026-12-03T06:00:13Z",
+ "publishedAtUtc": "2026-12-04T06:00:13Z",
  "revision": 1,
- "score": 42.1,
+ "score": 46.8,
  "scoreVersion": "score-v1.0",
  "stageCode": "heating",
  "stageDesc": "跑贏比例明顯上升，但尚未過半",
  "stageName": "升溫中",
- "universeCount": 371,
+ "universeCount": 372,
  "universeVersion": "universe-v1.1"
 }
