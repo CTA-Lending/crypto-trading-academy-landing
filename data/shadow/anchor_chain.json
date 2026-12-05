@@ -3925,5 +3925,36 @@
       "learning_data.json": "94b266ff8f8ef15d"
     },
     "hash": "cb53fced4a9c4537c2f697bac56da4cb801b81ee25d4add1fe8ae75f49642a77"
+  },
+  {
+    "seq": 151,
+    "utc": "2026-12-05T00:36:59Z",
+    "prev": "cb53fced4a9c4537c2f697bac56da4cb801b81ee25d4add1fe8ae75f49642a77",
+    "days_recorded": 136,
+    "ledger_head": "c14a82616b7841d97a29c9e8acafb355b6ee32ec58c2322f07f41e37d07f1eba",
+    "protocol_sha256": "1b953e4d9e218ef06a14a5c457a8e377ab91c9e0d0b0448e8ce0be99e7757dad",
+    "tree_root": "b1af92a8f5bc9975948b1f91be8c904cba2adaf74048c391c0717af4cc8ba37e",
+    "code": {
+      "shadow/multi.py": "f33f08b77595326d",
+      "shadow/universe.py": "81add45f61427888",
+      "shadow/forward_multi.py": "827893e3409ca9da",
+      "shadow/stats.py": "a4e154de4c5ef551",
+      "shadow/anchor.py": "ac994d7612b27ac3",
+      "core/key_level_engine.py": "a65db9d01fe36e56",
+      "core/forward_v12_adapter.py": "ff00323c777c84d8",
+      "sliceb/llm_router.py": "9c398895abaac652"
+    },
+    "published": {
+      "dashboard_data.json": "19f5818e7391c322",
+      "CHANGELOG.md": "dbc0e1bfad745524",
+      "diaries.json": "9915ce9867c7c9d6",
+      "push_receipts.json": "bedc260b3baf8588",
+      "PROTOCOL.md": "603a62467f936a39",
+      "anchor.json": "27243e02627fe5d2",
+      "verify_chain.py": "69d50d2b7804b2c6",
+      "PROTOCOL_LEARNING.md": "5cab5eb17b5611e9",
+      "learning_data.json": "7e42017fa6003199"
+    },
+    "hash": "01642ec134b3df28ce863baf82c049e6b9b183bee336217d045d2a4e81301613"
   }
 ]
