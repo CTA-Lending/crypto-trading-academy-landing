@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_utc": "2026-12-04T01:07:15Z",
-  "data_date": "2026-12-04",
+  "generated_utc": "2026-12-05T01:06:59Z",
+  "data_date": "2026-12-05",
   "d1": "2026-10-02",
-  "day_index": 64,
+  "day_index": 65,
   "phase": "處理期",
   "aa_days": 7,
   "final_day": 365,
@@ -24,8 +24,8 @@
   },
   "ledger": {
    "ok": true,
-   "n": 136,
-   "head": "3d291c1c8822ab8f"
+   "n": 137,
+   "head": "7f98c2c0ba097aa9"
   },
   "infra_skip_today": false,
   "first_on_odd": "notes",
@@ -37,14 +37,14 @@
    "family": "gpt",
    "arm": "notes",
    "model": "gpt-6-sol",
-   "equity": 10066.177621713672,
-   "total_pct": 0.66,
+   "equity": 10446.432101120387,
+   "total_pct": 4.46,
    "mdd_pct": 7.27,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": 2.95,
+    "total_pct": 6.84,
     "mdd_pct": 4.12,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -366,6 +366,11 @@
      "2026-12-04",
      64,
      10066.177621713672
+    ],
+    [
+     "2026-12-05",
+     65,
+     10446.432101120387
     ]
    ],
    "violations": {
@@ -374,19 +379,19 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 35.0,
-    "net_pct": -23.0
+    "gross_pct": 29.0,
+    "net_pct": -29.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
-     "BTC": -12.0,
+     "BTC": -11.0,
      "ETH": -7.0,
-     "XAU": -5.0,
-     "SOL": -5.0,
-     "QQQ": 6.0
+     "SOL": -4.0,
+     "XAU": -4.0,
+     "QQQ": -3.0
     },
-    "reason": "續抱BTC、ETH、XAU空單，平掉BNB；小幅空SOL、多QQQ，保留現金控制風險。",
+    "reason": "小幅加碼BTC、ETH空單，續抱SOL、略減XAU空單；QQQ多單反手小空，保留71%現金防反彈。",
     "adopted": true,
     "counterfactual_alloc": null
    },
@@ -407,14 +412,14 @@
    "family": "gpt",
    "arm": "plain",
    "model": "gpt-6-sol",
-   "equity": 9990.846961389369,
-   "total_pct": -0.09,
+   "equity": 10215.81143277239,
+   "total_pct": 2.16,
    "mdd_pct": 7.64,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": 2.62,
+    "total_pct": 4.93,
     "mdd_pct": 4.27,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -736,6 +741,11 @@
      "2026-12-04",
      64,
      9990.846961389369
+    ],
+    [
+     "2026-12-05",
+     65,
+     10215.81143277239
     ]
    ],
    "violations": {
@@ -744,17 +754,17 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 20.0,
-    "net_pct": -10.0
+    "gross_pct": 17.0,
+    "net_pct": -17.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
-     "BTC": -10.0,
-     "ETH": -5.0,
-     "QQQ": 5.0
+     "BTC": -8.0,
+     "ETH": -4.0,
+     "QQQ": -5.0
     },
-    "reason": "續抱並小幅調整BTC、ETH空倉；平掉非候選BNB，少量配置QQQ，保留80%現金。",
+    "reason": "續抱BTC、ETH小額空單；QQQ訊號轉空，平多並小幅反手。近期跌幅大，維持低曝險防反彈。",
     "adopted": true
    }
   },
@@ -762,14 +772,14 @@
    "family": "gemini",
    "arm": "notes",
    "model": "gemini-3.5-flash",
-   "equity": 9193.227827850462,
-   "total_pct": -8.07,
+   "equity": 9806.502390292342,
+   "total_pct": -1.93,
    "mdd_pct": 19.74,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": -7.7,
+    "total_pct": -1.55,
     "mdd_pct": 19.24,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -1091,6 +1101,11 @@
      "2026-12-04",
      64,
      9193.227827850462
+    ],
+    [
+     "2026-12-05",
+     65,
+     9806.502390292342
     ]
    ],
    "violations": {
@@ -1099,25 +1114,26 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 35.0,
-    "net_pct": -35.0
+    "gross_pct": 25.0,
+    "net_pct": -25.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
-     "BTC": -20.0,
-     "DOGE": -15.0
+     "BTC": -15.0,
+     "DOGE": -10.0
     },
-    "reason": "整體市場仍偏空，現有 BTC 與 DOGE 空單表現平穩，續抱低曝險避險部位。",
+    "reason": "整體市場維持空頭趨勢，續抱 BTC 與 DOGE 空單避險，總曝險控制於 25% 以降波動風險。",
     "adopted": true,
     "counterfactual_alloc": {
      "notes": {
-      "BTC": -22.0,
-      "DOGE": -15.0
+      "BTC": -15.0,
+      "DOGE": -10.0
      },
      "plain": {
-      "BTC": -22.0,
-      "DOGE": -15.0
+      "BTC": -20.0,
+      "DOGE": -15.0,
+      "ETH": -10.0
      }
     }
    },
@@ -1259,14 +1275,14 @@
    "family": "gemini",
    "arm": "plain",
    "model": "gemini-3.5-flash",
-   "equity": 10333.994347564087,
-   "total_pct": 3.34,
+   "equity": 10919.41246378403,
+   "total_pct": 9.19,
    "mdd_pct": 11.2,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": 1.98,
+    "total_pct": 7.76,
     "mdd_pct": 9.34,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -1588,6 +1604,11 @@
      "2026-12-04",
      64,
      10333.994347564087
+    ],
+    [
+     "2026-12-05",
+     65,
+     10919.41246378403
     ]
    ],
    "violations": {
@@ -1596,16 +1617,16 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 35.0,
-    "net_pct": -35.0
+    "gross_pct": 30.0,
+    "net_pct": -30.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
-     "BTC": -20.0,
+     "BTC": -15.0,
      "ETH": -15.0
     },
-    "reason": "主流幣熊勢延續，BTC與ETH規則訊號皆為SHORT。維持並微幅加碼空單，總曝險控制於35%確保風控。",
+    "reason": "加密主幣仍處明確空頭趨勢，維持BTC與ETH空單續抱，控管總曝險於30%以防極端反彈。",
     "adopted": true
    }
   },
@@ -1613,14 +1634,14 @@
    "family": "claude",
    "arm": "notes",
    "model": "claude-haiku-4-5-20251001",
-   "equity": 6107.589592440162,
-   "total_pct": -38.92,
+   "equity": 6284.632642761994,
+   "total_pct": -37.15,
    "mdd_pct": 41.62,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": -39.61,
+    "total_pct": -37.86,
     "mdd_pct": 39.65,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -1942,6 +1963,11 @@
      "2026-12-04",
      64,
      6107.589592440162
+    ],
+    [
+     "2026-12-05",
+     65,
+     6284.632642761994
     ]
    ],
    "violations": {
@@ -1950,60 +1976,61 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 90.0,
-    "net_pct": 4.0
+    "gross_pct": 87.0,
+    "net_pct": -19.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
      "BTC": -12.0,
      "ETH": -10.0,
      "SOL": -8.0,
      "DOGE": -8.0,
-     "XRP": -5.0,
-     "QNT": 8.0,
+     "XRP": -6.0,
+     "QQQ": -5.0,
+     "CL": -4.0,
      "ZEC": 8.0,
+     "QNT": 8.0,
      "NVDA": 6.0,
-     "NEAR": 6.0,
-     "CL": 5.0,
-     "FIGHT": 5.0,
-     "XAG": 4.0,
-     "IRYS": 3.0,
-     "QQQ": 2.0
+     "XAG": 5.0,
+     "FIGHT": 4.0,
+     "NEAR": 3.0
     },
-    "reason": "權益跌38.86%,多頭部位過重。增加BTC/ETH空頭對沖,降多頭曝險,保留強勢QNT/ZEC/NEAR。總曝險88%,維持穩健風險控制。現金12%預留。",
+    "reason": "虧損37%,需降低淨多頭曝險。強化空頭對沖(BTC/ETH/SOL增加),保留強勢多頭(ZEC/QNT/NVDA)。減碼邊際弱幣(IRYS),保持現金24%緩衝。總曝險97%,符合規則。",
     "adopted": true,
     "counterfactual_alloc": {
      "plain": {
-      "QNT": 8.0,
-      "ZEC": 7.0,
+      "BTC": -12.0,
+      "ETH": -10.0,
+      "SOL": -8.0,
+      "DOGE": -7.0,
+      "XRP": -5.0,
+      "QQQ": -3.0,
+      "ZEC": 8.0,
+      "QNT": 7.0,
       "NVDA": 6.0,
-      "CL": 5.0,
-      "FIGHT": 4.0,
-      "IRYS": 3.0,
-      "XAG": 3.0,
-      "NEAR": 3.0,
-      "BTC": -8.0,
-      "ETH": -6.0,
-      "XRP": -2.0,
-      "DOGE": -3.0,
-      "SOL": -2.0,
-      "ENA": -3.0,
-      "WLD": -2.0
+      "FIGHT": 6.0,
+      "XAG": 5.0,
+      "MU": 4.0,
+      "CL": 4.0,
+      "NEAR": 3.0
      },
      "notes": {
       "BTC": -12.0,
       "ETH": -10.0,
       "SOL": -8.0,
-      "XRP": -5.0,
-      "DOGE": -5.0,
+      "DOGE": -8.0,
+      "XRP": -6.0,
+      "QQQ": -5.0,
+      "CL": -4.0,
+      "NEAR": -4.0,
+      "ZEC": 10.0,
       "QNT": 8.0,
-      "ZEC": 8.0,
+      "FIGHT": 6.0,
       "NVDA": 6.0,
-      "FIGHT": 5.0,
-      "CL": 4.0,
       "XAG": 4.0,
-      "NEAR": 4.0
+      "MU": 3.0,
+      "IRYS": -2.0
      }
     }
    },
@@ -2084,14 +2111,14 @@
    "family": "claude",
    "arm": "plain",
    "model": "claude-haiku-4-5-20251001",
-   "equity": 6293.055098027107,
-   "total_pct": -37.07,
+   "equity": 6682.168940556966,
+   "total_pct": -33.18,
    "mdd_pct": 41.09,
-   "days": 64,
+   "days": 65,
    "treatment": {
-    "total_pct": -36.48,
+    "total_pct": -32.56,
     "mdd_pct": 38.94,
-    "days": 57
+    "days": 58
    },
    "curve": [
     [
@@ -2413,6 +2440,11 @@
      "2026-12-04",
      64,
      6293.055098027107
+    ],
+    [
+     "2026-12-05",
+     65,
+     6682.168940556966
     ]
    ],
    "violations": {
@@ -2421,60 +2453,62 @@
     "format": 0
    },
    "exposure_latest": {
-    "gross_pct": 65.0,
-    "net_pct": -13.0
+    "gross_pct": 68.0,
+    "net_pct": -10.0
    },
    "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alloc": {
      "BTC": -8.0,
-     "ETH": -6.0,
      "SNDK": -6.0,
-     "ENA": -4.0,
-     "WLD": -3.0,
-     "AKE": -3.0,
-     "SOL": -3.0,
-     "DOGE": -2.0,
-     "XRP": -2.0,
-     "EVAA": -2.0,
-     "QNT": 5.0,
+     "ETH": -6.0,
      "ZEC": 5.0,
+     "QNT": 5.0,
      "MU": 4.0,
-     "NVDA": 3.0,
+     "ENA": -4.0,
      "CL": 3.0,
-     "NEAR": 2.0,
+     "NVDA": 3.0,
+     "SOL": -3.0,
+     "WLD": -3.0,
+     "XAG": 2.0,
      "QQQ": 2.0,
-     "XAG": 2.0
+     "AKE": -2.0,
+     "XRP": -2.0,
+     "DOGE": -2.0,
+     "NEAR": 2.0,
+     "EVAA": -1.0,
+     "FIGHT": 3.0,
+     "XAU": -2.0
     },
-    "reason": "減損虧損頭寸(BTC/SNDK/EVAA空頭反彈風險),強化負現金流對沖。做空端重點鎖定短期反彈風險(BTC/ETH/SOL),做多轉向低波動基本面(QNT/ZEC)。資金費風險下,適度降檔至65%曝險,保留現金應急。",
+    "reason": "持倉已虧33%,多空訊號混雜。加碼勝率高的多頭(FIGHT+86%距離、ZEC、QNT),減碼高波動空頭(ENA、NEAR改多)。總曝險控制在60%,保留現金應對反轉。近日微正,謹慎加倉。",
     "adopted": true
    }
   }
  },
  "refs": {
   "bench_eqw_L": {
-   "equity": 4241.437997962867,
-   "total_pct": -57.59,
-   "mdd_pct": 69.05,
-   "days": 64
+   "equity": 3041.686272626541,
+   "total_pct": -69.58,
+   "mdd_pct": 71.08,
+   "days": 65
   },
   "bench_btc_L": {
-   "equity": 6231.156418412601,
-   "total_pct": -37.69,
-   "mdd_pct": 38.98,
-   "days": 64
+   "equity": 5136.563176253953,
+   "total_pct": -48.63,
+   "mdd_pct": 49.7,
+   "days": 65
   }
  },
  "stats": {
   "primary": "same_state_counterfactual",
-  "day_index": 64,
+  "day_index": 65,
   "final_day": 365,
   "final": false,
   "conclusion_allowed": false,
-  "T": 56,
-  "mean_pct": -0.0371,
-  "days_with_notes": 56,
-  "family_days_notes_changed_alloc": 86,
+  "T": 57,
+  "mean_pct": -0.0199,
+  "days_with_notes": 57,
+  "family_days_notes_changed_alloc": 87,
   "cf_missing_family_days": 0,
   "z": null,
   "p": null,
@@ -2486,9 +2520,9 @@
    "sd_diff_pct": 1.0329
   },
   "policy": {
-   "T": 57,
-   "mean_diff_pct": -0.0841,
-   "log_wealth_ratio_avg": -0.048981,
+   "T": 58,
+   "mean_diff_pct": -0.087,
+   "log_wealth_ratio_avg": -0.051359,
    "z": null,
    "p": null,
    "ci_pct": null,
@@ -2505,10 +2539,10 @@
     "aa_days": 7,
     "aa_sd_diff_pct": 0.0605,
     "aa_cum_diff_pct": 0.416,
-    "T_treatment": 57,
-    "mean_diff_pct": 0.0055,
-    "log_wealth_ratio": 0.003248,
-    "cf_T": 56,
+    "T_treatment": 58,
+    "mean_diff_pct": 0.0317,
+    "log_wealth_ratio": 0.01806,
+    "cf_T": 57,
     "cf_mean_pct": 0.0,
     "cf_missing": 0,
     "days_with_notes": 0,
@@ -2521,13 +2555,13 @@
     "aa_days": 7,
     "aa_sd_diff_pct": 1.2782,
     "aa_cum_diff_pct": -1.7247,
-    "T_treatment": 57,
-    "mean_diff_pct": -0.1594,
-    "log_wealth_ratio": -0.099805,
-    "cf_T": 56,
-    "cf_mean_pct": -0.0644,
+    "T_treatment": 58,
+    "mean_diff_pct": -0.1394,
+    "log_wealth_ratio": -0.090329,
+    "cf_T": 57,
+    "cf_mean_pct": -0.0633,
     "cf_missing": 0,
-    "days_with_notes": 56,
+    "days_with_notes": 57,
     "p": null,
     "p_holm": null,
     "significant": null
@@ -2537,13 +2571,13 @@
     "aa_days": 7,
     "aa_sd_diff_pct": 1.3183,
     "aa_cum_diff_pct": 2.0494,
-    "T_treatment": 57,
-    "mean_diff_pct": -0.0984,
-    "log_wealth_ratio": -0.050387,
-    "cf_T": 56,
-    "cf_mean_pct": -0.047,
+    "T_treatment": 58,
+    "mean_diff_pct": -0.1534,
+    "log_wealth_ratio": -0.081808,
+    "cf_T": 57,
+    "cf_mean_pct": 0.0036,
     "cf_missing": 0,
-    "days_with_notes": 56,
+    "days_with_notes": 57,
     "p": null,
     "p_holm": null,
     "significant": null
@@ -16560,6 +16594,225 @@
     "gemini_notes",
     "claude_plain",
     "claude_notes"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "i": 65,
+   "phase": "處理期",
+   "ret": {
+    "gpt_notes": 0.03777545893750878,
+    "gpt_plain": 0.022517057087594328,
+    "gemini_notes": 0.06670938368175672,
+    "gemini_plain": 0.056649742251691615,
+    "claude_notes": 0.02898738489910513,
+    "claude_plain": 0.06183226373655093,
+    "bench_eqw_L": -0.2828643789942369,
+    "bench_btc_L": -0.17566454260788678
+   },
+   "alloc": {
+    "gpt_notes": {
+     "BTC": -11.0,
+     "ETH": -7.0,
+     "SOL": -4.0,
+     "XAU": -4.0,
+     "QQQ": -3.0
+    },
+    "gpt_plain": {
+     "BTC": -8.0,
+     "ETH": -4.0,
+     "QQQ": -5.0
+    },
+    "gemini_notes": {
+     "BTC": -15.0,
+     "DOGE": -10.0
+    },
+    "gemini_plain": {
+     "BTC": -15.0,
+     "ETH": -15.0
+    },
+    "claude_notes": {
+     "BTC": -12.0,
+     "ETH": -10.0,
+     "SOL": -8.0,
+     "DOGE": -8.0,
+     "XRP": -6.0,
+     "QQQ": -5.0,
+     "CL": -4.0,
+     "ZEC": 8.0,
+     "QNT": 8.0,
+     "NVDA": 6.0,
+     "XAG": 5.0,
+     "FIGHT": 4.0,
+     "NEAR": 3.0
+    },
+    "claude_plain": {
+     "BTC": -8.0,
+     "SNDK": -6.0,
+     "ETH": -6.0,
+     "ZEC": 5.0,
+     "QNT": 5.0,
+     "MU": 4.0,
+     "ENA": -4.0,
+     "CL": 3.0,
+     "NVDA": 3.0,
+     "SOL": -3.0,
+     "WLD": -3.0,
+     "XAG": 2.0,
+     "QQQ": 2.0,
+     "AKE": -2.0,
+     "XRP": -2.0,
+     "DOGE": -2.0,
+     "NEAR": 2.0,
+     "EVAA": -1.0,
+     "FIGHT": 3.0,
+     "XAU": -2.0
+    },
+    "bench_eqw_L": {
+     "FIGHT": 10.0,
+     "SNDK": 10.0,
+     "JCT": 10.0,
+     "AKE": 10.0,
+     "AIN": 10.0,
+     "EVAA": 10.0,
+     "ENA": 10.0,
+     "IRYS": 10.0,
+     "WLD": 10.0,
+     "XRP": 10.0
+    },
+    "bench_btc_L": {
+     "BTC": 100.0
+    }
+   },
+   "adopted": {
+    "gpt_notes": true,
+    "gpt_plain": true,
+    "gemini_notes": true,
+    "gemini_plain": true,
+    "claude_notes": true,
+    "claude_plain": true
+   },
+   "violations": {},
+   "cf_alloc": {
+    "gemini_notes": {
+     "notes": {
+      "BTC": -15.0,
+      "DOGE": -10.0
+     },
+     "plain": {
+      "BTC": -20.0,
+      "DOGE": -15.0,
+      "ETH": -10.0
+     }
+    },
+    "claude_notes": {
+     "plain": {
+      "BTC": -12.0,
+      "ETH": -10.0,
+      "SOL": -8.0,
+      "DOGE": -7.0,
+      "XRP": -5.0,
+      "QQQ": -3.0,
+      "ZEC": 8.0,
+      "QNT": 7.0,
+      "NVDA": 6.0,
+      "FIGHT": 6.0,
+      "XAG": 5.0,
+      "MU": 4.0,
+      "CL": 4.0,
+      "NEAR": 3.0
+     },
+     "notes": {
+      "BTC": -12.0,
+      "ETH": -10.0,
+      "SOL": -8.0,
+      "DOGE": -8.0,
+      "XRP": -6.0,
+      "QQQ": -5.0,
+      "CL": -4.0,
+      "NEAR": -4.0,
+      "ZEC": 10.0,
+      "QNT": 8.0,
+      "FIGHT": 6.0,
+      "NVDA": 6.0,
+      "XAG": 4.0,
+      "MU": 3.0,
+      "IRYS": -2.0
+     }
+    }
+   },
+   "cf_meta": {
+    "gemini_notes": {
+     "notes_first": true,
+     "parity_ok": true,
+     "notes": {
+      "prompt_sha": "c37e37d3ef8b42b5",
+      "ok": true,
+      "violation": null,
+      "reason": "大盤維持空頭趨勢，繼續續抱 BTC 與 DOGE 空單，總曝險維持約 25% 以控管風險並穩定避險。",
+      "latency_s": 2.5
+     },
+     "plain": {
+      "prompt_sha": "ab418f9a41bbb4cb",
+      "ok": true,
+      "violation": null,
+      "reason": "加密空頭趨勢明確，主流幣距關鍵價仍遠。維持並小幅加碼 BTC 與 DOGE 空單，順勢增持 ETH 空單。",
+      "latency_s": 3.9
+     }
+    },
+    "claude_notes": {
+     "notes_first": false,
+     "parity_ok": true,
+     "plain": {
+      "prompt_sha": "5c9f8e7b9fae0a42",
+      "ok": true,
+      "violation": null,
+      "reason": "持倉已虧37%,多空信號分歧。加強空頭(BTC/ETH/SOL主流弱勢-43%~-41%)對沖虧損;保留FIGHT/ZEC高波動多頭搏反彈。總曝險98%充分投入,但高波動環境下風險大,謹慎應對。",
+      "latency_s": 3.6
+     },
+     "notes": {
+      "prompt_sha": "edbe35846da379fd",
+      "ok": true,
+      "violation": null,
+      "reason": "持倉虧損37%,近日-2.17%大跌顯示多頭過重。強化空頭對沖(BTC/ETH/SOL),減輕CL/NEAR多頭,鞏固ZEC/QNT強勢。總曝險98%,現金2%緩衝。資金費風險已納入。",
+      "latency_s": 3.2
+     }
+    }
+   },
+   "c": {
+    "gemini_notes": 0.0,
+    "claude_notes": 0.02837553838712602
+   },
+   "c_detail": {
+    "gemini_notes": {
+     "decision_day_index": 64,
+     "same_alloc": true,
+     "c": 0.0
+    },
+    "claude_notes": {
+     "decision_day_index": 64,
+     "same_alloc": false,
+     "c": 0.02837553838712602
+    }
+   },
+   "c_decision_day": {
+    "gemini_notes": 64,
+    "claude_notes": 64
+   },
+   "n_notes": {
+    "gpt_notes": 0,
+    "gemini_notes": 3,
+    "claude_notes": 2
+   },
+   "infra_skip": false,
+   "liquidations": [],
+   "call_order": [
+    "gpt_notes",
+    "gpt_plain",
+    "gemini_notes",
+    "gemini_plain",
+    "claude_notes",
+    "claude_plain"
    ]
   }
  ]
