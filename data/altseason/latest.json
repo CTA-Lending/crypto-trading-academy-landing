@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-12-09 這一天，比特幣以外那些幣（俗稱山寨幣）的市場熱度是 50.6 分，大概就在一百分的中間位置，而狀態被歸類為「收縮」，因為這些幣整體在近 30 天裡跌了超過一成。不過跟一個月前比，分數其實還多了 17.9 分，近七天也多了 8.5 分。\n\n細看五個面向，「現貨訂單流」有 83.1 分最高，意思是真正成交的買單佔比不低、換手也快；「資金輪動」57.7、「市場廣度」47.9 落在中間，而「流動性」只有 33.4 分、「波動與結構」27.7 分則明顯偏低。這些數字是把 376 種幣一起放進來算出來的。"
+  "text": "2026-12-10 這一天，比特幣以外那些小幣的市場溫度是 43.7 分（滿分 100），狀態被歸類為「收縮」，因為這些幣整體在近 30 天跌了超過一成。從時間拉長來看，30 日淨變化是 14.3 分，而最近 7 日淨變化是 -3.1 分。\n\n拆成五個面向看，流動性 27.2 和波動與結構 27.4 分數偏低，市場廣度 41.5 在中間偏下，而資金輪動 59.3 和現貨訂單流 58.8 相對高一些。這次計算一共納入了 374 種幣。"
  },
- "asOf": "2026-12-09",
- "changeD1": -2.3,
- "changeD14": 11.2,
- "changeD30": 17.9,
- "changeD7": 8.5,
- "dataAsOfUtc": "2026-12-10T01:34:26Z",
+ "asOf": "2026-12-10",
+ "changeD1": -6.9,
+ "changeD14": 7.0,
+ "changeD30": 14.3,
+ "changeD7": -3.1,
+ "dataAsOfUtc": "2026-12-11T01:33:37Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 101,
+ "forwardLogDays": 102,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 102,
+ "forwardLogRecords": 103,
  "layers": {
-  "B": 47.9,
-  "L": 33.4,
-  "R": 57.7,
-  "S": 83.1,
-  "V": 27.7
+  "B": 41.5,
+  "L": 27.2,
+  "R": 59.3,
+  "S": 58.8,
+  "V": 27.4
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 33.4
+   "score": 27.2
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 57.7
+   "score": 59.3
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 47.9
+   "score": 41.5
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 83.1
+   "score": 58.8
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 27.7
+   "score": 27.4
   }
  ],
- "publishedAtUtc": "2026-12-10T06:00:12Z",
+ "publishedAtUtc": "2026-12-11T06:00:13Z",
  "revision": 1,
- "score": 50.6,
+ "score": 43.7,
  "scoreVersion": "score-v1.0",
  "stageCode": "contraction",
  "stageDesc": "山寨整體近 30 天下跌超過一成",
  "stageName": "收縮",
- "universeCount": 376,
+ "universeCount": 374,
  "universeVersion": "universe-v1.1"
 }
