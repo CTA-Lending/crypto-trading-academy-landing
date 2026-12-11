@@ -1,6 +1,149 @@
 {
   "days": [
     {
+      "day": "2026-12-11",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 13.0,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "SNDK": -12.5,
+            "AKE": -12.5,
+            "EVAA": -12.5,
+            "CYS": -12.5,
+            "BEAT": -12.5,
+            "MSTR": -12.5,
+            "UNI": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 6.82,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -5.0,
+            "BNB": -2.0,
+            "SOL": -2.0
+          },
+          "reason": "四幣空頭訊號仍在，續抱但小幅減碼BTC、ETH；近期損益波動，保留83%現金防反彈。",
+          "outcome": 1.01,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -18.0,
+            "ETH": -15.0,
+            "SOL": -10.0,
+            "WLD": -5.0
+          },
+          "reason": "整體市場仍處強烈熊市，主流幣與山寨幣皆呈SHORT訊號，維持並微幅加碼現有空頭持倉以順勢操作。",
+          "outcome": 2.56,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": -6.0,
+            "QNT": 6.0,
+            "ETH": -3.0,
+            "SOL": -3.0,
+            "FIGHT": 5.0,
+            "STRK": 4.0,
+            "MU": -2.0,
+            "NEAR": -2.0,
+            "NVDA": -2.0,
+            "SNDK": -2.0,
+            "TAO": -1.5,
+            "IRYS": -1.5,
+            "XAG": -2.0,
+            "BZ": -1.0,
+            "AVAX": -1.0,
+            "DOGE": -1.0,
+            "LINK": -1.0,
+            "UNI": -1.0,
+            "ZEC": -1.0,
+            "ENA": 2.0,
+            "MSTR": -0.5,
+            "CL": -0.5,
+            "BNB": -0.5,
+            "WLD": -0.5
+          },
+          "reason": "市場極度拋售(-36%均線),減輕多頭風險:縮減FIGHT/QNT/STRK權重,增強空頭ENA;維持BTC/ETH/SOL核心空倉對沖下行。總曝險58%->48%,保留現金應對震盪。",
+          "outcome": 2.06,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "QQQ": 10.0,
+            "XAU": 12.0,
+            "BTC": -8.0
+          },
+          "reason": "縮減原有QQQ多倉，小幅增加XAU多倉與BTC空倉；市場普跌，維持70%現金。",
+          "outcome": -0.56,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "QNT": 6.0,
+            "STRK": 4.0,
+            "ENA": 3.0,
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "BNB": -3.0,
+            "SOL": -3.0,
+            "UNI": -3.0,
+            "NVDA": -5.0,
+            "TAO": -2.0,
+            "MSTR": -2.0,
+            "LINK": -1.0,
+            "XAU": -2.0,
+            "CL": -1.0
+          },
+          "reason": "止損 NVDA(-6.4%→-5%),鎖定虧損認錯。QNT/STRK/ENA 持多穩定趨勢;做空保守減碼到 55%,保留 45% 現金應對下檔風險。近 5 日累損 2.57%,降低總曝險控制風險。",
+          "outcome": 0.62,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -6.32,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "SNDK": 10.0,
+            "AKE": 10.0,
+            "EVAA": 10.0,
+            "CYS": 10.0,
+            "BEAT": 10.0,
+            "MSTR": 10.0,
+            "UNI": 10.0,
+            "ENA": 10.0,
+            "QNT": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -3.63,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-10",
       "next_day": null,
       "crowding": {
@@ -22369,5 +22512,5 @@
       }
     }
   ],
-  "total_days": 141
+  "total_days": 142
 }
