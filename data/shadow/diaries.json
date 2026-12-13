@@ -1,6 +1,154 @@
 {
   "days": [
     {
+      "day": "2026-12-13",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 16.3,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "EDEN": 12.5,
+            "SNDK": -12.5,
+            "POWER": 12.5,
+            "AKE": -12.5,
+            "CYS": -12.5,
+            "MSTR": -12.5,
+            "BEAT": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 3.1,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -5.0,
+            "BNB": -3.0,
+            "SOL": -3.0,
+            "LINK": -2.0
+          },
+          "reason": "五檔空單續抱，略減BTC與ETH；趨勢仍偏空，但跌幅已深，保留現金防反彈。",
+          "outcome": -0.15,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0,
+            "WLD": -5.0
+          },
+          "reason": "大盤與主流幣持續維持空頭趨勢與SHORT訊號。續抱BTC、ETH、SOL、WLD空單，總曝險控制於50%。",
+          "outcome": -0.33,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": -8.0,
+            "QNT": 7.0,
+            "FIGHT": 6.0,
+            "STRK": 4.0,
+            "ETH": -4.0,
+            "SOL": -4.0,
+            "ENA": 3.0,
+            "TAO": -2.0,
+            "MU": -2.0,
+            "SNDK": -2.0,
+            "NVDA": -2.0,
+            "AVAX": -1.5,
+            "IRYS": -1.5,
+            "UNI": -1.0,
+            "DOGE": -1.0,
+            "BZ": -1.0,
+            "ZEC": -1.0,
+            "LINK": -1.0,
+            "NEAR": -1.0,
+            "BNB": -0.5,
+            "WLD": -0.5,
+            "CL": -0.5
+          },
+          "reason": "維持現倉。多數空頭在價格重挫背景仍具防守價值;FIGHT/STRK高波動但訊號強;現金充足應對風險。曝險56%保守穩健。",
+          "outcome": -0.09,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 15.0,
+            "BTC": -8.0,
+            "QQQ": 5.0
+          },
+          "reason": "小幅增持相對抗跌的黃金，維持QQQ；BTC空單略減，防範急跌後反彈。其餘保留現金。",
+          "outcome": -0.07,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "QNT": 5.0,
+            "NVDA": -4.0,
+            "STRK": 3.0,
+            "ENA": 3.0,
+            "EDEN": 3.0,
+            "UNI": -2.0,
+            "BNB": -2.0,
+            "SOL": -2.0,
+            "POWER": 2.0,
+            "TAO": -1.5,
+            "MSTR": -1.5,
+            "CYS": -1.5,
+            "DOGE": -1.0,
+            "BEAT": -1.0,
+            "MU": 2.0,
+            "NEAR": -1.5,
+            "1000PEPE": 1.5,
+            "LINK": -0.5
+          },
+          "reason": "虧損13.25%需止血。多數做空距關鍵價遠(≥24%)存本金風險。增持QNT/POWER多單避擁擠,減輕BTC/ETH大額空單,加MU平衡權益波動。現金保留45%應急。認錯STRK超跌反彈。",
+          "outcome": 0.27,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 1.03,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "EDEN": 10.0,
+            "SNDK": 10.0,
+            "POWER": 10.0,
+            "AKE": 10.0,
+            "CYS": 10.0,
+            "MSTR": 10.0,
+            "BEAT": 10.0,
+            "UNI": 10.0,
+            "WLD": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 1.75,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-12",
       "next_day": null,
       "crowding": {
@@ -22659,5 +22807,5 @@
       }
     }
   ],
-  "total_days": 143
+  "total_days": 144
 }
