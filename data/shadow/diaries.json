@@ -1,6 +1,159 @@
 {
   "days": [
     {
+      "day": "2026-12-14",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 15.0,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "EDEN": 12.5,
+            "AKE": -12.5,
+            "SNDK": -12.5,
+            "POWER": 12.5,
+            "CYS": -12.5,
+            "BEAT": -12.5,
+            "MSTR": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 9.47,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -7.0,
+            "ETH": -5.0,
+            "SOL": -2.0,
+            "BNB": -2.0,
+            "LINK": -2.0
+          },
+          "reason": "延續空頭，但近30日跌幅大，反彈風險升高；小幅減碼原有空倉，保留82%現金。",
+          "outcome": -0.12,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0,
+            "WLD": -5.0
+          },
+          "reason": "大盤普遍處於偏空趨勢，維持 BTC、ETH、SOL 及 WLD 的空頭配置，續抱順勢賺取下行收益。",
+          "outcome": -0.41,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "BTC": -8.0,
+            "FIGHT": 8.0,
+            "QNT": 7.0,
+            "STRK": 4.0,
+            "ETH": -4.0,
+            "SOL": -4.0,
+            "ENA": 3.0,
+            "NVDA": -2.0,
+            "SNDK": -2.0,
+            "TAO": -2.0,
+            "MU": 2.0,
+            "AVAX": -1.5,
+            "IRYS": -1.5,
+            "UNI": -1.0,
+            "LINK": -1.0,
+            "NEAR": -1.0,
+            "DOGE": -1.0,
+            "ZEC": -1.0,
+            "BZ": -1.0,
+            "WLD": -0.5,
+            "CL": -0.5,
+            "BNB": -0.5,
+            "EDEN": 2.0,
+            "POWER": 2.0
+          },
+          "reason": "持倉虧損連續。強化高波動多頭(FIGHT+1033%、EDEN+188%)與空頭科技股(BTC、ETH)對沖。MU小加碼穩定。總曝險58%,保留現金應對回調。",
+          "outcome": 0.98,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 15.1,
+            "BTC": -8.0,
+            "QQQ": 5.0
+          },
+          "reason": "缺乏可靠新訊號，維持現有持倉，其餘留現金；警惕BTC反彈及做空資金費。",
+          "outcome": 0.03,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -6.0,
+            "ETH": -4.0,
+            "QNT": 5.0,
+            "EDEN": 3.0,
+            "NVDA": -2.0,
+            "ENA": 3.0,
+            "STRK": 3.0,
+            "UNI": -1.5,
+            "SOL": -1.5,
+            "BNB": -1.5,
+            "MU": 2.0,
+            "POWER": 2.0,
+            "1000PEPE": 1.5,
+            "CYS": -1.0,
+            "NEAR": -1.0,
+            "TAO": -1.0,
+            "MSTR": -1.0,
+            "DOGE": -1.0,
+            "BEAT": -0.5,
+            "LINK": -0.5,
+            "FIGHT": 2.0,
+            "AT": 2.0,
+            "IRYS": -1.0
+          },
+          "reason": "止跌反彈訊號弱,降空頭部位(BTC/ETH各減),強化多頭分散(QNT/STRK/POWER各增),降低跨家族重疊,現金維持45%防守,近日連虧需保留流動性。",
+          "outcome": 1.32,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.24,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "EDEN": 10.0,
+            "AKE": 10.0,
+            "SNDK": 10.0,
+            "POWER": 10.0,
+            "CYS": 10.0,
+            "BEAT": 10.0,
+            "MSTR": 10.0,
+            "AT": 10.0,
+            "UNI": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 6.36,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-13",
       "next_day": null,
       "crowding": {
@@ -22807,5 +22960,5 @@
       }
     }
   ],
-  "total_days": 144
+  "total_days": 145
 }
