@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-12-13 這一天，山寨市場的溫度是 46.5 分（滿分 100），狀態被歸在「收縮」，因為把 376 種幣一起看，近 30 天整體跌掉超過一成。拆開來看，現貨訂單流 74.9 分相對高，表示真的成交的買單比例不低、換手也快；資金輪動 61.4 分，市場廣度 42.0 分，波動與結構 33.4 分，而流動性只有 21.5 分，是五個面向裡最低的。對照時間軸，30 日淨變化是 13.3 分，7 日淨變化則是 -1.6 分。簡單說，那一天檯面上的買賣還算熱鬧，但整個市場可動用的錢偏少，上漲的幣也不算多。"
+  "text": "2026-12-14 這一天，山寨市場的溫度是 42.9 分（滿分 100），狀態被歸類為「收縮」，也就是這些比特幣以外的幣整體在近 30 天裡跌掉了超過一成。拆開來看，五個面向裡「資金輪動」有 63.9 分、「現貨訂單流」51.1 分、「市場廣度」42.0 分，但「波動與結構」只有 28.9 分，「流動性」更低到 23.8 分，意思是市場上實際能拿來買幣的錢並不寬裕。整體分數和 30 天前比多了 13.4 分，不過和 7 天前比是少了 0.9 分，等於近一週幾乎原地踏步。這些數字是從 375 種幣一起算出來的。"
  },
- "asOf": "2026-12-13",
- "changeD1": 3.2,
- "changeD14": 8.6,
- "changeD30": 13.3,
- "changeD7": -1.6,
- "dataAsOfUtc": "2026-12-14T01:37:29Z",
+ "asOf": "2026-12-14",
+ "changeD1": -3.6,
+ "changeD14": 1.0,
+ "changeD30": 13.4,
+ "changeD7": -0.9,
+ "dataAsOfUtc": "2026-12-15T01:33:31Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,26 +40,26 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 105,
+ "forwardLogDays": 106,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 106,
+ "forwardLogRecords": 107,
  "layers": {
   "B": 42.0,
-  "L": 21.5,
-  "R": 61.4,
-  "S": 74.9,
-  "V": 33.4
+  "L": 23.8,
+  "R": 63.9,
+  "S": 51.1,
+  "V": 28.9
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 21.5
+   "score": 23.8
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 61.4
+   "score": 63.9
   },
   {
    "code": "B",
@@ -69,21 +69,21 @@
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 74.9
+   "score": 51.1
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 33.4
+   "score": 28.9
   }
  ],
- "publishedAtUtc": "2026-12-14T06:00:11Z",
+ "publishedAtUtc": "2026-12-15T06:00:12Z",
  "revision": 1,
- "score": 46.5,
+ "score": 42.9,
  "scoreVersion": "score-v1.0",
  "stageCode": "contraction",
  "stageDesc": "山寨整體近 30 天下跌超過一成",
  "stageName": "收縮",
- "universeCount": 376,
+ "universeCount": 375,
  "universeVersion": "universe-v1.1"
 }
