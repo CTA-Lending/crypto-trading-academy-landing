@@ -1,6 +1,153 @@
 {
   "days": [
     {
+      "day": "2026-12-16",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 17.5,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "POWER": 12.5,
+            "AKE": -12.5,
+            "SNDK": -12.5,
+            "BEAT": -12.5,
+            "AT": 12.5,
+            "MSTR": -12.5,
+            "CYS": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -5.95,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -6.4,
+            "ETH": -4.7,
+            "LINK": -1.9,
+            "BNB": -1.9,
+            "SOL": -1.9
+          },
+          "reason": "續抱現有空單；趨勢仍偏空，但跌幅已大且有資金費風險，維持17%曝險，不加碼。",
+          "outcome": 0.14,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "加密市場維持空頭趨勢，前日空單獲利。續抱主流幣BTC、ETH、SOL空單，保持約45%總曝險控管風險。",
+          "outcome": 0.48,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "FIGHT": 12.7,
+            "POWER": 8.0,
+            "QNT": 8.5,
+            "STRK": 7.0,
+            "ENA": 5.5,
+            "MU": 4.5,
+            "1000PEPE": 3.5,
+            "EDEN": 3.0,
+            "BTC": -10.5,
+            "ETH": -6.5,
+            "SOL": -6.5,
+            "SNDK": -4.0,
+            "TAO": -3.5,
+            "NVDA": -3.0,
+            "BNB": -2.5,
+            "AVAX": -2.0,
+            "NEAR": -1.5,
+            "LINK": -1.0,
+            "UNI": -1.0,
+            "DOGE": -1.0
+          },
+          "reason": "持倉已獲利3日。多頭FIGHT/POWER超高波動可獲利快速出,POWER改減8%。多頭持穩。空頭保守減碼BTC/ETH避免強彈,TAO/SNDK持空。保留10%現金應對。總曝險90%。",
+          "outcome": -3.23,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 15.0,
+            "BTC": -8.0
+          },
+          "reason": "維持XAU多倉與BTC空倉，平掉QQQ。BTC跌勢未止，但防範反彈，保留77%現金。",
+          "outcome": 0.17,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "QNT": 5.0,
+            "STRK": 4.0,
+            "ENA": 3.0,
+            "POWER": 3.0,
+            "FIGHT": 3.0,
+            "MU": 3.0,
+            "1000PEPE": 2.0,
+            "LINK": -4.0,
+            "SOL": -3.0,
+            "BNB": -2.0,
+            "NVDA": -2.0,
+            "UNI": -2.0,
+            "NEAR": -2.0,
+            "TAO": -2.0,
+            "XRP": -2.0,
+            "ZEC": -2.0,
+            "BEAT": -2.0,
+            "CYS": -1.0,
+            "DOGE": -1.0,
+            "SNDK": -1.0,
+            "MSTR": -1.0
+          },
+          "reason": "防守優先:加強空頭部位(BTC/ETH)規避下檔風險,減輕多頭曝險。現金保留27%應對極端波動。認賠EDEN(+0.7%)騰出額度。多數標的-20~-32%近月跌幅,反向佈局或等待止跌訊號。近期勝率升溫但未穩定,謹慎加碼。",
+          "outcome": -0.86,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -2.32,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "POWER": 10.0,
+            "AKE": 10.0,
+            "SNDK": 10.0,
+            "BEAT": 10.0,
+            "AT": 10.0,
+            "MSTR": 10.0,
+            "CYS": 10.0,
+            "ZEC": 10.0,
+            "BTC": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -7.43,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-15",
       "next_day": null,
       "crowding": {
@@ -23101,5 +23248,5 @@
       }
     }
   ],
-  "total_days": 146
+  "total_days": 147
 }
