@@ -1,6 +1,153 @@
 {
   "days": [
     {
+      "day": "2026-12-21",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 18.4,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "INIT": 12.5,
+            "POWER": 12.5,
+            "AKE": -12.5,
+            "RIVER": 12.5,
+            "STRK": 12.5,
+            "EDEN": -12.5,
+            "AT": 12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 9.43,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.8,
+            "QQQ": 7.0,
+            "ETH": -5.9,
+            "LINK": 3.0,
+            "BNB": -2.0,
+            "SOL": -2.0
+          },
+          "reason": "續抱現有多空部位；近期有回撤，維持低曝險，不加碼。",
+          "outcome": 0.28,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣(BTC/ETH/SOL)持續處於空頭趨勢與SHORT訊號。續抱現有空頭部位，總曝險控制在45%以穩健應對波動。",
+          "outcome": 0.78,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "FIGHT": 8.5,
+            "POWER": 8.0,
+            "QNT": 7.5,
+            "STRK": 7.5,
+            "BTC": -7.0,
+            "ETH": -6.0,
+            "ENA": 5.5,
+            "RIVER": 5.0,
+            "INIT": 5.0,
+            "MU": 4.5,
+            "SOL": -4.5,
+            "NVDA": 3.5,
+            "TAO": -3.0,
+            "SNDK": -3.0,
+            "1000PEPE": 2.5,
+            "LINK": 2.0,
+            "ZEC": -2.0,
+            "BNB": -1.5,
+            "MSTR": -1.0,
+            "HYPE": 3.0,
+            "QQQ": 2.5
+          },
+          "reason": "連5日虧損,-1.55%淨值。強化獲利組(FIGHT/INIT/POWER超漲)+減碼高波動空單(BTC/ETH/SOL),新增HYPE多頭試水。總曝險97%,保留3%現金緩衝。止血優於追高。",
+          "outcome": 3.01,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 20.0,
+            "QQQ": 15.0,
+            "BTC": -5.0
+          },
+          "reason": "維持現有黃金、QQQ多倉及小幅BTC空倉；波動偏高，保留約六成現金。BTC反彈及做空成本是風險。",
+          "outcome": 0.2,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "MU": 8.0,
+            "NVDA": 7.0,
+            "QQQ": 6.0,
+            "STRK": 5.0,
+            "QNT": 5.0,
+            "LINK": 4.0,
+            "ENA": 4.0,
+            "BNB": -5.0,
+            "SOL": -4.0,
+            "MSTR": -3.0,
+            "TAO": -3.0,
+            "ZEC": -2.0,
+            "NEAR": 3.0,
+            "1000PEPE": 2.0,
+            "BZ": 2.0,
+            "BEAT": -1.0,
+            "SNDK": -1.0,
+            "UNI": -1.0
+          },
+          "reason": "止血優先:減高波幅部位(FIGHT/INIT/POWER剔除),轉強基本面(MU/NVDA加碼)。強化科技多頭,縮做空槓桿。保留高信號STRK/LINK。現金維持42%應急。",
+          "outcome": 0.71,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -1.59,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "INIT": 10.0,
+            "POWER": 10.0,
+            "AKE": 10.0,
+            "RIVER": 10.0,
+            "STRK": 10.0,
+            "EDEN": 10.0,
+            "AT": 10.0,
+            "BEAT": 10.0,
+            "SOXL": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.58,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-20",
       "next_day": null,
       "crowding": {
@@ -23832,5 +23979,5 @@
       }
     }
   ],
-  "total_days": 151
+  "total_days": 152
 }
