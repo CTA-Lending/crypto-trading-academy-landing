@@ -1,6 +1,150 @@
 {
   "days": [
     {
+      "day": "2026-12-22",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 18.6,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": 12.5,
+            "POWER": 12.5,
+            "INIT": 12.5,
+            "AKE": -12.5,
+            "RIVER": 12.5,
+            "STRK": 12.5,
+            "EDEN": -12.5,
+            "BEAT": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -10.9,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.5,
+            "QQQ": 7.0,
+            "ETH": -5.7,
+            "LINK": 2.0,
+            "SOL": -2.0,
+            "BNB": -2.0
+          },
+          "reason": "續抱BTC、ETH、SOL、BNB空單及QQQ多單；LINK近30日偏弱，小幅減碼。近期連虧，保留現金。",
+          "outcome": 0.42,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣（BTC/ETH/SOL）持續處於空頭趨勢且30日跌幅顯著，維持做空主流幣策略，微調曝險至45%。",
+          "outcome": 1.12,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "POWER": 8.0,
+            "QNT": 7.5,
+            "BTC": -7.3,
+            "STRK": 7.1,
+            "FIGHT": 7.0,
+            "ETH": -6.2,
+            "ENA": 5.7,
+            "MU": -4.8,
+            "SOL": -4.7,
+            "RIVER": 4.7,
+            "NVDA": 3.8,
+            "SNDK": -3.2,
+            "TAO": -3.2,
+            "HYPE": 3.1,
+            "INIT": 3.0,
+            "QQQ": 2.7,
+            "1000PEPE": 2.6,
+            "LINK": 2.1,
+            "ZEC": -2.0,
+            "BNB": -1.6,
+            "MSTR": -1.0
+          },
+          "reason": "持倉虧損7.49%,近日波動大。維持現有配置避免追高虧損。多頭(FIGHT、POWER)仍有超漲信號但風險極高;空頭(BTC、ETH)技術面下行。保留9%現金應對回調。",
+          "outcome": -6.05,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 20.0,
+            "QQQ": 15.0,
+            "BTC": -5.0
+          },
+          "reason": "維持黃金與QQQ多倉、BTC小幅空倉；波動偏高且做空有資金費，其餘保留現金。",
+          "outcome": -0.23,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -6.0,
+            "BNB": -5.0,
+            "SOL": -4.0,
+            "MU": 6.0,
+            "NVDA": 7.0,
+            "QQQ": 7.0,
+            "QNT": 5.0,
+            "STRK": 5.0,
+            "ENA": 4.0,
+            "LINK": 4.0,
+            "1000PEPE": 3.0,
+            "TAO": -3.0,
+            "MSTR": -3.0,
+            "ZEC": -2.0,
+            "SNDK": -1.0,
+            "UNI": -1.0
+          },
+          "reason": "止損 NEAR 多頭虧損,-2.8%。減空做多對沖:空方虧損收斂(BTC/ETH/BNB/SOL 各減 1-2%),強化穩健做多(NVDA/QQQ/MU)避免全空風險。現金留 18%緩衝。總曝險 76%。",
+          "outcome": -0.21,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -2.55,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "POWER": 10.0,
+            "INIT": 10.0,
+            "AKE": 10.0,
+            "RIVER": 10.0,
+            "STRK": 10.0,
+            "EDEN": 10.0,
+            "BEAT": 10.0,
+            "AT": 10.0,
+            "SOXL": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -10.94,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-21",
       "next_day": null,
       "crowding": {
@@ -23979,5 +24123,5 @@
       }
     }
   ],
-  "total_days": 152
+  "total_days": 153
 }
