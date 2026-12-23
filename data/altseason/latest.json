@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-12-21 這一天，比特幣以外那些「山寨幣」的市場熱度是 48.8 分（滿分 100），狀態算是升溫中——跑贏比特幣的幣明顯變多了，但還沒超過一半。往前看一個月，分數淨增加 12.1 分，最近七天也淨增加 5.9 分，所以是一路慢慢往上爬的。\n\n細看五個面向，資金輪動拿到 72.0 分、市場廣度 59.5 分，算是比較有活力的部分；波動與結構 52.6 分居中；現貨訂單流只有 39.3 分，流動性更低到 20.3 分，代表整個市場一天的成交金額和可動用的資金並不寬裕。這份數字一共涵蓋了 370 種幣。"
+  "text": "2026-12-22 這一天，比特幣以外的「山寨幣」整體熱度是 51.3 分（滿分 100），剛好過半，但狀態被歸類為收縮，因為這些幣近 30 天整體跌掉超過一成。比較有意思的是，溫度本身其實在回升，30 天內多了 18.2 分，最近 7 天也多了 10.3 分，等於跌歸跌，場子有在慢慢熱回來。\n\n細看五個面向，資金輪動 68.9、現貨訂單流 63.8、市場廣度 57.2 都還不錯，表示錢有在從比特幣流向其他幣、而且是真的成交的買單，漲的幣也不算少；但流動性只有 28.7，代表整天的成交金額和可動用的資金偏少，波動與結構 30.9 則顯示各種幣走勢比較散、沒有一起動。這些數字是從 370 種幣算出來的。"
  },
- "asOf": "2026-12-21",
- "changeD1": 0.9,
- "changeD14": 5.0,
- "changeD30": 12.1,
- "changeD7": 5.9,
- "dataAsOfUtc": "2026-12-22T01:37:12Z",
+ "asOf": "2026-12-22",
+ "changeD1": 2.4,
+ "changeD14": -1.6,
+ "changeD30": 18.2,
+ "changeD7": 10.3,
+ "dataAsOfUtc": "2026-12-23T01:36:50Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 113,
+ "forwardLogDays": 114,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 114,
+ "forwardLogRecords": 115,
  "layers": {
-  "B": 59.5,
-  "L": 20.3,
-  "R": 72.0,
-  "S": 39.3,
-  "V": 52.6
+  "B": 57.2,
+  "L": 28.7,
+  "R": 68.9,
+  "S": 63.8,
+  "V": 30.9
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 20.3
+   "score": 28.7
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 72.0
+   "score": 68.9
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 59.5
+   "score": 57.2
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 39.3
+   "score": 63.8
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 52.6
+   "score": 30.9
   }
  ],
- "publishedAtUtc": "2026-12-22T06:00:18Z",
+ "publishedAtUtc": "2026-12-23T06:00:19Z",
  "revision": 1,
- "score": 48.8,
+ "score": 51.3,
  "scoreVersion": "score-v1.0",
- "stageCode": "heating",
- "stageDesc": "跑贏比例明顯上升，但尚未過半",
- "stageName": "升溫中",
+ "stageCode": "contraction",
+ "stageDesc": "山寨整體近 30 天下跌超過一成",
+ "stageName": "收縮",
  "universeCount": 370,
  "universeVersion": "universe-v1.1"
 }
