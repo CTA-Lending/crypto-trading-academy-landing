@@ -1,6 +1,149 @@
 {
   "days": [
     {
+      "day": "2026-12-23",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 15.0,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": -12.5,
+            "SKYAI": 12.5,
+            "POWER": 12.5,
+            "INIT": 12.5,
+            "RIVER": 12.5,
+            "AKE": -12.5,
+            "STRK": 12.5,
+            "EDEN": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 3.84,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -5.0,
+            "BNB": -2.0,
+            "SOL": -2.0,
+            "LINK": 3.0
+          },
+          "reason": "近期連虧，平掉逆訊號QQQ多單，縮減BTC、ETH空單；續抱BNB、SOL空單及LINK多單，保留現金。",
+          "outcome": -0.8,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "近兩日空單回彈獲利，BTC/ETH/SOL 主流幣仍維持空頭趨勢與規則訊號，按原策略續抱並微調曝險至45%。",
+          "outcome": -1.75,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "POWER": 8.5,
+            "STRK": 7.5,
+            "QNT": 7.0,
+            "BTC": -6.0,
+            "FIGHT": 5.5,
+            "ETH": -5.0,
+            "ENA": 5.0,
+            "RIVER": 4.5,
+            "SOL": -4.0,
+            "MU": -3.5,
+            "HYPE": 3.0,
+            "TAO": -2.5,
+            "INIT": 2.5,
+            "1000PEPE": 2.0,
+            "LINK": 2.0,
+            "NVDA": -1.5,
+            "SNDK": -1.5,
+            "QQQ": 2.0,
+            "ZEC": -1.5,
+            "SOXL": 2.0,
+            "SKYAI": 2.5,
+            "AKE": -1.5
+          },
+          "reason": "持倉虧損連續。減碼高波動極端品(FIGHT 773%年化危險),鎖定強勢多頭(POWER/STRK/QNT),軟化空頭曝險(BTC/ETH/SOL),增加穩健資產(SOXL/SKYAI)。總曝險93%→87%,保留現金應對風險。",
+          "outcome": 1.56,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 20.0,
+            "QQQ": 15.0,
+            "BTC": -5.0
+          },
+          "reason": "維持黃金、QQQ多倉及小幅BTC空倉；波動偏高，保留60%現金。",
+          "outcome": -0.51,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -5.0,
+            "ETH": -4.0,
+            "SOL": -3.0,
+            "BNB": -3.0,
+            "STRK": 6.0,
+            "QNT": 5.0,
+            "LINK": 4.0,
+            "ENA": 4.0,
+            "ZEC": 3.0,
+            "1000PEPE": 3.0,
+            "RIVER": 8.0,
+            "INIT": 7.0,
+            "TAO": -4.0,
+            "UNI": -2.0,
+            "SNDK": -2.0,
+            "XAU": -3.0
+          },
+          "reason": "止損 QQQ/NVDA/MU/MSTR 避免損失擴大。縮短空頭敏感部位(BTC/ETH/SOL),降低牛市風險。加碼 STRK/QNT/RIVER/INIT 多頭訊號強。總曝險 83%,保留 17% 現金應急。",
+          "outcome": -1.03,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 5.41,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "SKYAI": 10.0,
+            "POWER": 10.0,
+            "INIT": 10.0,
+            "RIVER": 10.0,
+            "AKE": 10.0,
+            "STRK": 10.0,
+            "EDEN": 10.0,
+            "BEAT": 10.0,
+            "AT": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 2.83,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-22",
       "next_day": null,
       "crowding": {
@@ -24123,5 +24266,5 @@
       }
     }
   ],
-  "total_days": 153
+  "total_days": 154
 }
