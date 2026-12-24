@@ -759,7 +759,7 @@
             <svg class="w-7 h-7 text-ice" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
           </div>
           <h3 class="font-bold mb-2 text-white">隨時可撤銷</h3>
-          <p class="text-slate-400 text-sm">到 Bitfinex 刪除 API Key，工具就失去權限</p>
+          <p class="text-slate-400 text-sm">到 Bitfinex 刪除 API Key，工具就失去權限；只刪金鑰，月費照樣會扣。停用前，請先到會員中心關掉「自動續費」、暫停機器人，暫停滿 15 分鐘才刪金鑰，不然 CTA 帳號會被停權；懷疑金鑰外洩時不用等，請立即撤銷。步驟見下面常見問題</p>
         </div>
         <div class="hud-card text-center rounded-2xl p-6 reveal reveal-delay-3">
           <div class="w-14 h-14 bg-ice/10 border border-ice/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
@@ -798,7 +798,7 @@
 
         <details class="hud-card rounded-xl px-6 py-5">
           <summary class="font-semibold text-lg text-white">可以隨時停止嗎？</summary>
-          <p class="mt-4 text-slate-400 leading-relaxed">可以。取消訂閱後，到期前照常運作，到期後自動停止。已借出的資金會在到期後自然回收。</p>
+          <p class="mt-4 text-slate-400 leading-relaxed">可以，有兩種停法。<br><strong>用到到期再停：</strong>在下次扣款前，到會員中心首頁的「我的訂閱」，把每一筆都關到顯示「自動續費 OFF」。已經付的那一期照常運作；到期後還有 3 天寬限，照常掛單，也可能借出新的一筆，不另外收錢，之後才停；停之前先不要刪金鑰。<br><strong>想提早停，照這 5 步做：</strong><br>1. 到會員中心首頁的「我的訂閱」，把每一筆「自動續費」都關到 OFF。<br>2. 到會員中心放貸頁，按「運作中 — 點擊暫停」，看到按鈕變成「啟動機器人」。<br>3. 等 15 分鐘。<br>4. 到 Bitfinex 取消還沒成交的掛單，到期自動續借有開就關掉。<br>5. 到 Bitfinex 刪除那組 API Key。<br>・只刪 API Key，月費照樣會扣。<br>・機器人還在運作時，沒先暫停滿 15 分鐘就刪金鑰，CTA 帳號會被停權，換新金鑰也解不開，要找我們恢復。<br>・懷疑金鑰外洩時不用等，請立即撤銷；帳號會因此停權，再找我們恢復。停權期間，「自動續費」開著的話月費照樣會扣，不想續用還是要去關掉。<br>・停了以後，請再到 Bitfinex 看一次：還有沒成交的掛單就取消，到期自動續借有開就關掉。<br>・之後再購買或升級，「暫停」可能會解除；買月方案或升級到月方案，自動續費也可能重新打開，買完請到放貸頁和「我的訂閱」各看一次。<br>・金鑰已經刪掉的，再購買或升級之前，先到會員中心貼好新的 API Key，等 15 分鐘，放貸頁沒有紅字再購買，不然 CTA 帳號可能被停權。<br>・已借出的資金，要等到期或借款人提前還款。</p>
         </details>
 
         <details class="hud-card rounded-xl px-6 py-5">
