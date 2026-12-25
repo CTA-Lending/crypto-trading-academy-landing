@@ -71,6 +71,7 @@
     .compare-table td:first-child { text-align: left; font-weight: 600; color: #ffffff; }
     .compare-table tr:last-child td { border-bottom: none; }
     .compare-table tr.highlight td { background: rgba(251,191,36,0.1); color: #fbbf24; font-weight: 700; }
+    @media (max-width: 480px) { .compare-table th, .compare-table td { padding-left: 0.4rem; padding-right: 0.4rem; } }
 
     .figure-block { margin: 2.5rem 0; }
     .figure-block figcaption { background: rgba(15,23,42,0.8); color: #94a3b8; font-size: 0.8125rem; text-align: center; padding: 0.625rem 1rem; border-top: 1px solid rgba(71,85,105,0.3); }
@@ -175,7 +176,7 @@
 
     <p>我們把同樣的兩種畫法套用在 2026 圖上：</p>
 
-    <table class="compare-table my-6">
+    <div class="overflow-x-auto my-6"><table class="compare-table" style="margin:0">
       <thead>
         <tr>
           <th>畫法</th>
@@ -206,7 +207,7 @@
           <td><strong>87,000 – 88,200</strong></td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <p>對照當前實際走勢：BTC 在這次反彈觸及這個區間後，價格再度滑落、目前回到 81,310 附近震盪。<strong>不同的擺盪、不同的回撤比例，再次指向同一個拒絕區。</strong>而市場到目前為止，尚未能在這個位置取得突破。</p>
 
@@ -298,7 +299,7 @@
     </div>
   </section>
 
-  <footer class="border-t border-slate-800 py-10">
+  <footer class="border-t border-slate-800 pt-10 pb-28 md:pb-10">
     <div class="max-w-6xl mx-auto px-4">
       <div class="flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-center gap-3">

@@ -76,6 +76,7 @@
     .data-table td.highlight { color: #fbbf24; font-weight: 700; }
     .data-table td.gain { color: #4ade80; font-weight: 700; }
     .data-table td.loss { color: #f87171; font-weight: 700; }
+    @media (max-width: 480px) { .data-table th, .data-table td { padding-left: 0.4rem; padding-right: 0.4rem; } }
 
     .final-quote { font-size: 1.6rem; font-weight: 700; color: #fbbf24; text-align: center; line-height: 1.6; padding: 2.5rem 1rem; margin: 3rem 0 2rem; border-top: 1px solid rgba(251,191,36,0.3); border-bottom: 1px solid rgba(251,191,36,0.3); }
   </style>
@@ -247,7 +248,7 @@
 
     <p>飛輪熄火之所以是「風險」，是因為這家公司背後有固定的現金支出在走。把它的資本結構攤開：</p>
 
-    <table class="data-table">
+    <div class="overflow-x-auto my-6"><table class="data-table" style="margin:0">
       <thead>
         <tr>
           <th>工具</th>
@@ -264,7 +265,7 @@
           <td>低息、長天期（到期至 2032）</td>
         </tr>
         <tr>
-          <td>永續特別股<br>(STRK/STRF/STRD/STRC)</td>
+          <td>永續特別股<br>(STRK/<wbr class="md:hidden">STRF/<wbr class="md:hidden">STRD/<wbr class="md:hidden">STRC)</td>
           <td>約 $15.5B</td>
           <td>STRK 8%、STRD 10%（非累積）</td>
           <td>無到期，但有股息義務</td>
@@ -276,7 +277,7 @@
           <td>vs 軟體年營收僅約 $5 億</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <p>這裡就是核心張力：<strong>每年約 $1.7B 的股息與利息義務，遠遠超過軟體本業約 $5 億的年營收</strong>——一個約 $1.2B 的結構性現金缺口。在飛輪還能轉（溢價發股）時，這個缺口靠資本市場填；飛輪熄火後，填補的來源就成了問題。</p>
 
@@ -447,7 +448,7 @@
     </div>
   </section>
 
-  <footer class="border-t border-slate-800 py-10">
+  <footer class="border-t border-slate-800 pt-10 pb-28 md:pb-10">
     <div class="max-w-6xl mx-auto px-4">
       <div class="flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-center gap-3">

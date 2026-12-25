@@ -74,6 +74,7 @@
     .data-table td.highlight { color: #fbbf24; font-weight: 700; }
     .data-table td.weak { color: #f87171; }
     .data-table td.strong { color: #4ade80; }
+    @media (max-width: 480px) { .data-table th, .data-table td { padding-left: 0.4rem; padding-right: 0.4rem; } }
 
     .final-quote { font-size: 1.75rem; font-weight: 700; color: #fbbf24; text-align: center; line-height: 1.6; padding: 2.5rem 1rem; margin: 3rem 0 2rem; border-top: 1px solid rgba(251,191,36,0.3); border-bottom: 1px solid rgba(251,191,36,0.3); }
 
@@ -201,7 +202,7 @@
 
     <p>從圖上可以讀出三輪歷史驗證：</p>
 
-    <table class="data-table">
+    <div class="overflow-x-auto my-6"><table class="data-table" style="margin:0">
       <thead>
         <tr>
           <th>週期</th>
@@ -238,7 +239,7 @@
           <td>~17 K 月線<br>(預測 ~518 日)</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <p>放大尺度看，從 2014 到 2029，BTC 的「四年週期劇本」呈現出非常規律的脈動：</p>
 
@@ -291,7 +292,7 @@
 
     <p><strong>算法原理</strong>：Fibonacci 回撤工具劃出 0.382、0.5、0.618 三條黃金支撐線。BTC 歷史上呈現出一個有趣的觀察——<strong>每一輪熊市底部恰好接近前一輪牛市的某個 Fib 回測位</strong>，且回測「深度」呈遞減趨勢：</p>
 
-    <table class="data-table">
+    <div class="overflow-x-auto my-6"><table class="data-table" style="margin:0">
       <thead>
         <tr>
           <th>週期</th>
@@ -320,7 +321,7 @@
           <td class="highlight">0.382 (34,498) ~ 0.5 (44,193)</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <p>本算法輸出目標區間：<strong>34,498 – 44,193</strong>。</p>
 
@@ -343,7 +344,7 @@
 
     <p>把四個算法的目標放在一起，得到一張價格區間圖：</p>
 
-    <table class="data-table">
+    <div class="overflow-x-auto my-6"><table class="data-table" style="margin:0">
       <thead>
         <tr>
           <th>區間</th>
@@ -378,7 +379,7 @@
           <td>~10%</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <p class="text-xs text-slate-500 italic mb-6"><strong>機率說明</strong>：以上機率為四個獨立算法的相對權重估算，<strong>不代表市場真實機率</strong>。模型不確定性 ＞ 模型本身，請當作「思考框架」而非「決策依據」。</p>
 
@@ -402,7 +403,7 @@
 
     <p>本表是「<strong>如果你決定參與下一輪佈局</strong>」的紀律性結構，不代表本文建議你買進。重點在於「<strong>分批 + 條件式 + 時間止損</strong>」三個原則。</p>
 
-    <table class="data-table">
+    <div class="overflow-x-auto my-6"><table class="data-table" style="margin:0">
       <thead>
         <tr>
           <th>價格區間</th>
@@ -437,7 +438,7 @@
           <td>保留給黑天鵝補刀，未觸發則作為下一輪牛市再加碼</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
 
     <div class="warning-card mb-6">
       <div class="text-red-400 font-bold mb-2">⚠ 時間止損機制（必須建立）</div>
@@ -511,7 +512,7 @@
     </div>
   </section>
 
-  <footer class="border-t border-slate-800 py-10">
+  <footer class="border-t border-slate-800 pt-10 pb-28 md:pb-10">
     <div class="max-w-6xl mx-auto px-4">
       <div class="flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-center gap-3">

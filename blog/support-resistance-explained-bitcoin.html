@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9LV2CXP5WN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9LV2CXP5WN');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>支撐壓力怎麼看：比特幣跌到支撐，為什麼還會繼續跌？ — 交易幣修課</title>
+  <meta name="description" content="支撐壓力怎麼看、怎麼畫？用比特幣 30,000 和 6,000 美元兩個歷史例子，說明為什麼跌到支撐還會繼續跌、碰到支撐之後要看什麼、跌破後為什麼可能變壓力。附研究數據。教學整理，非投資建議。">
+  <meta name="keywords" content="支撐壓力怎麼看,支撐壓力怎麼畫,支撐壓力,支撐位,壓力位,支撐跌破,支撐變壓力,比特幣支撐,關鍵價位,技術分析入門,交易幣修課">
+  <link rel="canonical" href="https://crypto-trading-academy.com/blog/support-resistance-explained-bitcoin.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="支撐壓力怎麼看：比特幣跌到支撐，為什麼還會繼續跌？">
+  <meta property="og:description" content="支撐壓力怎麼看、怎麼畫？用比特幣 30,000 和 6,000 美元兩個歷史例子，說明為什麼跌到支撐還會繼續跌、碰到支撐之後要看什麼、跌破後為什麼可能變壓力。附研究數據。教學整理，非投資建議。">
+  <meta property="og:url" content="https://crypto-trading-academy.com/blog/support-resistance-explained-bitcoin.html">
+  <meta property="og:site_name" content="交易幣修課 Crypto Trading Academy">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://crypto-trading-academy.com/blog/assets/sr-g1-cover.jpg">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:author" content="交易幣修課研究室">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "支撐壓力怎麼看：比特幣跌到支撐，為什麼還會繼續跌？",
+    "description": "支撐壓力怎麼看、怎麼畫？用比特幣 30,000 和 6,000 美元兩個歷史例子，說明為什麼跌到支撐還會繼續跌、碰到支撐之後要看什麼、跌破後為什麼可能變壓力。附研究數據。教學整理，非投資建議。",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "image": "https://crypto-trading-academy.com/blog/assets/sr-g1-cover.jpg",
+    "author": {"@type": "Organization", "name": "交易幣修課研究室", "url": "https://crypto-trading-academy.com/"},
+    "publisher": {"@type": "Organization", "name": "交易幣修課 Crypto Trading Academy", "url": "https://crypto-trading-academy.com/"},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://crypto-trading-academy.com/blog/support-resistance-explained-bitcoin.html"},
+    "inLanguage": "zh-TW"
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .article-body h2 { margin-top: 3rem; margin-bottom: 1.25rem; font-size: 1.75rem; font-weight: 700; color: #fbbf24; line-height: 1.4; }
+    .article-body h3 { margin-top: 2rem; margin-bottom: 0.75rem; font-size: 1.25rem; font-weight: 600; color: #ffffff; }
+    .article-body p { margin-bottom: 1.25rem; line-height: 1.85; color: #cbd5e1; }
+    .article-body ul, .article-body ol { margin-bottom: 1.5rem; padding-left: 1.5rem; color: #cbd5e1; line-height: 1.85; }
+    .article-body li { margin-bottom: 0.75rem; }
+    .article-body ul li::marker { color: #fbbf24; }
+    .article-body ol li::marker { color: #fbbf24; font-weight: 600; }
+    .article-body ol { list-style: decimal; }
+    .article-body ul { list-style: disc; }
+    .article-body strong { color: #ffffff; font-weight: 600; }
+    .lead { font-size: 1.125rem; line-height: 1.85; color: #e2e8f0; margin-bottom: 1.5rem; }
+    .pull-quote { border-left: 4px solid #fbbf24; padding: 1rem 1.5rem; margin: 2rem 0; background: rgba(251,191,36,0.05); font-size: 1.125rem; color: #ffffff; font-weight: 500; }
+
+    .warning-card { background: rgba(127,29,29,0.2); border: 1px solid rgba(248,113,113,0.4); border-radius: 0.75rem; padding: 1.25rem; }
+    .recommend-card { background: rgba(20,83,45,0.2); border: 1px solid rgba(74,222,128,0.4); border-radius: 0.75rem; padding: 1.25rem; }
+    .insight-card { background: rgba(30,58,138,0.2); border: 1px solid rgba(96,165,250,0.4); border-radius: 0.75rem; padding: 1.5rem; }
+    .ceo-card { background: linear-gradient(135deg, rgba(251,191,36,0.1) 0%, rgba(15,23,42,0.4) 100%); border: 1px solid rgba(251,191,36,0.3); border-radius: 0.75rem; padding: 1.5rem; }
+
+    .formula-box { background: rgba(15,23,42,0.85); border: 1px solid rgba(251,191,36,0.45); border-radius: 0.75rem; padding: 1.75rem 1.25rem; margin: 2rem 0; text-align: center; }
+    .formula { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 1.7rem; color: #fbbf24; font-weight: 700; letter-spacing: 0.02em; }
+    .formula-note { color: #8b949e; font-size: 0.875rem; margin-top: 0.75rem; }
+
+    table.data-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; background: rgba(30,41,59,0.4); border-radius: 0.75rem; overflow: hidden; font-size: 0.875rem; }
+    .data-table th { background: rgba(15,23,42,0.8); color: #fbbf24; padding: 0.75rem; text-align: center; font-weight: 700; font-size: 0.8125rem; border-bottom: 1px solid rgba(71,85,105,0.5); }
+    .data-table th:first-child { text-align: left; }
+    .data-table td { padding: 0.75rem; border-bottom: 1px solid rgba(71,85,105,0.3); color: #cbd5e1; text-align: center; vertical-align: middle; }
+    .data-table td:first-child { text-align: left; font-weight: 600; color: #fff; }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table td.safe { color: #4ade80; font-weight: 700; }
+    .data-table td.warn { color: #fbbf24; font-weight: 700; }
+    .data-table td.danger { color: #f85149; font-weight: 700; }
+    .data-table tr.death-zone { background: rgba(248,81,73,0.08); }
+
+    .final-quote { font-size: 1.6rem; font-weight: 700; color: #fbbf24; text-align: center; line-height: 1.6; padding: 2.5rem 1rem; margin: 3rem 0 2rem; border-top: 1px solid rgba(251,191,36,0.3); border-bottom: 1px solid rgba(251,191,36,0.3); }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-white antialiased">
+
+  <nav class="fixed top-0 w-full bg-slate-950/90 backdrop-blur border-b border-slate-800 z-50">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="../assets/logo-full.png" alt="CTA Logo" class="h-10 w-10 rounded-full brightness-0 invert opacity-90">
+        <span class="text-lg font-bold text-white">交易幣修課</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="/" class="hover:text-white transition">首頁</a>
+        <a href="../course.html" class="hover:text-white transition">交易課程</a>
+        <a href="../lending.html" class="hover:text-white transition">放貸機器人</a>
+        <a href="../testimonials.html" class="hover:text-white transition">學員見證</a>
+        <a href="../blog/" class="text-white font-semibold">文章</a>
+        <a href="https://app.crypto-trading-academy.com/login?utm_source=site&utm_medium=blog&utm_campaign=support-resistance-explained-bitcoin&utm_content=login-nav" class="text-amber-400 hover:text-amber-300 font-medium transition">會員登入</a>
+        <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=support-resistance-explained-bitcoin&utm_content=register-nav" class="bg-amber-400 text-slate-900 font-semibold px-5 py-2 rounded-lg hover:bg-amber-300 transition flex items-center gap-1"><span>&#x1F449;</span> 免費註冊</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-white p-2"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 px-4 py-4 space-y-3">
+      <a href="/" class="block text-slate-300 hover:text-white py-2">首頁</a>
+      <a href="../course.html" class="block text-slate-300 hover:text-white py-2">交易課程</a>
+      <a href="../lending.html" class="block text-slate-300 hover:text-white py-2">放貸機器人</a>
+      <a href="../testimonials.html" class="block text-slate-300 hover:text-white py-2">學員見證</a>
+      <a href="../blog/" class="block text-white font-semibold py-2">文章</a>
+      <a href="https://app.crypto-trading-academy.com/login?utm_source=site&utm_medium=blog&utm_campaign=support-resistance-explained-bitcoin&utm_content=login-nav" class="block text-center text-amber-400 font-semibold py-2 border border-amber-400 rounded-lg">會員登入</a>
+      <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=support-resistance-explained-bitcoin&utm_content=register-nav" class="block text-center bg-amber-400 text-slate-900 font-semibold py-3 rounded-lg mt-2">免費註冊</a>
+    </div>
+  </nav>
+  <style>
+    .article-body .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .article-body .data-table th,
+    .article-body .data-table td { white-space: normal; vertical-align: top; text-align: left; line-height: 1.7; }
+    .article-body .data-table td:first-child,
+    .article-body .data-table th:first-child { width: auto; min-width: 4.5em; }
+    .article-body .data-table td { font-variant-numeric: tabular-nums; }
+    @media (max-width: 640px) {
+      .article-body table.data-table { font-size: 0.875rem; }
+      .article-body .data-table th,
+      .article-body .data-table td { padding: 0.6rem 0.5rem; }
+      .article-body h2 { font-size: 1.45rem; }
+    }
+  </style>
+  <div class="max-w-3xl mx-auto px-4 pt-6">
+    <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-amber-400 transition">首頁</a>
+      <span class="mx-2">/</span>
+      <a href="./" class="hover:text-amber-400 transition">文章</a>
+      <span class="mx-2">/</span>
+      <span class="text-slate-300">支撐壓力怎麼看</span>
+    </nav>
+  </div>
+
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4">
+      <p class="text-amber-400 text-sm font-semibold tracking-wider uppercase mb-4">交易基礎 ｜ 支撐壓力 × 歷史案例</p>
+      <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">支撐壓力怎麼看<span class="block mt-3 text-slate-400 text-2xl md:text-3xl">比特幣跌到支撐，為什麼還會繼續跌？</span></h1>
+      <p class="text-lg text-slate-400 mb-6">跌到支撐就會漲嗎？比特幣在 30,000 美元附近，2021 年 5～7 月三波都撐住，2022 年 5 月幾次跌破又拉回，6 月再次跌破，從 6/11 收盤算起，一週內最低又跌 38%。支撐壓力怎麼看、怎麼畫、碰到之後要看什麼，用過去的真實走勢說明。</p>
+      <div class="flex items-center gap-4 text-sm text-slate-500 mb-8">
+        <span>📅 2026-12-26</span><span>•</span><span>⏱ 閱讀約 8 分鐘</span><span>•</span><span>✍️ 交易幣修課研究室</span>
+      </div>
+    </div>
+  </section>
+
+  <article class="article-body max-w-3xl mx-auto px-4 pb-8">
+    <figure class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl shadow-amber-400/10 my-8">
+        <a href="assets/sr-g1-cover.jpg" target="_blank" rel="noopener" aria-label="開啟原尺寸圖片">
+          <img src="assets/sr-g1-cover.jpg?v=1" alt="示意圖：價格三次跌到支撐都彈回來，第四次跌破" class="w-full h-auto" loading="eager">
+        </a>
+        <figcaption class="bg-slate-900 text-slate-500 text-xs text-center py-3 px-4 italic leading-relaxed">示意圖，不是真實走勢。守過三次，不代表第四次也會守住。<span class="not-italic text-slate-600"> · 圖看不清楚？點一下開原圖</span></figcaption>
+      </figure>
+
+    <p><strong>先講結論：</strong></p>
+
+    <ol>
+  <li><strong>支撐不是地板。</strong>它是價格以前跌到附近時，曾經停下來或反彈的地方。這次回來，不一定停得住。</li>
+  <li><strong>跌到支撐，代表可以「開始看」，不代表可以買。</strong>要看的是它碰到之後怎麼走。</li>
+  <li>同一個價位，結果可以完全相反。比特幣在 30,000 美元附近，<strong>2021 年 5～7 月有三波跌到 30,000 或更低，都撐住；2022 年 5 月幾次跌破又拉回，6 月再跌破後，隔了十個月才回到 30,000</strong>，2023 年還反過來變成壓力。</li>
+  <li>專業機構公布的支撐壓力，也不是每次都守得住。有一份外匯研究發現，<strong>碰到價位 15 分鐘後</strong>，價格還在原來那一邊的：機構公布的價位約 61%，隨便挑的價位約 56%。作者認為機構公布的價位確實有預測力，但各家的準度不同。</li>
+</ol>
+
+    <div class="insight-card my-8">
+<p><strong>資料口徑</strong></p>
+
+    <p>· 比特幣價格用幣安 BTC/USDT 現貨日線（USDT 是跟美元 1:1 掛鉤的穩定幣），日期是 UTC 交易日，台灣早上 8 點收盤、換日。「盤中」是指這一天當中曾經到過的價格。</p>
+
+    <p>· 反彈幅度：30,000 的例子算到盤中最高價，6,000 的例子算到最高收盤價（2018/10/15 幣安盤中短暫衝到 7,680，用最高價會失真），兩邊不能直接比。</p>
+
+    <p>· 研究引用紐約聯邦準備銀行的兩份論文：<a href="https://www.newyorkfed.org/research/epr/00v06n2/0007osle.html" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">2000 年這篇&#8599;</a>和<a href="https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">停損單那篇&#8599;</a>。研究對象都是外匯，不是比特幣。</p>
+
+    <p>· 文中的例子都是已經走完的歷史，用來說明觀念，<strong>不是在講現在的價位</strong>。</p>
+</div>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>一、支撐和壓力是什麼？</h2>
+
+    <p>想像你一直想買一雙鞋。每次打折到 2,000 元，就有一堆人搶，價格很快又回去了；每次漲到 3,000 元，就沒什麼人買，店家只好再降價。</p>
+
+    <p>2,000 元就是這雙鞋的「支撐」，3,000 元就是「壓力」。放到比特幣上也一樣：</p>
+
+    <ul>
+  <li><strong>支撐</strong>：以前跌到這一帶，曾經停下來或反彈。常見的解釋是，想買的人變多了。</li>
+  <li><strong>壓力</strong>：以前漲到這一帶，曾經被擋下來。常見的解釋是，想賣的人變多了。</li>
+</ul>
+
+    <p>重點是「這一帶」。支撐壓力是<strong>一個區域</strong>，不是一條精準的線。差一點沒碰到，或稍微戳過頭，都很常見。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>二、支撐壓力怎麼畫？先找這三個地方</h2>
+
+    <div class="table-wrap">
+<table class="data-table">
+  <thead><tr>
+    <th>找哪裡</th>
+    <th>為什麼值得注意</th>
+  </tr></thead>
+  <tbody>
+  <tr>
+    <td><strong>前高、前低</strong></td>
+    <td>上一波漲到的高點、跌到的低點。不少人會記得，回到同一個地方就會特別注意</td>
+  </tr>
+  <tr>
+    <td><strong>價格反覆來回的地方</strong></td>
+    <td>價格曾經在這一帶來回很久，可能有不少人的成本在附近。價格回來時，有人想解套（回到成本、不賠出場），有人想再買</td>
+  </tr>
+  <tr>
+    <td><strong>整數關卡</strong></td>
+    <td>30,000、50,000 這種數字好記，可能有不少人會注意</td>
+  </tr>
+  </tbody>
+</table>
+</div>
+
+    <p>在外匯市場，連專業機構公布的價位，尾數也常常是 0 或 5。</p>
+
+    <p><strong>研究量到的：</strong>前面那份 2000 年的研究，統計了六家機構公布的外匯支撐壓力，<strong>超過七成的尾數是 0，96% 的尾數是 0 或 5</strong>。如果是隨便挑的，應該只有一成和兩成。</p>
+
+    <p><strong>我們的推論：</strong>比特幣交易者也可能有類似的偏好。不過，這份研究只量到外匯機構公布的價位集中在某些尾數，不代表整數就比較守得住。</p>
+
+    <p>第一次畫，可以這樣練習：</p>
+
+    <ol>
+  <li>打開比特幣以前的<strong>日線圖</strong>（一根 K 棒代表一天），找出幾個明顯的低點。</li>
+  <li>如果有幾個低點落在差不多的價格，用長方形把這一帶框起來。</li>
+  <li>把長方形往右拉，看看後來價格回到這裡時，發生了什麼事。</li>
+</ol>
+
+    <p>找壓力就反過來，改看明顯的高點。下面第三節那張圖的金色橫帶，也是這樣框的：下緣看 2021 年的低點，上緣看 2023 年的高點，是事後畫的。</p>
+
+    <p>畫的時候記得三件事：</p>
+
+    <ol>
+  <li><strong>畫成一個區域，不要只畫一條線。</strong></li>
+  <li><strong>先看日線、週線，再看小時線。</strong>先看清楚大段的漲跌，再看細節。</li>
+  <li><strong>留下最明顯的幾個就好。</strong>整張圖都是線，每個價位看起來都像支撐，等於沒畫。</li>
+</ol>
+
+    <p>這是最基本的畫法。支撐壓力要跟 K 棒一起看，K 棒怎麼讀，可以先看〈<a href="naked-k-trading-introduction.html" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">裸 K 交易入門</a>〉。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>三、用比特幣的 30,000，看懂支撐和壓力</h2>
+
+    <figure class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl shadow-amber-400/10 my-8">
+        <a href="assets/sr-c1-btc-30000.jpg" target="_blank" rel="noopener" aria-label="開啟原尺寸圖片">
+          <img src="assets/sr-c1-btc-30000.jpg?v=1" alt="比特幣 2021～2023 年走勢：30,000 附近在 2021 年三波都撐住，2022 年 6 月跌破後最低到 17,622，2023 年變成壓力" class="w-full h-auto" loading="lazy">
+        </a>
+        <figcaption class="bg-slate-900 text-slate-500 text-xs text-center py-3 px-4 italic leading-relaxed">同一個價位，三種結果。金色區域是 28,800～31,800。資料：幣安 BTC/USDT 現貨日線，2021/4/15～2023/12/15。<span class="not-italic text-slate-600"> · 圖看不清楚？點一下開原圖</span></figcaption>
+      </figure>
+
+    <div class="table-wrap">
+<table class="data-table">
+  <thead><tr>
+    <th>時間</th>
+    <th>碰到 30,000 附近</th>
+    <th>後來怎麼了</th>
+  </tr></thead>
+  <tbody>
+  <tr>
+    <td>2021/5/19</td>
+    <td>最低 30,000</td>
+    <td>隔天彈到 42,452</td>
+  </tr>
+  <tr>
+    <td>2021/6/22</td>
+    <td>最低 28,805</td>
+    <td>一週後彈到 36,600</td>
+  </tr>
+  <tr>
+    <td>2021/7/20</td>
+    <td>最低 29,278，收盤 29,790</td>
+    <td>8/1 彈到 42,599，11/10 漲到 <strong>69,000</strong></td>
+  </tr>
+  <tr>
+    <td>2022/5/12</td>
+    <td>最低 26,700，收盤 29,030</td>
+    <td>接下來一個月，最高只到 32,399</td>
+  </tr>
+  <tr>
+    <td>2022/6/11</td>
+    <td>收盤 28,425，之後十個月沒再回到 30,000</td>
+    <td>一週後最低 <strong>17,622</strong></td>
+  </tr>
+  <tr>
+    <td>2023/4/14</td>
+    <td>漲回來，最高 31,000</td>
+    <td>被擋下來，6/15 跌到 24,800</td>
+  </tr>
+  <tr>
+    <td>2023/7/13</td>
+    <td>又漲回來，最高 31,804</td>
+    <td>又被擋下來，9/11 跌到 24,901</td>
+  </tr>
+  <tr>
+    <td>2023/10/23</td>
+    <td>收盤 33,070，站上去了</td>
+    <td>2024/3/14 漲到 73,777</td>
+  </tr>
+  </tbody>
+</table>
+</div>
+
+    <p>（7/20、7/21 連續兩天跌到 30,000 以下，這裡算同一波。）</p>
+
+    <p>同樣是 30,000，2021 年是支撐，2022 年跌破，2023 年變成壓力，最後又被突破。</p>
+
+    <p>如果在 2022 年只記得「30,000 守過三次，這次也會守住」，從 6/11 的收盤價算，一週內還會再跌 <strong>38%</strong>。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>四、為什麼跌到支撐，還會繼續跌？</h2>
+
+    <p><strong>可能原因一：願意接手的人變少了。</strong></p>
+
+    <p>支撐要撐得住，得有人願意在這裡買。一種可能是：價格每次跌到這一帶，都有一部分買單成交；如果後來願意買的人變少，想賣的人又多，再跌回來時就可能撐不住。所以，<strong>碰越多次，不一定越牢</strong>。</p>
+
+    <p>2018 年的 6,000 美元附近，前後撐了九個月，最後還是跌破：</p>
+
+    <figure class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl shadow-amber-400/10 my-8">
+        <a href="assets/sr-c2-btc-6000.jpg" target="_blank" rel="noopener" aria-label="開啟原尺寸圖片">
+          <img src="assets/sr-c2-btc-6000.jpg?v=1" alt="比特幣 2018 年在 6,000 美元附近撐了九個月，四次反彈 92%、46%、25%、11%，11/16 收盤跌破後最低到 3,156" class="w-full h-auto" loading="lazy">
+        </a>
+        <figcaption class="bg-slate-900 text-slate-500 text-xs text-center py-3 px-4 italic leading-relaxed">守過很多次，最後還是跌破。反彈次數和幅度會因算法不同而改變，不能拿來預測。資料：幣安 BTC/USDT 現貨日線，2018/2/1～12/31。<span class="not-italic text-slate-600"> · 圖看不清楚？點一下開原圖</span></figcaption>
+      </figure>
+
+    <div class="table-wrap">
+<table class="data-table">
+  <thead><tr>
+    <th>第幾次</th>
+    <th>那一波最低</th>
+    <th>之後最高收盤</th>
+    <th>彈了多少</th>
+  </tr></thead>
+  <tbody>
+  <tr>
+    <td>1</td>
+    <td>6,000（2/6）</td>
+    <td>11,515（3/4）</td>
+    <td>+91.9%</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>5,750（6/24）</td>
+    <td>8,397（7/24）</td>
+    <td>+46.0%</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>5,880（8/14）</td>
+    <td>7,359（9/4）</td>
+    <td>+25.2%</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>6,111（9/8）</td>
+    <td>6,759（10/16）</td>
+    <td>+10.6%</td>
+  </tr>
+  </tbody>
+</table>
+</div>
+
+    <p>11/16 收盤 5,656，跌出了這一帶。12/15 最低到 <strong>3,156</strong>，從 6,000 算起跌了 47%。</p>
+
+    <p>這張表把 5,750～6,250 當成觀察的區域，中間收盤反彈超過兩成，才算新的一次。<strong>如果門檻改成一成，次數會變成八次，幅度也不會剛好一路變小。</strong>所以它只能說明「守過很多次也可能跌破」，不能拿來預測下一次。光看價格，也沒辦法確認當時想買的人是不是真的變少了。</p>
+
+    <p><strong>可能原因二：停損單可能集中在支撐下面。</strong></p>
+
+    <p>這裡說的停損賣單，是事先設好，價格跌到某個價位就會觸發賣出的單子。實際成交的價格可能跟設定的不一樣，也可能沒成交。</p>
+
+    <p><strong>研究量到的：</strong>紐約聯邦準備銀行那份停損單研究，看了一家大型外匯銀行的成交紀錄，發現停損賣單常常集中在整數價位的下面一點點；價格穿過整數之後，走勢也特別快。作者自己也說，這是統計上的關聯，沒辦法證明就是停損單造成的。</p>
+
+    <p><strong>我們的推論：</strong>如果不少人注意同一個支撐，又把停損設在附近，跌破時就可能有一批賣單接連被觸發，讓跌勢加快。不過，我們沒有比特幣的下單資料可以確認這件事。</p>
+
+    <p><strong>研究提醒：支撐本來就不是每次都有效。</strong></p>
+
+    <figure class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl shadow-amber-400/10 my-8">
+        <a href="assets/sr-c3-bounce-rate.jpg" target="_blank" rel="noopener" aria-label="開啟原尺寸圖片">
+          <img src="assets/sr-c3-bounce-rate.jpg?v=1" alt="外匯研究：碰到價位 15 分鐘後還在原來那一邊的比例，機構公布的支撐壓力 60.8%，隨機價位 56.2%" class="w-full h-auto" loading="lazy">
+        </a>
+        <figcaption class="bg-slate-900 text-slate-500 text-xs text-center py-3 px-4 italic leading-relaxed">碰到價位 15 分鐘後，價格還在原來那一邊的比例，兩者相差 4.6 個百分點。這是外匯研究，不能當成比特幣的勝率。資料：Osler（2000），紐約聯邦準備銀行《Economic Policy Review》，1996/1～1998/3 外匯資料。<span class="not-italic text-slate-600"> · 圖看不清楚？點一下開原圖</span></figcaption>
+      </figure>
+
+    <p><strong>研究量到的：</strong>2000 年那份研究，拿六家機構每天公布給客戶的外匯支撐壓力，跟電腦隨機挑的價位比：</p>
+
+    <ul>
+  <li>碰到<strong>機構公布的價位</strong>，15 分鐘後還守在原來那一邊的，平均 <strong>60.8%</strong>。</li>
+  <li>碰到<strong>隨機挑的價位</strong>，也有 <strong>56.2%</strong>。</li>
+</ul>
+
+    <p>作者的結論是，機構公布的價位確實有助於預測當天的走勢會在哪裡停下來，但各家機構的準度不同。</p>
+
+    <p>換個角度看，碰到機構公布的價位，<strong>每 10 次大約有 4 次，15 分鐘後價格已經不在原來那一邊</strong>。這不代表之後一定會繼續跌或繼續漲。這也是 1996～1998 年的外匯短線資料，不能直接當成比特幣的機率。</p>
+
+    <p><strong>我們的推論：</strong>就算是專業機構公布的價位，也不是每次都守得住。放到比特幣上，也不該當成一定會守住。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>五、到了支撐，要看什麼？</h2>
+
+    <p>教練在 2026/11/3 的直播講過這件事。當時他看的是美股標普 500，不是比特幣。我們借這個觀念，回頭看比特幣的例子。</p>
+
+    <div class="pull-quote">「不是說我一跌到目標價支撐，獲得支撐就準備大噴，其實不是喔。是到支撐之後要看表現，跟看結構。」</div>
+
+    <p>（「大噴」就是大漲。）</p>
+
+    <p>拿 30,000 那個例子，把 2021 年和 2022 年擺在一起，可以看到幾個不同的地方。下面這三個問題是我們整理的，不是教練的原話。</p>
+
+    <div class="table-wrap">
+<table class="data-table">
+  <thead><tr>
+    <th>看什麼</th>
+    <th>2021 年 5～7 月三波（撐住）</th>
+    <th>2022 年 5～6 月（跌破）</th>
+  </tr></thead>
+  <tbody>
+  <tr>
+    <td><strong>表現</strong>：碰到之後，彈得有沒有力？</td>
+    <td>三波分別從低點彈了 41.5%、27.1%、45.5%</td>
+    <td>從低點彈了 21.3%，最高到 32,399</td>
+  </tr>
+  <tr>
+    <td><strong>結構</strong>：反彈的高點，比前一個高還是低？</td>
+    <td>5/10 是 59,500，之後降到 42,452、36,600；第三波彈到 42,599，才高過前一個</td>
+    <td>4/21 是 42,976，5/31 彈到 32,399，比前一個低，6 月接著跌破</td>
+  </tr>
+  <tr>
+    <td><strong>收盤</strong>：收在 30,000 以下，還是連圖上的金色區域（28,800～31,800）都跌出去了？</td>
+    <td>7/20 收在 29,790，還在區域裡，隔天收回 32,145</td>
+    <td>5/18 收在 28,715、5/27 收在 28,630，都跌出區域，後來又拉回；6/11 收在 28,425，一週後最低到 17,622，之後十個月沒再回到 30,000</td>
+  </tr>
+  </tbody>
+</table>
+</div>
+
+    <p>（反彈幅度分別算到 2021/5/20、6/29、8/1 和 2022/5/31 的盤中高點。這些點都是事後挑的，每段天數不同。）</p>
+
+    <p>最後一列有兩個重點：跌到 30,000 以下，跟跌出整個支撐區域，是兩件事；<strong>就算收盤跌出區域，之後也可能再拉回來</strong>。三個問題都沒有一翻兩瞪眼的答案，好處是不用先猜漲跌，等價格走出來再看。</p>
+
+    <p>要老實說的是：這是事後回頭看歷史，當下沒有這麼清楚；例子也只有幾次，<strong>不能當成買賣訊號，也算不出勝率</strong>。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>六、支撐跌破之後，為什麼可能變成壓力？</h2>
+
+    <p>再看一次 30,000。2022 年 6 月跌破之後，比特幣隔了十個月才漲回來，2023 年 4 月和 7 月，兩次都在 31,000～31,800 這一帶被擋住。</p>
+
+    <p>常見的解釋是：當初在 30,000 附近買的人，已經被套了好幾個月。好不容易漲回來，有些人想的是「終於不賠了，趕快賣掉」。這樣想的人夠多，這一帶就可能變成壓力。</p>
+
+    <p>不過，光看價格沒辦法確認是誰在賣，也不是每個跌破的支撐都會變成壓力。</p>
+
+    <p>反過來也一樣。壓力被突破、站穩之後，也可能變成支撐。</p>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>七、新手最常犯的四個錯</h2>
+
+    <ol>
+  <li><strong>把支撐當成一條線。</strong>跌破一點點就覺得完了，或差一點沒碰到就覺得不準。</li>
+  <li><strong>一碰到支撐就買，沒想過跌破了怎麼辦。</strong>進場之前，要先想好看錯的時候最多虧多少。</li>
+  <li><strong>覺得守過很多次，就一定守得住。</strong>2018 年的 6,000 附近撐了九個月，最後還是跌破。</li>
+  <li><strong>畫太多線。</strong>每個價位都是支撐，就等於沒有支撐。</li>
+</ol>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>八、常見問題</h2>
+
+    <p><strong>支撐壓力要看哪個週期？</strong></p>
+
+    <p>沒有標準答案。剛開始可以先從日線看起，找出最明顯的幾個區域，再看小一點的週期。</p>
+
+    <p><strong>有沒有指標可以自動畫支撐壓力？</strong></p>
+
+    <p>很多看盤軟體都有。不過指標是用過去的價格算出來的，它能告訴你「以前在哪裡停過」，不能告訴你「這次會不會停」。碰到之後怎麼走，還是要自己看。</p>
+
+    <p><strong>跌破多少才算真的跌破？</strong></p>
+
+    <p>沒有統一的數字。可以先分清楚兩件事：盤中戳破又拉回來，跟當天收盤還在支撐下面，意思不一樣。就算收在下面，隔天也可能又拉回來。</p>
+
+    <div class="warning-card my-8">
+<p><strong>這篇是教學和歷史整理，不是買賣建議</strong></p>
+
+    <p>文中的價位都是過去的例子，不代表現在的支撐或壓力，歷史也不一定重演。支撐隨時可能失效，加密貨幣價格波動劇烈，交易有虧損風險。本文非投資建議，請自行評估並控管風險。</p>
+
+    <p>※ 本文文字由 AI 協助整理，數字由研究室用公開資料重算或核對；數據圖用公開資料繪製，封面是示意圖</p>
+</div>
+
+    <hr class="border-slate-800 my-10">
+
+    <h2>想自己畫一次看看？</h2>
+
+    <p>看懂文字，跟自己在圖上畫得出來，中間還差一段練習。</p>
+
+    <p>加入<a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">官方 LINE@&#8599;</a>，可以預約一對一的<strong>免費交易規則健檢</strong>：教練會用歷史案例示範支撐壓力的概念，帶你看圖表練習範本怎麼標註，也可以把你最困擾的交易問題拿來問（不評論持倉、不給買賣建議）。</p>
+  </article>
+
+  <div class="max-w-3xl mx-auto px-4 pb-12">
+    <div class="grid md:grid-cols-2 gap-4">
+      <a href="naked-k-trading-introduction.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-amber-400/50 transition">
+        <div class="text-xs text-slate-500 mb-1">交易基礎 · 裸 K 入門</div>
+        <div class="font-bold text-white text-sm">裸K交易入門：為什麼不需要指標也能判斷行情？</div>
+      </a>
+      <a href="trading-demons-13-leverage.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-amber-400/50 transition">
+        <div class="text-xs text-slate-500 mb-1">交易心魔 · 槓桿</div>
+        <div class="font-bold text-white text-sm">槓桿：它不放大你的判斷，只放大你錯的速度</div>
+      </a>
+    </div>
+  </div>
+
+  <section class="py-16 bg-gradient-to-b from-slate-950 to-slate-900 reveal">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">看懂支撐壓力，<span class="text-amber-400">從自己畫一次開始</span></h2>
+      <p class="text-slate-400 mb-8 text-lg">先預約免費交易規則健檢，讓教練用歷史案例帶你實際看一次。</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="inline-block bg-amber-400 text-slate-900 font-bold text-lg px-8 py-4 rounded-xl hover:bg-amber-300 transition shadow-lg shadow-amber-400/20">加 LINE@ 預約免費交易規則健檢 &rarr;</a>
+        <a href="../course.html" class="inline-block border border-slate-600 text-slate-300 font-semibold text-lg px-8 py-4 rounded-xl hover:border-amber-400 hover:text-amber-400 transition">了解一對一課程</a>
+      </div>
+      <p class="mt-6 text-xs text-slate-600 max-w-2xl mx-auto leading-relaxed">免費交易規則健檢＝交易規則教育診斷，不提供標的、價格、倉位或買賣建議。本文屬教育性質，<strong>不構成任何投資建議或買賣建議</strong>，也不代表會有任何報酬。加密貨幣價格波動劇烈，交易有虧損風險，請自行控管風險。請參閱本站<a href="../risk-disclosure.html" class="hover:text-slate-400 underline">風險揭露聲明</a>。</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 pt-10 pb-28 md:pb-10">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <img src="../assets/logo-full.png" alt="CTA Logo" class="h-12">
+          <div><div class="font-bold text-white">交易幣修課</div><div class="text-xs text-slate-500">Crypto Trading Academy</div></div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-400">
+          <a href="../terms.html" class="hover:text-white transition">服務條款</a>
+          <a href="../privacy.html" class="hover:text-white transition">隱私政策</a>
+          <a href="../risk-disclosure.html" class="hover:text-white transition">風險揭露</a>
+          <a href="https://youtube.com/@CTA1491" target="_blank" rel="noopener" class="hover:text-white transition">YouTube</a>
+          <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="hover:text-white transition">聯繫我們</a>
+          <a href="https://t.me/CryptoTradingAcademy9319" target="_blank" rel="noopener" class="hover:text-white transition">Telegram</a>
+        </div>
+      </div>
+      <div class="mt-6 text-xs text-slate-600 text-center">&copy; 2026 交易幣修課 Crypto Trading Academy. All rights reserved.</div>
+      <div class="mt-3 text-xs text-slate-600 text-center max-w-3xl mx-auto">本網站提供交易教育課程及自動化放貸工具（SaaS），非投資顧問、非代操服務。不保證任何收益率，過往績效不代表未來表現。使用前請閱讀<a href="../risk-disclosure.html" class="text-slate-500 hover:underline">風險揭露聲明</a>。</div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-0 left-0 right-0 bg-slate-950/95 backdrop-blur border-t border-slate-800 p-3 md:hidden z-40">
+    <a href="../course.html" class="block text-center bg-amber-400 text-slate-900 font-bold py-3 rounded-xl">裸 K 關鍵價位課程 &rarr;</a>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        reveals.forEach(function(el) { observer.observe(el); });
+      } else { reveals.forEach(function(el) { el.classList.add('visible'); }); }
+    });
+    document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
