@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "day": "2026-12-25",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 17.7,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "FIGHT": -12.5,
+            "POWER": 12.5,
+            "STRK": 12.5,
+            "RIVER": 12.5,
+            "SKYAI": 12.5,
+            "INIT": 12.5,
+            "HOME": 12.5,
+            "AKE": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 0.72,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -10.0,
+            "ETH": -6.0,
+            "SOL": -3.0,
+            "BNB": -3.0,
+            "HYPE": 4.0,
+            "QQQ": 4.0
+          },
+          "reason": "續抱並微調原有空單，略加HYPE多單；新增QQQ多單分散風險，保留七成現金防反轉。",
+          "outcome": -0.65,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣(BTC/ETH/SOL)維持空頭趨勢與規則訊號一致，現有空單持續抱牢，總曝險微調至45%控制風險。",
+          "outcome": -1.55,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "STRK": 10.0,
+            "POWER": 9.0,
+            "QNT": 7.0,
+            "BTC": -6.0,
+            "ENA": 6.0,
+            "RIVER": 5.0,
+            "ETH": -5.0,
+            "FIGHT": -5.0,
+            "SOL": -4.0,
+            "MU": -3.0,
+            "HYPE": 3.0,
+            "TAO": -3.0,
+            "INIT": 2.0,
+            "LINK": -2.0,
+            "QQQ": 2.0,
+            "1000PEPE": 2.0,
+            "SOXL": 2.0,
+            "NVDA": -1.0,
+            "SKYAI": 1.0
+          },
+          "reason": "持倉已虧5.96%,市場震盪劇烈。保留強勢多頭(STRK/POWER/ENA/RIVER),強化高波動短線(FIGHT、HYPE加碼);弱化空頭曝險(BTC/ETH/SOL各減1%),降至75%曝險留18%現金機動應對。認損止跌優先。",
+          "outcome": 0.79,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "XAU": 30.0,
+            "QQQ": 25.0,
+            "HYPE": 10.0,
+            "BTC": -5.0
+          },
+          "reason": "略增現有XAU、QQQ多倉；BTC近30日偏弱，保留小額空倉。新增HYPE多倉，留30%現金控風險。",
+          "outcome": -0.09,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "RIVER": 8.0,
+            "INIT": 6.0,
+            "STRK": 6.0,
+            "QNT": 5.0,
+            "ENA": 4.0,
+            "HYPE": 3.0,
+            "ZEC": 3.0,
+            "1000PEPE": 3.0,
+            "BTC": -6.0,
+            "ETH": -3.0,
+            "TAO": -3.0,
+            "SOL": -2.0,
+            "BNB": -2.0,
+            "XAU": -2.0,
+            "UNI": -1.0,
+            "SNDK": -1.0
+          },
+          "reason": "止損虧損部位(QNT -18.8%)同步減碼做空(BTC、ETH、TAO)降擁擠度。保留核心多頭(RIVER、INIT、STRK),增加現金緩衝至43%應對波動。近期波動率高,優先存活。",
+          "outcome": 1.08,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 4.54,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "FIGHT": 10.0,
+            "POWER": 10.0,
+            "STRK": 10.0,
+            "RIVER": 10.0,
+            "SKYAI": 10.0,
+            "INIT": 10.0,
+            "HOME": 10.0,
+            "AKE": 10.0,
+            "EDEN": 10.0,
+            "ENA": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -0.23,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-24",
       "next_day": null,
       "crowding": {
@@ -24409,5 +24551,5 @@
       }
     }
   ],
-  "total_days": 155
+  "total_days": 156
 }
