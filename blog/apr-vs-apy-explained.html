@@ -419,14 +419,14 @@
 
       <div class="bg-slate-800 border border-amber-400/30 rounded-xl p-6 my-6">
         <p class="text-amber-400 font-semibold mb-2">真實 APY ≈ 帳面 APR × 0.85 × 資金利用率</p>
-        <p class="mb-0">這是一個粗略但很實用的心算公式。0.85 來自平台抽成；資金利用率取決於空窗與撮合效率，手動操作常落在 70–85%，自動化操作可拉到 95% 以上。</p>
+        <p class="mb-0">這是一個粗略但很實用的心算公式。0.85 來自平台抽成；資金利用率取決於空窗與撮合效率，每個人不一樣。</p>
       </div>
 
       <!-- 市場狀況 -->
       <h2 class="text-2xl font-bold text-white">不同市場狀況下，利率怎麼變？</h2>
 
       <h3 class="text-xl font-bold text-amber-400">牛市</h3>
-      <p>市場樂觀時，槓桿做多需求旺盛，借貸利率快速攀升，甚至出現單日飆升數倍的情況。這是放貸方最甜蜜的時期，但也容易因為資金快速被搶走而錯過尖峰。</p>
+      <p>市場樂觀時，槓桿做多需求旺盛，借貸利率快速攀升，甚至出現單日飆升數倍的情況。這時利率通常較高，但也容易因為資金快速被搶走而錯過尖峰。</p>
 
       <h3 class="text-xl font-bold text-amber-400">熊市</h3>
       <p>恐慌期偶爾會出現槓桿做空需求暴漲，短期放貸利率同樣可能走高；但若市場進入長期下跌，整體交易量縮，利率也會同步走低。</p>
@@ -445,33 +445,35 @@
         <li><strong class="text-white">利率低迷時</strong>：用短天期（2 天），保持資金靈活，等下一波利率上揚立刻接得到。</li>
       </ul>
 
-      <p>這套邏輯很單純，但人在盤面前常常做反——利率高時怕被套、不敢鎖；利率低時想凹個高的，結果一直掛不成。這就是為什麼自動化很重要。</p>
+      <p>這套邏輯很單純，但人在盤面前常常做反——利率高時怕被套、不敢鎖；利率低時想凹個高的，結果一直掛不成。手動放貸時，這套判斷要自己做；機器人怎麼掛，看下面。</p>
 
       <!-- CTA 機器人帶入 -->
-      <h2 class="text-2xl font-bold text-white">CTA 放貸機器人怎麼幫你逼近帳面 APR？</h2>
+      <h2 class="text-2xl font-bold text-white">CTA 放貸機器人怎麼運作？</h2>
 
-      <p>了解上面這些原理後，回頭看 CTA 放貸機器人 v3.2 的幾個機制，意義就會非常清楚：</p>
+      <p>CTA 放貸機器人 v3.2 有這幾個機制：</p>
 
       <div class="space-y-4 my-6">
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
-          <h4 class="text-white font-semibold mb-1">需求導向智能天數</h4>
-          <p class="text-sm mb-0">機器人讀取市場利率高低，自動決定該掛 2 天還是 30 天。低利率時短天期保持靈活，高利率時拉長鎖住甜頭，不需要你盯盤判斷。</p>
+          <h4 class="text-white font-semibold mb-1">長短天期搭配</h4>
+          <p class="text-sm mb-0">大部分資金掛長天期（入門、標準版預設最長 30 天，專業版以上預設最長 120 天），小部分掛 2 到 7 天，保留彈性。金額較小時（還沒借出去、也還沒掛單的錢不到約 1,200 美元），只會掛 1 筆 2 天的短天期。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">動態多層拆單</h4>
-          <p class="text-sm mb-0">把資金切成多個小單，從相對保守到偏進取的利率區間都掛上去。市場利率不論在哪個價位，總有一部分資金能成交，撮合問題大幅減少。</p>
+          <p class="text-sm mb-0">資金會自動分成幾筆掛單，每筆的利率和天期可能不同，大多是 3 到 6 筆；金額小的只掛 1 筆。不一定每一筆都會成交。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">飆升偵測</h4>
-          <p class="text-sm mb-0">當訂單簿出現異常飆升訊號（例如槓桿需求瞬間暴增），系統自動把空閒資金往高利率區間推，不錯過短時間的甜頭區。</p>
+          <p class="text-sm mb-0">系統會看最新成交利率比平均高出多少，約每 10 秒看一次。還沒借出去、也還沒掛單的錢約 3,000 美元以上時，才會先留約 5%，準備利率突然升高時用。利率突然升高時，預留的錢不一定會馬上掛出去。還沒掛出去的錢（連預留一起算）不到融資錢包總額（含已經借出去的）的 2% 時，通常會先留著，之後夠了才可能掛。利率突然升高的當下，也不會去動已經掛著的單。掛的利率不一定比平常高，能不能借出去，要看市場。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">自動續借</h4>
-          <p class="text-sm mb-0">每筆到期後幾秒內重新掛單，把空窗期壓到趨近於零。這是讓「實際 APY 接近帳面 APR」最關鍵的一步。</p>
+          <p class="text-sm mb-0">每筆到期、資金回到融資錢包後，機器人會自動重新掛單，減少手動重掛的空窗（金額很小的，會等累積夠了才掛）。</p>
         </div>
       </div>
 
-      <p>實際情況中，加密放貸的複利效果取決於資金運用效率。機器人不會幫你變出市場上不存在的利率，但它能幫你把「應得的、市場上真的有的」那一份，盡可能完整地拿到手。</p>
+      <p>剛開通的帳號會先用另一種掛法：天數和利率都跟著當時的市場走，利率低掛短天期、利率高才掛長天期，最多分 10 筆。由我們打開新掛法後，才會改成上面說的掛法。</p>
+
+      <p>實際情況中，加密放貸的複利效果取決於資金運用效率。機器人不會幫你變出市場上不存在的利率，實際拿到多少，還是看市場。</p>
 
       <!-- FAQ -->
       <h2 class="text-2xl font-bold text-white">常見問題 FAQ</h2>
@@ -489,7 +491,7 @@
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：APY 算出來這麼漂亮，現實中真能做到嗎？</h3>
-          <p>理論上限是公式算出來的數字，現實中會被空窗、撮合、抽成三件事拉低。手動操作一般只能達到帳面 APR 的 65–80%；搭配自動化工具則有機會拉到 90% 以上，但仍取決於市場狀況。沒有人能保證收益率。</p>
+          <p>理論上限是公式算出來的數字，現實中會被空窗、撮合、抽成三件事拉低。實際會少多少，要看市場狀況和操作方式。沒有人能保證收益率。</p>
         </div>
 
         <div>
@@ -511,7 +513,7 @@
 
       <!-- CTA -->
       <div class="bg-gradient-to-br from-slate-800 to-slate-900 border border-amber-400/30 rounded-2xl p-8 md:p-10 text-center my-12">
-        <h2 class="text-2xl font-bold text-white mb-3">想讓實際 APY 盡量逼近帳面 APR？</h2>
+        <h2 class="text-2xl font-bold text-white mb-3">想了解放貸機器人怎麼運作？</h2>
         <p class="text-slate-400 mb-6 max-w-lg mx-auto">免費註冊交易幣修課帳號，連結 Bitfinex API，讓 v3.2 機器人 24 小時自動處理續借、拆單與利率偵測。</p>
         <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=apr-vs-apy-explained&utm_content=register-body"
            class="inline-block bg-amber-400 text-slate-900 font-bold px-8 py-3 rounded-lg hover:bg-amber-300 transition text-lg">

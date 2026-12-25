@@ -408,7 +408,7 @@
 
       <p>剛開始可以手動，感受一下整個流程。但長期來說，手動有幾個結構性問題：（完全手動、沒有開平台自動續借時）到期後重新掛單需要你在線上、利率最佳化要靠經驗、半夜的高利率時段你睡覺了就錯過。</p>
 
-      <p>CTA 自己開發的放貸自動化工具（付費訂閱，CTA 因此有收入），會參考<strong class="text-white">訂單簿</strong>（也就是目前市場上的借貸報價分布）計算掛單利率、用<strong class="text-white">動態多層拆單</strong>分散到不同金額與天期，並依市場需求調整放貸天數（利率低時偏短天期、需求高時可設較長天期）。它不託管資金，你的錢一直在自己的 Bitfinex 帳戶；但工具會依你給的 API 權限掛單、取消還沒成交的掛單，所以金鑰本身也要妥善保管。工具不保證拿到最高利率、提高收益或持續成交。</p>
+      <p>CTA 自己開發的放貸自動化工具（付費訂閱，CTA 因此有收入）。USD 的長天期利率，最低那筆固定，其他參考最近幾天的<strong class="text-white">實際成交</strong>；USDT 和短天期用固定的掛單利率。工具會用<strong class="text-white">動態多層拆單</strong>分散到不同金額與天期：大部分掛長天期，小部分掛 2 到 7 天；還沒借出去、也還沒掛單的錢不到約 1,200 美元時，只掛 1 筆 2 天。剛開通的帳號會先用另一種掛法：天數和利率都跟著當時的市場走，利率低掛短天期、利率高才掛長天期，最多分 10 筆。由我們打開新掛法後，才會改成上面說的掛法。它不託管資金，你的錢一直在自己的 Bitfinex 帳戶；但工具會依你給的 API 權限掛單、取消還沒成交的掛單，所以金鑰本身也要妥善保管。工具不保證拿到最高利率、提高收益或持續成交。</p>
 
       <!-- FAQ -->
       <h2 class="text-2xl font-bold text-white">常見問題（FAQ）</h2>
@@ -436,7 +436,7 @@
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：跟其他自動放貸工具比，CTA 的差別？</h3>
-          <p>我們的做法是：(1) 依訂單簿深度定價、動態拆單，不是固定幾層掛單；(2) 會偵測利率突然升高的時段並調整掛單；(3) 訂閱制收費、不從利息抽成。各家工具的做法不同，沒有哪一種保證收益較高。詳細運作機制請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-bitfinex-best-for-beginners&utm_content=register-body" class="text-amber-400 hover:underline">登入會員後台</a>查看。</p>
+          <p>我們的做法是：(1) USD 的長天期利率，最低那筆固定，其他參考最近幾天的實際成交，USDT 和短天期用固定的掛單利率（剛開通的帳號先用另一種掛法，天數和利率跟著當時的市場走），並依資金大小動態拆單；(2) 會偵測利率突然升高的時段；(3) 訂閱制收費、不從利息抽成。還沒借出去、也還沒掛單的錢約 3,000 美元以上時，才會先留約 5%，準備利率突然升高時用。利率突然升高時，預留的錢不一定會馬上掛出去。還沒掛出去的錢（連預留一起算）不到融資錢包總額（含已經借出去的）的 2% 時，通常會先留著，之後夠了才可能掛。利率突然升高的當下，也不會去動已經掛著的單。掛的利率不一定比平常高，能不能借出去，要看市場。各家工具的做法不同，沒有哪一種保證收益較高。詳細運作機制請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-bitfinex-best-for-beginners&utm_content=register-body" class="text-amber-400 hover:underline">登入會員後台</a>查看。</p>
         </div>
       </div>
 

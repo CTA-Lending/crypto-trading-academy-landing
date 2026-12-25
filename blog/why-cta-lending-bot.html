@@ -12,14 +12,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CTA 放貸機器人優勢解析：為什麼選擇我們？ — 交易幣修課</title>
-  <meta name="description" content="CTA 放貸機器人 v3.2 完整優勢解析。手動放貸、FRR 自動放貸、CTA 放貸機器人三方對比，深入解說訂單簿深度定價、動態多層拆單、飆升偵測等六大核心功能。">
+  <meta name="description" content="CTA 放貸機器人 v3.2 完整優勢解析。手動放貸、FRR 自動放貸、CTA 放貸機器人三方對比，深入解說利率計算、動態多層拆單、飆升偵測等六大核心功能。">
   <meta name="keywords" content="CTA放貸機器人,自動放貸,Bitfinex放貸機器人,Bitfinex lending bot,智能放貸,放貸自動化,被動收入,加密貨幣放貸">
   <link rel="canonical" href="https://crypto-trading-academy.com/blog/why-cta-lending-bot.html">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:title" content="CTA 放貸機器人優勢解析：為什麼選擇我們？">
-  <meta property="og:description" content="從手動放貸的痛點談起，深入解析 CTA 放貸機器人 v3.2 的訂單簿深度定價、動態拆單、飆升偵測等六大核心功能，以及為什麼 CEO 自己也在用同一套系統。">
+  <meta property="og:description" content="從手動放貸的痛點談起，深入解析 CTA 放貸機器人 v3.2 的利率計算、動態拆單、飆升偵測等六大核心功能，以及為什麼 CEO 自己也在用同一套系統。">
   <meta property="og:url" content="https://crypto-trading-academy.com/blog/why-cta-lending-bot.html">
   <meta property="og:image" content="https://crypto-trading-academy.com/assets/logo-full.png">
   <meta property="og:site_name" content="交易幣修課 Crypto Trading Academy">
@@ -33,7 +33,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "CTA 放貸機器人優勢解析：為什麼選擇我們？",
-    "description": "CTA 放貸機器人 v3.2 完整優勢解析。手動放貸、FRR 自動放貸、CTA 放貸機器人三方對比，深入解說訂單簿深度定價、動態多層拆單、飆升偵測等六大核心功能。",
+    "description": "CTA 放貸機器人 v3.2 完整優勢解析。手動放貸、FRR 自動放貸、CTA 放貸機器人三方對比，深入解說利率計算、動態多層拆單、飆升偵測等六大核心功能。",
     "image": "https://crypto-trading-academy.com/assets/logo-full.png",
     "datePublished": "2026-04-30",
     "dateModified": "2026-12-25",
@@ -243,7 +243,7 @@
       <!-- 開場白 -->
       <p class="text-lg text-white"><strong>半夜兩點，Bitfinex 利率突然從 0.04% 飆到 0.12%——只持續 30 分鐘。手動操作的人在睡覺，錯過了。這就是為什麼有 CTA 放貸機器人。</strong></p>
 
-      <p>放貸這件事，看起來簡單：把穩定幣丟到 Bitfinex 的 Funding Wallet，掛個利率，等借款人吃單。但實際做過的人都知道，魔鬼藏在細節裡 —— 你掛的利率合不合理？睡覺時資金有沒有閒置？利率飆升那幾分鐘你能不能即時抓到？</p>
+      <p>放貸這件事，看起來簡單：把穩定幣丟到 Bitfinex 的 Funding Wallet，掛個利率，等借款人吃單。但實際做過的人都知道，魔鬼藏在細節裡 —— 你掛的利率合不合理？睡覺時資金有沒有閒置？利率突然升高時，你有沒有空處理？</p>
 
       <p>這篇文章不是要說服你「自動化一定比手動好」，也不是要把其他方案說得一無是處。我會老實告訴你<strong class="text-white">三種方式各自的特性</strong>，再帶你看 CTA 放貸機器人 v3.2 在哪些地方做了不同的選擇，以及這些選擇背後為什麼這樣設計。</p>
 
@@ -256,10 +256,10 @@
       <p>你自己看訂單簿、自己決定利率、自己決定天數。優點是完全自主，缺點是<strong class="text-white">時間成本高</strong>，而且人腦無法 24 小時盯盤。我自己最早期手動放貸時最痛的，就是半夜利率飆升，等隔天醒來機會早就過了。</p>
 
       <h3 class="text-xl font-bold text-amber-400">路線二：FRR（Flash Return Rate）自動放貸</h3>
-      <p>這是 Bitfinex 平台內建的免費功能：你勾一下「FRR」，平台會用市場平均利率自動幫你放貸。優點是<strong class="text-white">零門檻、不用 API</strong>。缺點是 FRR 取的是平均值，沒有針對訂單簿深度做最佳化，也不會在飆升時搶高利率，這部分的超額報酬就拿不到。</p>
+      <p>這是 Bitfinex 平台內建的免費功能：你勾一下「FRR」，平台會用市場平均利率自動幫你放貸。優點是<strong class="text-white">零門檻、不用 API</strong>。缺點是 FRR 取的是平均值，也不會幫你把資金分成幾筆、搭配不同天期。</p>
 
       <h3 class="text-xl font-bold text-amber-400">路線三：CTA 放貸機器人</h3>
-      <p>透過 API 連線你的 Bitfinex 帳戶，由演算法決定利率、天數、層數。設計目標是<strong class="text-white">把「人腦盯盤的優勢」自動化</strong> —— 也就是不只接受市場平均，而是主動分析訂單簿、抓飆升、鎖長期。</p>
+      <p>透過 API 連線你的 Bitfinex 帳戶，由演算法決定利率、天數、層數。設計目標是<strong class="text-white">減少自己盯盤的時間</strong> —— 也就是不只接受市場平均，而是自動設定掛單利率、偵測飆升、搭配長短天期。</p>
 
       <div class="overflow-x-auto my-6">
         <table class="w-full text-sm border-collapse">
@@ -276,7 +276,7 @@
               <td class="py-3 px-4 font-medium text-white">利率邏輯</td>
               <td class="py-3 px-4">人為判斷</td>
               <td class="py-3 px-4">市場平均</td>
-              <td class="py-3 px-4">訂單簿深度分析</td>
+              <td class="py-3 px-4">USD 長天期：最低那筆固定，其他參考實際成交；USDT 和短天期：固定的掛單利率</td>
             </tr>
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">運作時間</td>
@@ -285,22 +285,22 @@
               <td class="py-3 px-4">24 小時</td>
             </tr>
             <tr class="border-b border-slate-800">
-              <td class="py-3 px-4 font-medium text-white">飆升抓取</td>
+              <td class="py-3 px-4 font-medium text-white">利率飆升處理</td>
               <td class="py-3 px-4">看運氣</td>
               <td class="py-3 px-4">不主動抓</td>
-              <td class="py-3 px-4">多條件偵測</td>
+              <td class="py-3 px-4">自動偵測、自動掛出（還沒掛出去的錢夠多時）</td>
             </tr>
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">天數策略</td>
               <td class="py-3 px-4">手動設定</td>
               <td class="py-3 px-4">固定 2 天</td>
-              <td class="py-3 px-4">需求導向 2-120 天</td>
+              <td class="py-3 px-4">長短天期搭配（長天期預設最長 30 天或 120 天，看方案）</td>
             </tr>
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">資金閒置率</td>
               <td class="py-3 px-4">中-高</td>
               <td class="py-3 px-4">低</td>
-              <td class="py-3 px-4">到期自動重掛，減少空窗</td>
+              <td class="py-3 px-4">到期自動重掛；市場利率太低時會掛著等</td>
             </tr>
             <tr>
               <td class="py-3 px-4 font-medium text-white">學習成本</td>
@@ -321,36 +321,38 @@
 
       <div class="space-y-4 my-6">
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
-          <h4 class="text-white font-semibold mb-1">1. 訂單簿深度定價</h4>
-          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>表面最優價可能只有幾百塊掛單，你跟著掛，吃到的不是這個利率。</p>
-          <p class="text-sm mb-0">機器人會分析訂單簿真實深度 —— 也就是「考慮到我的本金大小，實際能成交的利率是多少」。這比看 ticker 價格更接近真實。</p>
+          <h4 class="text-white font-semibold mb-1">1. 自動設定掛單利率</h4>
+          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>掛太高沒人借，掛太低少賺，自己每次抓利率很花時間。</p>
+          <p class="text-sm mb-0">USD 的長天期利率，最低那一筆是固定的，其他參考最近 3 到 7 天的<strong class="text-white">實際成交</strong>計算，會跟著市場變；USDT 的長天期和兩種幣的短天期，用固定的掛單利率。每筆掛單都有最低利率，沒成交時平常不會自動降價；錢會掛著等，這段時間沒有利息。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">2. 動態多層拆單</h4>
-          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>把 5 萬鎂全部掛同一個利率太僵硬。市場一變，整批單就尷尬。</p>
-          <p class="text-sm mb-0">v3.2 取代舊版固定層數設計，<strong class="text-white">依資金規模與市場狀態動態決定層數</strong>，每層利率與天數略有差異，整體部位更具彈性。</p>
+          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>把 5 萬鎂全部掛成一筆太僵硬。市場一變，整筆單就尷尬。</p>
+          <p class="text-sm mb-0"><strong class="text-white">依資金大小決定分成幾筆</strong>，大多是 3 到 6 筆，金額小的只掛 1 筆；每筆的利率和天數可能不同。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
-          <h4 class="text-white font-semibold mb-1">3. 需求導向智能天數</h4>
-          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>低利率時鎖太久 = 套牢；高利率時掛太短 = 錯過長期高息。</p>
-          <p class="text-sm mb-0">低利率時掛 2 天保持靈活，等待下一波；當系統偵測到高需求，會<strong class="text-white">自動鎖長期，最長 120 天</strong>，把好利率鎖住。</p>
+          <h4 class="text-white font-semibold mb-1">3. 長短天期搭配</h4>
+          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>全部掛長天期，資金不靈活；全部掛短天期，要一直重新掛。</p>
+          <p class="text-sm mb-0"><strong class="text-white">大部分資金掛長天期</strong>（入門、標準版預設最長 30 天，專業版以上預設最長 120 天），小部分掛 2 到 7 天，保留彈性。金額較小時（還沒借出去、也還沒掛單的錢不到約 1,200 美元），只會掛 1 筆 2 天的短天期。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">4. 儲備金機制</h4>
-          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>飆升出現時你的資金 100% 都已經掛在低利率上，根本沒子彈。</p>
-          <p class="text-sm mb-0">系統預留 <strong class="text-white">5% 資金</strong>當儲備，平時看起來像「沒在工作」，但飆升一來，這 5% 就是搶高利率的彈藥。</p>
+          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>利率突然升高時，如果錢都已經掛出去，就沒有錢可以反應。</p>
+          <p class="text-sm mb-0">還沒借出去、也還沒掛單的錢約 3,000 美元以上時，會先保留<strong class="text-white">約 5% 資金</strong>，準備在利率突然升高時用，但不一定會馬上掛出去，條件見第 5 點。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">5. 飆升偵測 v3.1</h4>
-          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>單看一個指標太容易誤判，凌晨假突破會讓你高位被套。</p>
-          <p class="text-sm mb-0">採用<strong class="text-white">多條件交叉偵測</strong>，結合利率變化、買方堆疊與前段需求等多個訊號，必須多個條件同時確認才會行動，避免單一指標誤判。</p>
+          <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>利率可能在半夜突然升高，人沒辦法一直盯著。</p>
+          <p class="text-sm mb-0">系統會看<strong class="text-white">最新成交利率比平均高出多少</strong>，約每 10 秒看一次。還沒借出去、也還沒掛單的錢約 3,000 美元以上時，才會先留約 5%，準備利率突然升高時用。利率突然升高時，預留的錢不一定會馬上掛出去。還沒掛出去的錢（連預留一起算）不到融資錢包總額（含已經借出去的）的 2% 時，通常會先留著，之後夠了才可能掛。利率突然升高的當下，也不會去動已經掛著的單。掛的利率不一定比平常高，能不能借出去，要看市場。</p>
         </div>
         <div class="bg-slate-800 border border-slate-700 rounded-xl p-5">
           <h4 class="text-white font-semibold mb-1">6. 到期自動重新掛單</h4>
           <p class="text-sm mb-2"><span class="text-amber-400 font-medium">解決什麼問題：</span>放貸到期後資金回到 Funding Wallet，不重新掛單就是空轉。</p>
-          <p class="text-sm mb-0">放貸到期、資金回到融資錢包後，會自動重新進入演算法決策，減少手動重掛的空窗（另有約 5% 預留資金，見上一點）。</p>
+          <p class="text-sm mb-0">放貸到期、資金回到融資錢包後，會自動重新進入演算法決策，減少手動重掛的空窗（還沒借出去、也還沒掛單的錢約 3,000 美元以上時，另有約 5% 預留資金，見第 4 點）。</p>
         </div>
       </div>
+
+      <p>剛開通的帳號會先用另一種掛法：天數和利率都跟著當時的市場走，利率低掛短天期、利率高才掛長天期，最多分 10 筆（入門版一輪最多 4 筆）；最低利率和預留的規則都一樣。由我們打開新掛法後，才會改成上面說的掛法。</p>
 
       <!-- 安全機制 -->
       <h2 class="text-2xl font-bold text-white">安全機制：你的錢始終在你自己帳戶</h2>
@@ -388,28 +390,28 @@
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">入門版</td>
               <td class="py-3 px-4">小資測試</td>
-              <td class="py-3 px-4">24/7 自動掛單、智能利率、每日報告</td>
+              <td class="py-3 px-4">24/7 自動掛單、自動設定掛單利率、動態多層拆單、長短天期搭配、每日收益報告（Telegram）、會員中心網頁（Web Dashboard）</td>
             </tr>
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">標準版</td>
               <td class="py-3 px-4">中資建倉</td>
-              <td class="py-3 px-4">+ 大額拆單、飆升警報、週分析、AI 客服</td>
+              <td class="py-3 px-4">+ 每週個人收益報告（Telegram）</td>
             </tr>
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">專業版</td>
               <td class="py-3 px-4">大資產配</td>
-              <td class="py-3 px-4">+ Web Dashboard、長天期鎖利</td>
+              <td class="py-3 px-4">+ 長天期預設最長 120 天（入門、標準預設 30 天）</td>
             </tr>
             <tr>
               <td class="py-3 px-4 font-medium text-white">頂級方案</td>
               <td class="py-3 px-4">機構級</td>
-              <td class="py-3 px-4">+ 專屬 IP、自定策略</td>
+              <td class="py-3 px-4">專業版全部功能，每一輪不限金額</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <p>實際月費與每個方案的資金上限請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-cta-lending-bot&utm_content=register-body" class="text-amber-400 hover:underline font-semibold">登入會員後台</a>查看。建議原則：本金小用入門版測試系統；中等資金選標準版（飆升警報幫得到）；大資金直接上專業版，長天期鎖利在這個級距的回收效益最明顯。</p>
+      <p>實際月費請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-cta-lending-bot&utm_content=register-body" class="text-amber-400 hover:underline font-semibold">登入會員後台</a>查看。建議原則：本金小用入門版測試系統；中等資金選標準版；資金較大再看專業版。每一輪最多掛多少，入門、標準、專業版分別是 $5,000、$30,000、$300,000（每個幣種分開算），頂級方案不限；系統約每 5 分鐘巡一次，就是一輪。本金超過也能用，超過的部分會在之後幾輪再掛。長天期最長幾天，每個方案都可以在會員中心自己改（2 到 120 天）。改了以後，已經掛著的單和已經借出去的不會跟著變。例外：利率突然升高時，有些單可能固定掛 14 天或 30 天，不照你設的天數。</p>
 
       <!-- CEO 自己也在用 -->
       <h2 class="text-2xl font-bold text-white">為什麼 CEO 自己也在用</h2>
@@ -434,7 +436,7 @@
         <li><strong class="text-white">機器人自動開始</strong>，不用再按啟動；要改放貸幣種（USD / UST），到「放貸管理」的「放貸設定」按「編輯」。第一次掛單可能要等約 20 分鐘；之後到「放貸管理」頁看「放貸設定」的狀態，寫「運作中」、上面也沒有紅字，就設好了</li>
       </ol>
 
-      <p>你之後要做的事情：基本上沒有。每天打開 Web Dashboard 看一下儀表板，週報會自動寄到信箱。不必盯盤、不必調參數。</p>
+      <p>你之後要做的事情不多：每天看一下 Telegram 的收益報告（要先綁定 Telegram），想看細節再登入會員中心。平常不用盯盤、不用調參數；要更換 API Key 或停用時，請先暫停機器人，再照<a href="bitfinex-api-key-permissions.html" class="text-amber-400 hover:text-amber-300 underline">〈Bitfinex API 權限怎麼開才安全？〉</a>的步驟做；順序錯了，放貸服務可能會被系統停用；自動續費開著的話，月費照樣會扣。</p>
 
       <!-- FAQ -->
       <h2 class="text-2xl font-bold text-white">常見問題</h2>
@@ -442,7 +444,7 @@
       <div class="space-y-6 my-6">
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：CTA 跟其他自動化方案差在哪？</h3>
-          <p>核心差異在「定價邏輯」與「飆升處理」。一般自動化方案多採固定規則（例如永遠跟 FRR、固定層數拆單），CTA v3.2 採訂單簿深度分析、動態拆單與多條件交叉偵測，把更多人腦判斷自動化。沒有絕對好壞，只是設計哲學不同。詳細運作方式請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-cta-lending-bot&utm_content=register-body" class="text-amber-400 hover:underline">登入會員後台</a>查看完整說明。</p>
+          <p>核心差異在「定價邏輯」與「飆升處理」。有些自動化方案採固定規則（例如一直跟 FRR）；CTA v3.2 會依資金大小動態拆單、偵測利率飆升。USD 的長天期利率，最低那筆固定，其他參考最近幾天的實際成交；USDT 和短天期用固定的掛單利率。沒有絕對好壞，只是設計哲學不同。詳細運作方式請<a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-cta-lending-bot&utm_content=register-body" class="text-amber-400 hover:underline">登入會員後台</a>查看完整說明。</p>
         </div>
 
         <div>
@@ -470,7 +472,7 @@
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：支援哪些幣種？</h3>
-          <p>目前主力支援 USD 與 UST（USDT），這兩個幣種放貸需求最大、流動性最好，演算法表現最穩定。其他小幣放貸市場太薄，深度分析意義不大。</p>
+          <p>目前主力支援 USD 與 UST（USDT），這兩個幣種放貸需求最大、流動性最好，演算法表現最穩定。其他小幣放貸市場太薄。</p>
         </div>
       </div>
 

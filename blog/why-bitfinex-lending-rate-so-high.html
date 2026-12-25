@@ -327,14 +327,16 @@
 
       <p>Bitfinex 本身有 FRR（Flash Return Rate）這個依融資市場資料計算的浮動參考利率，也有到期自動續借的設定；兩者是不同的功能，詳細規則以 Bitfinex 官方說明為準。</p>
 
-      <p>交易幣修課（CTA）開發的<strong class="text-white">放貸自動化工具</strong>（付費訂閱，CTA 因此有收入），可以依你的設定和市場資料自動掛單、調整或取消：</p>
+      <p>交易幣修課（CTA）開發的<strong class="text-white">放貸自動化工具</strong>（付費訂閱，CTA 因此有收入），可以依你的設定和市場資料自動掛單：</p>
 
       <ul class="list-disc">
         <li><strong class="text-white">動態多層拆單</strong> — 把資金拆成多筆不同金額、不同天期的訂單</li>
-        <li><strong class="text-white">訂單簿深度定價</strong> — 參考目前市場上的借貸報價分布（訂單簿）來計算掛單利率</li>
-        <li><strong class="text-white">依市場調整天期</strong> — 利率較高時傾向較長天期，利率較低時維持較短天期</li>
+        <li><strong class="text-white">自動設定掛單利率</strong> — USD 的長天期利率，最低那筆固定，其他參考最近幾天的實際成交；USDT 和短天期用固定的掛單利率</li>
+        <li><strong class="text-white">長短天期搭配</strong> — 大部分資金掛較長天期，小部分掛 2 到 7 天；還沒借出去、也還沒掛單的錢不到約 1,200 美元時，只掛 1 筆 2 天</li>
         <li><strong class="text-white">24 小時自動運作</strong> — 到期後自動重新掛單，減少手動重掛的空檔</li>
       </ul>
+
+      <p>剛開通的帳號會先用另一種掛法：天數和利率都跟著當時的市場走，利率低掛短天期、利率高才掛長天期，最多分 10 筆。由我們打開新掛法後，才會改成上面說的掛法。</p>
 
       <p>工具不保證拿到最高利率、提高收益或持續成交；是否成交和成交利率，仍取決於市場需求與平台運作。想了解完整功能，可以參考<a href="https://crypto-trading-academy.com/lending.html" class="text-amber-400 hover:text-amber-300 underline">放貸機器人介紹頁面</a>。</p>
 
