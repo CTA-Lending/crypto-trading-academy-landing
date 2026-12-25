@@ -36,7 +36,7 @@
     "description": "CTA 放貸機器人 v3.2 完整優勢解析。手動放貸、FRR 自動放貸、CTA 放貸機器人三方對比，深入解說訂單簿深度定價、動態多層拆單、飆升偵測等六大核心功能。",
     "image": "https://crypto-trading-academy.com/assets/logo-full.png",
     "datePublished": "2026-04-30",
-    "dateModified": "2026-12-24",
+    "dateModified": "2026-12-25",
     "author": {
       "@type": "Organization",
       "name": "交易幣修課 Crypto Trading Academy",
@@ -359,7 +359,7 @@
 
       <ul class="list-disc">
         <li><strong class="text-white">API Key 加密存放</strong>：你的 Key 加密後才存進資料庫，不以明文保存。</li>
-        <li><strong class="text-white">只給必要權限</strong>：建立 API Key 時只開我們程式用到的 4 類權限（融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），<strong>不開提幣、不開錢包間轉移、不開交易</strong>。即使 Key 外洩，對方也不能用它把資金提領到外部。（不過攻擊者仍可能掛出異常的放貸單，建議用戶每 3-6 個月在 Bitfinex 後台輪換 API Key，這是最佳實踐。）</li>
+        <li><strong class="text-white">只給必要權限</strong>：建立 API Key 時只開我們程式用到的 4 類權限（融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），<strong>不開提幣、不開錢包間轉移、不開交易</strong>。即使 Key 外洩，對方也不能用它把資金提領到外部。（不過攻擊者仍可能掛出異常的放貸單，建議用戶每 3-6 個月在 Bitfinex 後台輪換 API Key，這是最佳實踐；輪換時請先到會員中心的「放貸管理」頁，按「運作中 — 點擊暫停」，確認新的金鑰正常運作，再撤銷舊的（完整步驟見〈Bitfinex API 權限怎麼開才安全？〉第六節）。沒先暫停，貼錯或先撤舊的，CTA 帳號會被停權，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。懷疑外洩時不用等，請立即撤銷；帳號會因此停權，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。）</li>
         <li><strong class="text-white">不開提款 / 不開交易 + 2FA</strong>：建立 API Key 時，提款（Withdraw）、錢包間轉移、訂單、保證金交易這幾項全部關掉，搭配 Bitfinex 帳號的 2FA — 即使 Key 外洩，對方也無法提幣或下單交易；但仍可能亂掛或取消融資單，所以金鑰一樣要妥善保管。</li>
         <li><strong class="text-white">資金始終在你的 Bitfinex 帳戶</strong>：CTA 不託管你的資金，本金與利息都直接進你自己的 Funding Wallet。</li>
         <li><strong class="text-white">不從利息扣款</strong>：CTA 採訂閱制月費，不會從你的放貸利息中抽成。Bitfinex 平台手續費 15% 是平台收，跟我們無關。</li>
@@ -367,7 +367,7 @@
 
       <div class="bg-slate-800 border border-amber-400/30 rounded-xl p-6 my-6">
         <p class="text-amber-400 font-semibold mb-2">最重要的一句話</p>
-        <p class="mb-0">想停，隨時可以到 CTA 會員中心關掉每一筆的「自動續費」：已經付的那一期，機器人照常運作到到期日；到期後還有 3 天寬限，這 3 天照常掛單，也可能借出新的一筆，不另外收錢，之後才停；停之前先不要刪金鑰。想提早停，先關掉「自動續費」、暫停機器人，最後才刪除那組 API Key，CTA 就不能再用它操作你的帳戶。機器人還在運作時，沒先暫停滿 15 分鐘就刪金鑰，CTA 帳號會被停權，要找我們恢復（懷疑金鑰外洩時，仍請立即撤銷，再找我們恢復）；只刪金鑰，月費照樣會扣。完整步驟見下面常見問題「我可以隨時取消嗎？」。已經借出去的資金，仍要等到期或借款人提前還款。</p>
+        <p class="mb-0">想停，隨時可以到 CTA 會員中心關掉每一筆的「自動續費」：已經付的那一期，機器人照常運作到到期日；到期後還有 3 天寬限，這 3 天照常掛單，也可能借出新的一筆，不另外收錢，之後才停；停之前先不要刪金鑰。想提早停，先關掉「自動續費」、暫停機器人，最後才刪除那組 API Key，CTA 就不能再用它操作你的帳戶。機器人還在運作時，沒先暫停滿 15 分鐘就刪金鑰，CTA 帳號會被停權，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理（懷疑金鑰外洩時，仍請立即撤銷，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理）；只刪金鑰，月費照樣會扣。完整步驟見下面常見問題「我可以隨時取消嗎？」。已經借出去的資金，仍要等到期或借款人提前還款。</p>
       </div>
 
       <!-- 訂閱方案 -->
@@ -398,7 +398,7 @@
             <tr class="border-b border-slate-800">
               <td class="py-3 px-4 font-medium text-white">專業版</td>
               <td class="py-3 px-4">大資產配</td>
-              <td class="py-3 px-4">+ CSV 匯出、Web Dashboard、長天期鎖利</td>
+              <td class="py-3 px-4">+ Web Dashboard、長天期鎖利</td>
             </tr>
             <tr>
               <td class="py-3 px-4 font-medium text-white">頂級方案</td>
@@ -423,15 +423,15 @@
       <!-- 真實使用流程 -->
       <h2 class="text-2xl font-bold text-white">從註冊到開始收息的實際流程</h2>
 
-      <p>整個流程設計目標是<strong class="text-white">10 分鐘上線</strong>。實際步驟：</p>
+      <p>實際步驟：</p>
 
       <ol class="list-decimal">
         <li><strong class="text-white">註冊 CTA 帳號</strong>（crypto-trading-academy.com，免費）</li>
         <li><strong class="text-white">確認你的 Bitfinex 帳號已通過 KYC</strong>，並把資金轉到 Funding Wallet</li>
+        <li><strong class="text-white">到會員中心的商城選擇方案</strong>，或領 14 天試用（會請你先綁定 Telegram）。選好後，到會員中心選單的「API 金鑰」按「設定」，就看得到要填的 IP；兩樣都沒有的話，這一頁打不開</li>
         <li><strong class="text-white">在 Bitfinex 建立 API Key</strong>，只開程式用到的 4 類權限（融資讀寫、錢包讀取、帳戶歷史讀取），不開提款、不開錢包間轉移、不開交易（細節見 API 設定教學）</li>
-        <li><strong class="text-white">回到 CTA 後台貼上 API Key 與 Secret</strong>（系統加密後存放）</li>
-        <li><strong class="text-white">選擇方案、選擇放貸幣種</strong>（USD / UST）</li>
-        <li><strong class="text-white">啟動機器人</strong>，演算法開始運作；首批掛單通常 5 分鐘內出現在 Bitfinex 上</li>
+        <li><strong class="text-white">到會員中心選單的「API 金鑰」，按「設定」，貼上 API Key 與 Secret，再按「確認設定」</strong>（系統加密後存放）。貼的時候不會當場檢查對錯，請先核對 Key、Secret、4 個權限和 IP；貼錯了，放貸服務可能會被停用。系統約每 5 分鐘檢查一次，發現貼錯，請趕在檢查之前回同一頁按「更換」重貼。被停用以後，重貼也不會重新啟用，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找真人客服處理，不會馬上好。</li>
+        <li><strong class="text-white">機器人自動開始</strong>，不用再按啟動；要改放貸幣種（USD / UST），到「放貸管理」的「放貸設定」按「編輯」。第一次掛單可能要等約 20 分鐘；之後到「放貸管理」頁看「放貸設定」的狀態，寫「運作中」、上面也沒有紅字，就設好了</li>
       </ol>
 
       <p>你之後要做的事情：基本上沒有。每天打開 Web Dashboard 看一下儀表板，週報會自動寄到信箱。不必盯盤、不必調參數。</p>
@@ -454,8 +454,8 @@
           <h3 class="text-lg font-semibold text-white mb-2">Q：我可以隨時取消嗎？</h3>
           <p>可以。停止續費要在 CTA 會員中心關；名下有多筆訂閱的，每一筆都要關。</p>
           <p class="mt-3"><strong>用到訂閱到期再停：</strong>在下次扣款前，到 CTA 會員中心首頁的「我的訂閱」關掉「自動續費」，按鈕會變成「自動續費 OFF」。已經付的那一期，機器人照常運作到到期日，到期後還有 3 天寬限，機器人照常掛單，也可能借出新的一筆，不另外收錢，寬限結束後才停；停之前先不要刪金鑰。不想再借出新的，到期後照下面第 2 到 5 步做，不用等寬限結束。</p>
-          <p class="mt-3"><strong>想提早停：</strong>照這 5 步做。<br>1. 到會員中心首頁的「我的訂閱」，把每一筆「自動續費」都關到 OFF。<br>2. 到會員中心放貸頁，按「運作中 — 點擊暫停」，看到按鈕變成「啟動機器人」。<br>3. 等 15 分鐘。<br>4. 到 Bitfinex 取消還沒成交的掛單，到期自動續借有開就關掉。<br>5. 到 Bitfinex 刪除那組 API Key。<br>只刪金鑰不會停止續費，月費照樣會扣。</p>
-          <p class="mt-3">・之後再購買或升級，「暫停」可能會解除；買月方案或升級到月方案，自動續費也可能重新打開，買完請到放貸頁和「我的訂閱」各看一次。<br>・金鑰已經刪掉的，再購買或升級之前，先到會員中心貼好新的 API Key，等 15 分鐘，放貸頁沒有紅字再購買，不然 CTA 帳號可能被停權。<br>兩種停法都要記得：<br>・機器人還在運作時，沒先暫停滿 15 分鐘就刪金鑰，CTA 帳號會被停權，換新金鑰也解不開，要找我們恢復。<br>・懷疑金鑰外洩時不用等，請立即撤銷；帳號會因此停權，再找我們恢復。停權期間，「自動續費」開著的話月費照樣會扣，不想續用還是要去關掉。<br>・還沒取消的掛單仍可能成交，已經開著的到期自動續借也會繼續。已經借出去的資金，仍要等到期或借款人提前還款。</p>
+          <p class="mt-3"><strong>想提早停：</strong>照這 5 步做。<br>1. 到會員中心首頁的「我的訂閱」，把每一筆「自動續費」都關到 OFF。<br>2. 到會員中心的「放貸管理」頁，按「運作中 — 點擊暫停」，看到按鈕變成「啟動機器人」。<br>3. 等 15 分鐘。<br>4. 到 Bitfinex 取消還沒成交的掛單，到期自動續借有開就關掉。<br>5. 到 Bitfinex 刪除那組 API Key。<br>只刪金鑰不會停止續費，月費照樣會扣。</p>
+          <p class="mt-3">・之後再購買或升級，「暫停」可能會解除；買月方案或升級到月方案，自動續費也可能重新打開，買完請到「放貸管理」頁和「我的訂閱」各看一次。<br>・金鑰已經刪掉的，再購買或升級之前，先到會員中心貼好新的 API Key，等 15 分鐘，「放貸管理」頁沒有紅字再購買，不然 CTA 帳號可能被停權。<br>兩種停法都要記得：<br>・機器人還在運作時，沒先暫停滿 15 分鐘就刪金鑰，CTA 帳號會被停權，換新金鑰也解不開，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。<br>・懷疑金鑰外洩時不用等，請立即撤銷；帳號會因此停權，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。停權期間，「自動續費」開著的話月費照樣會扣，不想續用還是要去關掉。<br>・還沒取消的掛單仍可能成交，已經開著的到期自動續借也會繼續。已經借出去的資金，仍要等到期或借款人提前還款。</p>
         </div>
 
         <div>

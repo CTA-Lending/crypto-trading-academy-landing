@@ -35,7 +35,7 @@
     "headline": "Bitfinex 放貸適合新手嗎？操作方式、費用與風險一次看懂",
     "description": "Bitfinex 放貸如何對應新手三大障礙：不懂技術、怕風險、沒時間。從 $150 USD 起步，比較銀行定存、美債、活存、質押、流動性挖礦。",
     "datePublished": "2026-04-30",
-    "dateModified": "2026-04-30",
+    "dateModified": "2026-12-25",
     "author": {
       "@type": "Organization",
       "name": "交易幣修課 Crypto Trading Academy",
@@ -252,6 +252,8 @@
   <article class="py-12">
     <div class="max-w-3xl mx-auto px-4 article-body text-slate-300 leading-relaxed">
 
+      <div class="bg-amber-900/20 border border-amber-500/40 rounded-xl p-4 my-6"><p class="text-slate-300 text-sm" style="margin:0">⚠️ 購買前請先確認：你已有完成中階身分驗證的 Bitfinex 帳號。據我們了解，Bitfinex 沒有清退台灣的既有用戶，但目前已經不再讓台灣用戶做中階身分驗證。實際情況與後續變動，以 Bitfinex 公布為準。還沒完成 Bitfinex 中階身分驗證的，請先不要購買、儲值或領取 14 天試用。</p></div>
+
       <!-- 開頭故事 -->
       <p>常有新手拿著幾百 USDT 來問：「這點錢能做什麼？」我們通常會建議：先用小錢把放貸流程走一遍，看懂掛單、撮合和利息怎麼算，再決定要不要放更多。這篇不談暴富，談的是新手可以怎麼認識這個工具，以及它的風險在哪裡。</p>
 
@@ -406,7 +408,7 @@
 
       <p>剛開始可以手動，感受一下整個流程。但長期來說，手動有幾個結構性問題：（完全手動、沒有開平台自動續借時）到期後重新掛單需要你在線上、利率最佳化要靠經驗、半夜的高利率時段你睡覺了就錯過。</p>
 
-      <p>CTA 自己開發的放貸自動化工具（付費訂閱，CTA 因此有收入），會參考<strong class="text-white">訂單簿</strong>（也就是目前市場上的借貸報價分布）計算掛單利率、用<strong class="text-white">動態多層拆單</strong>分散到不同金額與天期，並依市場需求調整放貸天數（利率低時偏短天期、需求高時可設較長天期）。它不託管資金，你的錢一直在自己的 Bitfinex 帳戶；但工具會依你給的 API 權限掛單、取消融資，並在你的錢包之間轉移資金，所以金鑰本身也要妥善保管。工具不保證拿到最高利率、提高收益或持續成交。</p>
+      <p>CTA 自己開發的放貸自動化工具（付費訂閱，CTA 因此有收入），會參考<strong class="text-white">訂單簿</strong>（也就是目前市場上的借貸報價分布）計算掛單利率、用<strong class="text-white">動態多層拆單</strong>分散到不同金額與天期，並依市場需求調整放貸天數（利率低時偏短天期、需求高時可設較長天期）。它不託管資金，你的錢一直在自己的 Bitfinex 帳戶；但工具會依你給的 API 權限掛單、取消還沒成交的掛單，所以金鑰本身也要妥善保管。工具不保證拿到最高利率、提高收益或持續成交。</p>
 
       <!-- FAQ -->
       <h2 class="text-2xl font-bold text-white">常見問題（FAQ）</h2>
@@ -424,7 +426,7 @@
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：USDT 還是 USD？該放哪個？</h3>
-          <p>新手常從 USDT 開始，因為從其他加密貨幣交易所轉入 USDT 是常見的入金方式之一；適不適合你，仍要比較現有資產、兩端支援的網路、費用與處理時間。想放 USD 也不一定要電匯：在帳戶資格與平台規則允許下，可以在 Bitfinex 站內把 USDT 交易成 USD，但會有交易手續費和價差。要注意 USD 是法幣、USDT 是 Tether 發行的美元穩定幣，兩者不是同一種資產，USDT 另有發行人與脫鉤風險。兩者的利率都會浮動，USD 多數時候略高，但不保證。</p>
+          <p>新手常從 USDT 開始，因為從其他加密貨幣交易所轉入 USDT 是常見的入金方式之一；適不適合你，仍要比較現有資產、兩端支援的網路、費用與處理時間。想放 USD，在帳戶資格與平台規則允許下，可以在 Bitfinex 站內把 USDT 交易成 USD，但會有交易手續費和價差。要注意 USD 是法幣、USDT 是 Tether 發行的美元穩定幣，兩者不是同一種資產，USDT 另有發行人與脫鉤風險。兩者的利率都會浮動，USD 多數時候略高，但不保證。</p>
         </div>
 
         <div>
@@ -441,7 +443,7 @@
       <!-- CTA -->
       <div class="bg-gradient-to-br from-slate-800 to-slate-900 border border-amber-400/30 rounded-2xl p-8 md:p-10 text-center my-12">
         <h2 class="text-2xl font-bold text-white mb-3">想看實際怎麼操作？</h2>
-        <p class="text-slate-400 mb-6 max-w-lg mx-auto">註冊交易幣修課帳號，可以先了解放貸工具怎麼運作，並依<a href="14day-trial-claim-tutorial.html" class="text-amber-400 hover:underline">試用領取教學</a>申請 14 天免費試用。</p>
+        <p class="text-slate-400 mb-6 max-w-lg mx-auto">註冊交易幣修課帳號，可以先了解放貸工具怎麼運作。如果已有完成中階身分驗證的 Bitfinex 帳號，再依<a href="14day-trial-claim-tutorial.html" class="text-amber-400 hover:underline">試用領取教學</a>申請 14 天免費試用。</p>
         <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=why-bitfinex-best-for-beginners&utm_content=register-body"
            class="inline-block bg-amber-400 text-slate-900 font-bold px-8 py-3 rounded-lg hover:bg-amber-300 transition text-lg">
           免費註冊，了解放貸工具 &rarr;

@@ -34,7 +34,7 @@
     "headline": "Bitfinex 註冊開戶 + API 設定完整教學（2026 最新圖文版）",
     "description": "從零開始手把手帶你完成 Bitfinex 開戶、KYC 身分驗證、入金、Funding 錢包設定到 API Key 建立，完整六步驟，教你設定自動放貸工具。",
     "datePublished": "2026-04-08",
-    "dateModified": "2026-04-08",
+    "dateModified": "2026-12-25",
     "author": {
       "@type": "Organization",
       "name": "交易幣修課 Crypto Trading Academy",
@@ -238,6 +238,11 @@
   <article class="py-12">
     <div class="max-w-3xl mx-auto px-4 article-body text-slate-300 leading-relaxed">
 
+      <div class="bg-amber-900/20 border border-amber-500/40 rounded-xl p-5 my-6">
+        <p class="text-amber-300 font-bold mb-2">⚠️ 台灣用戶請先看這段</p>
+        <p class="text-slate-300 mb-0">據我們了解，Bitfinex 沒有清退台灣的既有用戶，但目前已經不再讓台灣用戶做中階身分驗證。實際情況與後續變動，以 Bitfinex 公布為準。還沒完成 Bitfinex 中階身分驗證的，請先不要購買、儲值或領取 14 天試用。以下註冊與驗證步驟，適用於目前符合 Bitfinex 開戶資格的人；已經完成中階驗證的，可以直接看入金和 API 設定。請以真實資料註冊，不要使用他人的證件或帳號，也不要用 VPN 規避限制。台灣用戶如果還沒完成中階驗證，請先不要送證件，也不要把錢轉進 Bitfinex。</p>
+      </div>
+
       <p>這篇教學會帶你從零開始，一步一步完成 Bitfinex 的註冊、身分驗證（KYC）、入金、錢包設定，一直到建立 API Key 連接放貸工具。不管你有沒有用過加密貨幣交易所，都可以照著順序參考；能否完成並使用相關功能，仍取決於帳戶資格、平台當期要求與審核結果。實際花的時間會因文件準備和驗證要求而不同，KYC 審核時間以 Bitfinex 實際處理為準。</p>
 
       <p>為什麼選擇 Bitfinex？因為它很早就提供 P2P 融資市場，USD 與 USDT 的成交都較活躍；依我們對 USD 放貸的過往經驗，並參考同類工具公開的成績，年化利率大約落在 8%～15%（這是經驗觀察，非回測，也不是 Bitfinex 全市場統計；過去表現不代表未來收益；浮動利率，不構成收益承諾）。如果要使用 CTA 放貸工具自動掛單，第一步就是在 Bitfinex 上開好帳號並設定 API。</p>
@@ -246,20 +251,22 @@
       <div class="bg-red-900/30 border-2 border-red-500/50 rounded-xl p-6 my-8">
         <p class="text-red-400 font-bold text-lg mb-3">⚠️ 先確認你的地區能不能用 Bitfinex（避免白做工 + 被關號）</p>
         <p class="mb-3">Bitfinex 有明確的「不接受居民清單」與「制裁名單」，<strong class="text-white">用不實資料或規避手段註冊，可能導致 KYC 不過、帳戶被限制或關閉</strong>，先看清楚再動手：</p>
-        <p class="text-red-300 font-semibold mb-2">❌ 常見的受限地區（不是完整清單，以官方條款為準）</p>
+        <p class="text-red-300 font-semibold mb-2">❌ Bitfinex 服務條款列名的受限對象與地區（2026-08-12 版，不是完整清單，以官網為準）</p>
         <ul class="list-disc text-sm space-y-1 mb-4">
-          <li><strong class="text-white">美國（含美屬領地）</strong> — 美國居民不在 Bitfinex 服務範圍內，帳戶可能被限制</li>
-          <li><strong class="text-white">中國大陸</strong> — Bitfinex 服務條款排除中國大陸居民</li>
-          <li><strong class="text-white">受國際制裁地區</strong> — 包含但不限於：伊朗、北韓、敘利亞、古巴、克里米亞、頓內次克、盧甘斯克、蘇丹</li>
-          <li><strong class="text-white">加拿大安大略省</strong> — 部分產品可能受限（以官方說明為準）</li>
+          <li><strong class="text-white">美國、加拿大（全國）</strong></li>
+          <li><strong class="text-white">日本、英國</strong>（條款另有例外規定）</li>
+          <li><strong class="text-white">委內瑞拉政府</strong></li>
+          <li><strong class="text-white">受制裁地區</strong>：古巴、北韓、伊朗、敘利亞、克里米亞、頓內次克、盧甘斯克、赫爾松、札波羅熱</li>
         </ul>
+        <p class="text-sm mb-2"><strong class="text-white">中國大陸</strong>：條款沒有列名，能否開戶請先向 Bitfinex 確認。</p>
+        <p class="text-sm mb-4">沒有列名，不代表一定可以開戶或使用。例如條款沒有列出台灣，但據我們了解，Bitfinex 目前已經不再讓台灣用戶做中階身分驗證。</p>
         <p class="text-amber-300 font-semibold mb-2">🚨 三個不要做的事（可能導致驗證失敗、功能受限或帳戶關閉）</p>
         <ul class="list-disc text-sm space-y-1 mb-3">
           <li><strong class="text-white">用 VPN 翻牆假裝其他國家</strong> — 用不實資料或規避限制，被平台認定時，<strong class="text-red-400">帳戶可能被限制或關閉</strong>，資金處理要依平台通知辦理</li>
           <li><strong class="text-white">出差到禁止地區時登入</strong> — 即使你是台灣帳號，在受限地區登入也可能觸發風控審查，出差前請先看官方規定</li>
           <li><strong class="text-white">KYC 填假地址</strong> — 證件、地址證明和自己填的地址要一致；不一致時可能被退件或要求補件，處理方式依官方通知為準</li>
         </ul>
-        <p class="text-xs text-slate-400 mb-0">本清單為一般公開資訊整理，<strong class="text-white">最終以 <a href="https://www.bitfinex.com/legal/terms" target="_blank" rel="noopener" class="text-amber-400 underline">Bitfinex 官方服務條款</a>為準</strong>。法規與限制清單會更新，註冊前請再次確認。</p>
+        <p class="text-xs text-slate-400 mb-0">本清單為一般公開資訊整理，<strong class="text-white">最終以 <a href="https://www.bitfinex.com/legal/exchange/terms/" target="_blank" rel="noopener" class="text-amber-400 underline">Bitfinex 官方服務條款</a>為準</strong>。法規與限制清單會更新，註冊前請再次確認。</p>
       </div>
 
       <!-- Section 1 -->
@@ -327,16 +334,18 @@
       <ul class="list-disc">
         <li><strong class="text-white">Basic Plus</strong> — 最基礎的驗證等級。<strong class="text-red-400">不能放貸</strong>。</li>
         <li><strong class="text-white">Intermediate（中階驗證）</strong> — 需要上傳證件和地址證明。<strong class="text-amber-300 underline">⭐ 依我們目前了解，要使用放貸功能需要做到這一級。</strong></li>
-        <li><strong class="text-white">Full（完整驗證）</strong> — 最高等級，可以使用法幣電匯出入金等完整功能。如果你未來打算用電匯入金大額資金，再升級到這個等級即可。</li>
+        <li><strong class="text-white">Full（完整驗證）</strong> — 最高等級，可以使用完整功能。</li>
       </ul>
 
       <div class="bg-red-900/30 border-2 border-amber-400/60 rounded-xl p-6 my-6">
         <p class="text-amber-300 font-bold text-lg mb-2">🔑 一句話記住：放貸 = 中階驗證（Intermediate）</p>
         <p class="mb-2">只完成 Basic Plus 的帳號，<strong class="text-white">看得到 Funding 頁面但下不了單</strong>，API 也會回 <code class="bg-slate-800 px-2 py-0.5 rounded text-amber-300">verification level insufficient</code> 錯誤。實際使用放貸功能（包含用 API 掛融資單）<strong class="text-white">需要通過中階驗證</strong>；入金、轉帳等其他功能的要求可能不同，以官方規則為準。建議把第二步的 6 個欄位一次填完整，等審核通過再進下一步。</p>
-        <p class="text-xs text-slate-400 mb-0">如果你只想體驗 CTA 機器人介面、暫時還沒做完 KYC，可以先到會員後台註冊探索功能，等中階驗證通過後再貼 API Key 啟動實單。</p>
+        <p class="text-xs text-slate-400 mb-0">還沒完成 Bitfinex 中階身分驗證的，請先不要購買、儲值或領取 14 天試用。</p>
       </div>
 
       <h3 class="text-xl font-bold text-amber-400">中階驗證步驟（共 6 步）</h3>
+
+      <p>台灣用戶如果還沒完成中階驗證，請先不要送證件，也不要把錢轉進 Bitfinex。</p>
 
       <p>登入 Bitfinex 後，進入 <strong class="text-white">Account &gt; Verification</strong>，選擇 Intermediate 驗證，然後按照以下步驟操作：</p>
 
@@ -363,7 +372,7 @@
 
       <h3 class="text-xl font-bold text-amber-400">常見被退件原因與解決方式</h3>
 
-      <p>如果你的 KYC 被退件，不要緊張，通常只是資料問題，修正後重新送出就好。以下是最常見的退件原因：</p>
+      <p>如果你的 KYC 被退件，先看 Bitfinex 通知寫的原因。資料有問題，可以修正後重送；如果是地區不受理，請不要一直重送。以下是最常見的退件原因：</p>
 
       <ul class="list-disc">
         <li><strong class="text-white">照片模糊或不完整</strong> — 用手機相機直接拍攝，確保對焦清晰。不要用螢幕截圖代替拍照，也不要裁切到證件的邊角。</li>
@@ -380,9 +389,9 @@
       <!-- Section 4 -->
       <h2 class="text-2xl font-bold text-white">第三步：入金到 Bitfinex</h2>
 
-      <p>KYC 通過之後，下一步就是把資金轉進 Bitfinex。這裡介紹兩種方式，新手建議用第一種。</p>
+      <p>KYC 通過之後，下一步就是把資金轉進 Bitfinex。台灣用戶請用方式一。</p>
 
-      <h3 class="text-xl font-bold text-amber-400">方式一：加密貨幣入金（推薦新手用這個）</h3>
+      <h3 class="text-xl font-bold text-amber-400">方式一：加密貨幣入金</h3>
 
       <p>這是新手常用的入金方式之一；適不適合你，取決於你現有的資產、兩端平台支援的網路、費用與處理時間。整體流程是：先在你熟悉的加密貨幣交易所用法幣買 USDT，再把 USDT 轉到 Bitfinex。</p>
 
@@ -402,9 +411,9 @@
         </ul>
       </div>
 
-      <h3 class="text-xl font-bold text-amber-400">方式二：法幣電匯入金（大額用戶適用）</h3>
+      <h3 class="text-xl font-bold text-amber-400">方式二：法幣電匯入金</h3>
 
-      <p>如果你要轉入較大金額，也可以考慮用國際電匯直接匯美元到 Bitfinex。電匯的使用資格、最低金額、到帳時間與費用（平台、匯出銀行與中轉行都可能收費），請以 Bitfinex 與你的銀行當期規則為準。對新手來說，先用加密貨幣入金比較單純，等熟悉流程後再考慮電匯。</p>
+      <p>目前不能從台灣的銀行電匯到 Bitfinex，請用加密貨幣入金。</p>
 
       <!-- Section 5 -->
       <h2 class="text-2xl font-bold text-white">第四步：把資金轉到 Funding 錢包</h2>
@@ -453,6 +462,8 @@
 
       <h3 class="text-xl font-bold text-amber-400">API Key 建立步驟</h3>
 
+      <p>已完成 Bitfinex 中階身分驗證的，先免費註冊會員，選好方案或領 14 天試用，這樣才看得到要填的 IP。</p>
+
       <ol class="list-decimal">
         <li>
           <strong class="text-white">進入 API 管理頁面</strong> — 登入 Bitfinex 後，點擊右上角的帳戶圖示，進入 <strong class="text-white">Account &gt; API Keys</strong>。
@@ -495,7 +506,7 @@
           </div>
         </li>
         <li>
-          <strong class="text-white">IP 限制<span class="text-amber-300">建議設定</span></strong> — 建議把這把金鑰限制成只有我們的放貸伺服器能用：在 IP 限制的欄位填入我們放貸伺服器的 IP（只有一組），並把上一步最後那個「允許從任何IP位址訪問」關掉。這組 IP 請登入會員後台，到 API Key 設定頁查看（TG 放貸機器人的金鑰教學裡也有）。<strong class="text-white">不填也能用</strong>，但這把金鑰就不受來源 IP 限制，安全性較低；不填的話，「允許從任何IP位址訪問」要保持打開。請不要填你自己家裡或手機的 IP，否則機器人會被擋在外面（會看到 <code class="text-amber-300">ip: invalid</code> 錯誤）。萬一懷疑金鑰外洩，請立即到 Bitfinex 刪除這組 API Key。
+          <strong class="text-white">IP 限制<span class="text-amber-300">建議設定</span></strong> — 建議把這把金鑰限制成只有我們的放貸伺服器能用：在 IP 限制的欄位填入我們放貸伺服器的 IP（只有一組），並把上一步最後那個「允許從任何IP位址訪問」關掉。這組 IP 要先選好方案或領試用，再到會員中心選單的「API 金鑰」按「設定」，才看得到。還沒有的話，先免費註冊會員，到會員中心的商城選方案或領 14 天試用，看到 IP 再回來繼續。<strong class="text-white">不填也能用</strong>，但這把金鑰就不受來源 IP 限制，安全性較低；不填的話，「允許從任何IP位址訪問」要保持打開。請不要填你自己家裡或手機的 IP，否則機器人會被擋在外面（會看到 <code class="text-amber-300">ip: invalid</code> 錯誤）。萬一懷疑金鑰外洩，請立即到 Bitfinex 刪除這組 API Key。
         </li>
         <li>
           <strong class="text-white">輸入 2FA 驗證碼確認</strong> — 打開你的 Google Authenticator，輸入當前顯示的 6 位數驗證碼來確認建立。
@@ -513,7 +524,7 @@
         <ul class="list-disc text-sm space-y-1 mb-0">
           <li><strong class="text-white">只給必要權限</strong> — 只開程式用到的 4 類（融資讀寫、錢包讀取、帳戶歷史讀取）；不開交易、不開提幣、不開錢包間轉移</li>
           <li><strong class="text-white">不開 Withdraw 權限</strong> — 即使 API Key 外洩，也不能用它把資金提領到外部；但仍可能被用來亂掛或取消融資單，發現異常請立即刪除金鑰</li>
-          <li><strong class="text-white">API Secret 只顯示一次</strong> — 如果忘記保存，只能刪除舊的 Key 重新建立</li>
+          <li><strong class="text-white">API Secret 只顯示一次</strong> — 還沒貼到工具裡就發現沒保存，刪掉那組、重新建立；工具已經在用的，不要直接刪，要換照〈API 權限怎麼開〉第六節的步驟</li>
         </ul>
       </div>
 
@@ -524,9 +535,9 @@
 
       <ol class="list-decimal">
         <li><strong class="text-white">前往 CTA 官網免費註冊</strong> — 到 <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=bitfinex-register-api-setup&utm_content=register-body" class="text-amber-400 hover:text-amber-300 underline">crypto-trading-academy.com</a> 建立帳號，只需要 Email 就能註冊。</li>
-        <li><strong class="text-white">在會員後台輸入 API Key 和 Secret</strong> — 登入後進入 API 設定頁面，把剛才記下的 API Key 和 API Secret 貼上去。</li>
-        <li><strong class="text-white">選擇方案</strong> — CTA 提供不同的方案等級，請在會員中心商城查看完整費用。根據你的資金規模選擇適合的方案。</li>
-        <li><strong class="text-white">機器人開始運作</strong> — 設定完成後，工具會依你的設定 24 小時自動掛單、到期後重新掛單；是否成交、成交利率仍取決於市場需求，工具不保證取得最高利率或提高收益。</li>
+        <li><strong class="text-white">選擇方案</strong>（第五步查 IP 時已經選好的，直接做下一步） — CTA 提供不同的方案等級，請在會員中心商城查看完整費用。根據你的資金規模選擇適合的方案；也可以先領 14 天試用（會請你先綁定 Telegram）。</li>
+        <li><strong class="text-white">在會員中心貼上 API Key 和 Secret</strong> — 打開選單裡的「API 金鑰」，按「設定」，把剛才記下的 API Key 和 API Secret 貼上去，再按「確認設定」。選好方案或領了試用，這頁才打得開。貼的時候不會當場檢查對錯，請先核對 Key、Secret、4 個權限和 IP；貼錯了，放貸服務可能會被停用。系統約每 5 分鐘檢查一次，發現貼錯，請趕在檢查之前回同一頁按「更換」重貼。被停用以後，重貼也不會重新啟用，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找真人客服處理，不會馬上好。</li>
+        <li><strong class="text-white">機器人開始運作</strong> — 貼好後不用再按啟動，第一次掛單可能要等約 20 分鐘；之後到「放貸管理」頁看「放貸設定」的狀態，寫「運作中」、上面也沒有紅字，就設好了。「放貸設定」的「幣種」要有你 Funding 錢包裡放的那一種（fUSD 就是 USD，fUST 就是 USDT）；沒有的話按「編輯」，「放貸幣種」選「USD + USDT（兩種都放）」，再按「儲存」。工具會依你的設定 24 小時自動掛單、到期後重新掛單；是否成交、成交利率仍取決於市場需求，工具不保證取得最高利率或提高收益。</li>
         <li><strong class="text-white">每天收到 Telegram 收益報告</strong> — 連結 Telegram 後，機器人會每天自動推送你的放貸收益摘要，讓你隨時掌握成交與利息狀況。</li>
       </ol>
 
@@ -546,17 +557,19 @@
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：放貸可以隨時停止嗎？</h3>
-          <p>可以暫停 CTA 工具，但不代表所有資金立刻恢復可用。尚未成交的掛單可以取消，請確認工具已撤單、平台上也沒有另外開自動續借；已借出的資金通常不能由放貸方要求提前收回，但借款人可能提前還款。實際可用餘額以平台紀錄與融資狀態為準。</p>
+          <p>可以暫停 CTA 工具，但不代表所有資金立刻恢復可用。暫停不會停掉月費，怎麼停見下一題「API Key 交給機器人安全嗎？」裡的「想停用 CTA 工具」；已經掛出去、還沒成交的單也不會自動取消，要自己到 Bitfinex 取消，並確認平台上沒有另外開自動續借；已借出的資金通常不能由放貸方要求提前收回，但借款人可能提前還款。實際可用餘額以平台紀錄與融資狀態為準。</p>
         </div>
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：API Key 交給機器人安全嗎？</h3>
-          <p>照本文的設定，工具拿到的是 4 類權限（融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提幣、錢包間轉移和下單交易權限，所以不能用這把金鑰把資金提領到外部；你的資金一直在你自己的 Bitfinex 帳戶。但金鑰外洩仍可能被拿來亂掛或取消融資單，請妥善保管；想取消授權時，隨時可以到 Bitfinex 後台刪除該組 API Key。</p>
+          <p>照本文的設定，工具拿到的是 4 類權限（融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提幣、錢包間轉移和下單交易權限，所以不能用這把金鑰把資金提領到外部；你的資金一直在你自己的 Bitfinex 帳戶。但金鑰外洩仍可能被拿來亂掛或取消融資單，請妥善保管。</p>
+          <p><strong>懷疑外洩：</strong>立刻到 Bitfinex 撤銷這組金鑰，不用等，也不用先暫停。撤銷後 CTA 帳號會停權，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理；停權期間，「自動續費」開著的話，月費照樣會扣。</p>
+          <p><strong>想停用 CTA 工具：</strong>不要先刪金鑰。先到會員中心，把每一筆「自動續費」都關到 OFF、暫停機器人，等 15 分鐘，再到 Bitfinex 取消還沒成交的掛單、關掉到期自動續借，最後才刪金鑰。只刪金鑰，月費照樣會扣；沒先暫停滿 15 分鐘就刪，CTA 帳號會被停權。完整步驟見<a href="../lending.html#faq" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">放貸頁常見問題</a>「可以隨時停止嗎？」。</p>
         </div>
 
         <div>
           <h3 class="text-lg font-semibold text-white mb-2">Q：哪些國家或地區不能使用 Bitfinex？</h3>
-          <p>可使用的地區、身分與功能，請依 <a href="https://www.bitfinex.com/legal/terms" target="_blank" rel="noopener" class="text-amber-400 underline">Bitfinex 官方服務條款</a>確認；常見的受限例子包括美國（含領地）與受國際制裁的地區，但本文不提供完整或即時的清單。<strong class="text-red-400">請勿使用 VPN 或不實資料規避限制</strong>，可能造成驗證失敗、功能受限或帳戶關閉。</p>
+          <p>可使用的地區、身分與功能，請依 <a href="https://www.bitfinex.com/legal/exchange/terms/" target="_blank" rel="noopener" class="text-amber-400 underline">Bitfinex 官方服務條款</a>確認；常見的受限例子包括美國（含領地）與受國際制裁的地區，但本文不提供完整或即時的清單。<strong class="text-red-400">請勿使用 VPN 或不實資料規避限制</strong>，可能造成驗證失敗、功能受限或帳戶關閉。</p>
         </div>
 
         <div>
@@ -568,7 +581,7 @@
       <!-- CTA -->
       <div class="bg-gradient-to-br from-slate-800 to-slate-900 border border-amber-400/30 rounded-2xl p-8 md:p-10 text-center my-12">
         <h2 class="text-2xl font-bold text-white mb-3">API Key 設好了？</h2>
-        <p class="text-slate-400 mb-6 max-w-lg mx-auto">到 CTA 官網免費註冊，輸入你的 API Key，讓放貸工具依你的設定 24 小時自動掛單。</p>
+        <p class="text-slate-400 mb-6 max-w-lg mx-auto">已完成 Bitfinex 中階身分驗證的，到 CTA 官網免費註冊，選好方案或領 14 天試用，再到會員中心貼上 API Key，讓放貸工具依你的設定 24 小時自動掛單。</p>
         <a href="https://app.crypto-trading-academy.com/register?utm_source=site&utm_medium=blog&utm_campaign=bitfinex-register-api-setup&utm_content=register-body"
            class="inline-block bg-amber-400 text-slate-900 font-bold px-8 py-3 rounded-lg hover:bg-amber-300 transition text-lg">
           免費註冊帳號，查看工具與方案 &rarr;

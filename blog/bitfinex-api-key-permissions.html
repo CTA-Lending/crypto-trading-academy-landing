@@ -32,7 +32,7 @@
   "headline": "Bitfinex API 權限怎麼開才安全？放貸工具要哪幾個",
   "description": "Bitfinex API 權限怎麼開才安全？以交易幣修課的放貸程式為例，只用到 4 個開關：保證金融資讀寫、錢包讀取、帳戶歷史讀取；提款、訂單、保證金交易、錢包間轉移都不用開。附 IP 限制設定、關掉提款後的剩餘風險與官方出處。",
   "datePublished": "2026-11-11",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-25",
   "image": "https://crypto-trading-academy.com/blog/assets/bitfinex-api-permission-summary.jpg",
   "author": {
     "@type": "Organization",
@@ -69,7 +69,7 @@
       "name": "把 API Key 交給放貸工具安全嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "要看你開了哪些權限、有沒有設 IP 限制，以及金鑰有沒有保管好。照這篇的設定，我們的工具拿到的是 4 個開關（保證金融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提款、錢包間轉移和下單交易的權限，所以不能用這把金鑰把資金提領到外部；我們也不託管你的資金。但金鑰外洩時，你的帳戶資料仍可能被看到、放貸單仍可能被亂掛或取消，所以金鑰要妥善保管；懷疑外洩或想取消授權時，到 Bitfinex 撤銷這把金鑰。"
+        "text": "要看你開了哪些權限、有沒有設 IP 限制，以及金鑰有沒有保管好。照這篇的設定，我們的工具拿到的是 4 個開關（保證金融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提款、錢包間轉移和下單交易的權限，所以不能用這把金鑰把資金提領到外部；我們也不託管你的資金。但金鑰外洩時，你的帳戶資料仍可能被看到、放貸單仍可能被亂掛或取消，所以金鑰要妥善保管。懷疑外洩：立刻到 Bitfinex 撤銷這組金鑰，不用等，也不用先暫停。撤銷後 CTA 帳號會停權，再到 LINE@ 找我們處理；停權期間，「自動續費」開著的話，月費照樣會扣。想停用 CTA 工具：不要先刪金鑰。先到會員中心，把每一筆「自動續費」都關到 OFF、暫停機器人，等 15 分鐘，再到 Bitfinex 取消還沒成交的掛單、關掉到期自動續借，最後才刪金鑰。只刪金鑰，月費照樣會扣；沒先暫停滿 15 分鐘就刪，CTA 帳號會被停權。完整步驟見放貸頁常見問題「可以隨時停止嗎？」。"
       }
     },
     {
@@ -93,7 +93,7 @@
       "name": "IP 限制要填什麼？不填可以嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "用我們的工具，建議填我們放貸伺服器的 IP（只有一組，登入會員後台的 API Key 設定頁可以看到），畫面上有「允許從任何IP位址訪問」的話把它關掉。不填也能用，但金鑰就不受來源 IP 限制，比較不安全。不要填你自己家裡或手機的 IP。"
+        "text": "用我們的工具，建議填我們放貸伺服器的 IP（只有一組，先選好方案或領試用，再到會員中心選單的「API 金鑰」按「設定」，就看得到），畫面上有「允許從任何IP位址訪問」的話把它關掉。不填也能用，但金鑰就不受來源 IP 限制，比較不安全。不要填你自己家裡或手機的 IP。"
       }
     },
     {
@@ -109,7 +109,7 @@
       "name": "懷疑金鑰外洩怎麼辦？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "立刻到 Bitfinex 的 My API Keys 分頁撤銷（Revoke）那把金鑰。接著到 Funding 頁檢查有沒有不是你掛的放貸單，把不想留的取消；再確認 Bitfinex 的自動續借設定；已經借出去的資金，到 Funding 頁查看各筆的狀態與到期日。之後需要的話，重建一把新的金鑰。"
+        "text": "立刻到 Bitfinex 的 My API Keys 分頁撤銷（Revoke）那把金鑰。接著到 Funding 頁檢查有沒有不是你掛的放貸單，把不想留的取消；再確認 Bitfinex 的自動續借設定；已經借出去的資金，到 Funding 頁查看各筆的狀態與到期日。用 CTA 放貸機器人的話，撤銷後 CTA 帳號會停權，建好新的金鑰再到 LINE@ 找我們處理；停權期間，「自動續費」開著的話，月費照樣會扣。"
       }
     },
     {
@@ -117,7 +117,7 @@
       "name": "忘記存 API Secret 怎麼辦？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "金鑰資訊只完整顯示一次，找不回來。撤銷舊的金鑰，重新建立一把；新的金鑰產生後，當場貼到工具裡設定好。要另外留備份的話，照第六節的方式離線保管。"
+        "text": "金鑰資訊只完整顯示一次，找不回來。剛建好、還沒貼到工具裡的那把，撤銷後重新建立一把，當場貼到工具裡設定好。工具已經在用的那把，不要直接撤；要換，照第六節「定期換一把新的」的步驟。要另外留備份的話，照第六節的方式離線保管。"
       }
     }
   ]
@@ -421,7 +421,7 @@
     <p>以我們的工具為例：</p>
 
     <ul>
-  <li>建議在金鑰的 IP 限制填我們放貸伺服器的 IP，只有一組。這組 IP 請登入會員後台，到 API Key 設定頁查看（Telegram 放貸機器人的金鑰教學裡也有），照頁面上顯示的原樣貼上，前後不要多出空格。</li>
+  <li>建議在金鑰的 IP 限制填我們放貸伺服器的 IP，只有一組。這組 IP 要先選好方案或領試用，再到會員中心選單的「API 金鑰」按「設定」，才看得到；照頁面上顯示的原樣貼上，前後不要多出空格。</li>
   <li>填了之後，把「允許從任何IP位址訪問」這個開關關掉。這個開關在我們 2026 年 5 月看到的畫面上，就在權限清單最下面；如果你的畫面沒有這個開關，只要填好 IP 就可以。</li>
   <li>不填也能用，但這把金鑰就不受來源 IP 限制，比較不安全；不填的話，「允許從任何IP位址訪問」要保持打開。</li>
   <li>不要填你自己家裡或手機的 IP。工具是從我們的伺服器連到 Bitfinex 的，填你家的 IP 會把工具擋在外面。</li>
@@ -447,9 +447,9 @@
 
     <ul>
   <li><strong>懷疑外洩就立刻撤銷。</strong> 官方 API 文件寫，依權限設定不同，外洩的金鑰可能讓人取得帳戶的完整存取並造成資金損失（出處：<a href="https://docs.bitfinex.com/docs/requirements-and-limitations" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">Requirements and Limitations&#8599;</a>）。</li>
-  <li><strong>不要把金鑰存放在網路上。</strong> 這是建立金鑰說明裡的提醒（出處：<a href="https://support.bitfinex.com/hc/en-us/articles/115003363429-How-to-create-and-revoke-a-Bitfinex-API-Key" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">How to create and revoke a Bitfinex API Key&#8599;</a>）。要留備份的話，存在不連網的地方，例如寫在紙上鎖好；不要貼在聊天訊息、信箱草稿或共用的雲端文件裡。其實金鑰交給工具之後，你自己不一定要留：哪天需要，撤銷舊的、重建一把就好。</li>
+  <li><strong>不要把金鑰存放在網路上。</strong> 這是建立金鑰說明裡的提醒（出處：<a href="https://support.bitfinex.com/hc/en-us/articles/115003363429-How-to-create-and-revoke-a-Bitfinex-API-Key" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">How to create and revoke a Bitfinex API Key&#8599;</a>）。要留備份的話，存在不連網的地方，例如寫在紙上鎖好；不要貼在聊天訊息、信箱草稿或共用的雲端文件裡。其實金鑰交給工具之後，你自己不一定要留：哪天需要，重建一把就好（順序見下面「定期換一把新的」）。</li>
   <li><strong>小心要你交出金鑰的網站。</strong> 官方的防詐說明把「要求你交出帳戶 API 金鑰的詐騙網站」列為釣魚手法之一（出處：<a href="https://support.bitfinex.com/hc/en-us/articles/4407584392857" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">How to protect a Bitfinex account from phishing scams&#8599;</a>）。輸入金鑰之前，先確認網址是你要用的那個工具的官方網址。</li>
-  <li><strong>定期換一把新的。</strong> 上面那篇官方部落格建議金鑰要定期輪換，舊的憑證要從交易所和工具兩邊都刪掉。多久換一次，官方沒有給數字。</li>
+  <li><strong>定期換一把新的。</strong> 上面那篇官方部落格建議金鑰要定期輪換，舊的憑證要從交易所和工具兩邊都刪掉。多久換一次，官方沒有給數字。確認新的那把能用，再撤銷舊的。用 CTA 放貸機器人的話，換之前要先暫停，照這 5 步做：<br>1. 到會員中心的「放貸管理」頁，按「運作中 — 點擊暫停」，看到按鈕變成「啟動機器人」。<br>2. 在 Bitfinex 建新的金鑰，照第三節對一次權限有沒有勾齊，再貼進會員中心的「API 金鑰」頁。<br>3. 等 15 分鐘，再看「放貸管理」頁。「機器人已暫停」：連得上，做第 4 步。「API 金鑰失效」：貼錯了，重新貼一次，再等 15 分鐘。「API 缺少融資權限」：請到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。看到黃色提示（資金在交易錢包、餘額不足），跟金鑰無關，照畫面說明處理。<br>4. 按「啟動機器人」。<br>5. 隔天再看一次，還是「機器人運作中」，才到 Bitfinex 撤銷舊的那組；看到紅字就先不要撤，到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。<br>・暫停這段時間不會掛新單，已經掛出去和借出去的不受影響。<br>・只能先撤舊的時候，按暫停滿 15 分鐘再撤，接著從第 2 步做。<br>・沒先暫停，貼錯或先撤舊的，CTA 帳號會被停權，要到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。<br>・懷疑金鑰外洩時不用等，請立即撤銷；帳號會因此停權，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理。</li>
 </ul>
 
     <h2>七、建好之後：檢查、修改、撤銷</h2>
@@ -458,7 +458,7 @@
 
     <p><strong>修改權限。</strong> 到 API 頁的 My API Keys 分頁，點 Permissions &gt; Edit，調整後按頁面底部的 Update Permissions，再輸入 2FA 驗證碼。也就是說，建好之後才發現多開了幾項，不用重建，把多的關掉就可以。</p>
 
-    <p><strong>撤銷金鑰。</strong> 同一個分頁的 Action 欄選 Revoke。官方說明寫，撤銷會自動移除這把金鑰使用的所有權限。</p>
+    <p><strong>撤銷金鑰。</strong> 同一個分頁的 Action 欄選 Revoke。官方說明寫，撤銷會自動移除這把金鑰使用的所有權限。用 CTA 放貸機器人的話，懷疑外洩才直接撤；換金鑰照第六節的步驟，停用照<a href="../lending.html#faq" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">放貸頁常見問題</a>的步驟。</p>
 
     <p>撤銷之後，請自己再檢查兩件事。官方說明沒有寫撤銷金鑰會不會連帶處理它們：</p>
 
@@ -469,7 +469,7 @@
 
     <p>已經借出去的資金，請到 Funding 頁查看各筆的狀態與到期日。</p>
 
-    <p><strong>忘了存 Secret。</strong> 金鑰資訊只完整顯示一次，之後找不回來。官方 API 文件寫，只要還能登入帳戶和信箱，隨時可以再產生新的金鑰；所以做法是撤銷舊的、重建一把（出處：<a href="https://docs.bitfinex.com/docs/requirements-and-limitations" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">Requirements and Limitations&#8599;</a>）。</p>
+    <p><strong>忘了存 Secret。</strong> 金鑰資訊只完整顯示一次，之後找不回來。官方 API 文件寫，只要還能登入帳戶和信箱，隨時可以再產生新的金鑰；所以還沒貼到工具裡就發現沒存，撤銷那把、重建一把就好；工具已經在用的，照第六節的步驟換（出處：<a href="https://docs.bitfinex.com/docs/requirements-and-limitations" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">Requirements and Limitations&#8599;</a>）。</p>
 
     <h3>設定完的檢查清單</h3>
 
@@ -492,7 +492,9 @@
 
     <h3>把 API Key 交給放貸工具安全嗎？</h3>
 
-    <p>要看你開了哪些權限、有沒有設 IP 限制，以及金鑰有沒有保管好。照這篇的設定，我們的工具拿到的是 4 個開關（保證金融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提款、錢包間轉移和下單交易的權限，所以不能用這把金鑰把資金提領到外部；我們也不託管你的資金。但金鑰外洩時，你的帳戶資料仍可能被看到、放貸單仍可能被亂掛或取消，所以金鑰要妥善保管；懷疑外洩或想取消授權時，到 Bitfinex 撤銷這把金鑰。</p>
+    <p>要看你開了哪些權限、有沒有設 IP 限制，以及金鑰有沒有保管好。照這篇的設定，我們的工具拿到的是 4 個開關（保證金融資的讀取與寫入、錢包的讀取、帳戶歷史的讀取），沒有提款、錢包間轉移和下單交易的權限，所以不能用這把金鑰把資金提領到外部；我們也不託管你的資金。但金鑰外洩時，你的帳戶資料仍可能被看到、放貸單仍可能被亂掛或取消，所以金鑰要妥善保管。</p>
+    <p><strong>懷疑外洩：</strong>立刻到 Bitfinex 撤銷這組金鑰，不用等，也不用先暫停。撤銷後 CTA 帳號會停權，再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理；停權期間，「自動續費」開著的話，月費照樣會扣。</p>
+    <p><strong>想停用 CTA 工具：</strong>不要先刪金鑰。先到會員中心，把每一筆「自動續費」都關到 OFF、暫停機器人，等 15 分鐘，再到 Bitfinex 取消還沒成交的掛單、關掉到期自動續借，最後才刪金鑰。只刪金鑰，月費照樣會扣；沒先暫停滿 15 分鐘就刪，CTA 帳號會被停權。完整步驟見<a href="../lending.html#faq" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">放貸頁常見問題</a>「可以隨時停止嗎？」。</p>
 
     <h3>放貸機器人需要開提款權限嗎？</h3>
 
@@ -504,7 +506,7 @@
 
     <h3>IP 限制要填什麼？不填可以嗎？</h3>
 
-    <p>用我們的工具，建議填我們放貸伺服器的 IP（只有一組，登入會員後台的 API Key 設定頁可以看到），畫面上有「允許從任何IP位址訪問」的話把它關掉。不填也能用，但金鑰就不受來源 IP 限制，比較不安全。不要填你自己家裡或手機的 IP。</p>
+    <p>用我們的工具，建議填我們放貸伺服器的 IP（只有一組，先選好方案或領試用，再到會員中心選單的「API 金鑰」按「設定」，就看得到），畫面上有「允許從任何IP位址訪問」的話把它關掉。不填也能用，但金鑰就不受來源 IP 限制，比較不安全。不要填你自己家裡或手機的 IP。</p>
 
     <h3>金鑰建好之後，還能改權限嗎？</h3>
 
@@ -512,11 +514,11 @@
 
     <h3>懷疑金鑰外洩怎麼辦？</h3>
 
-    <p>立刻到 Bitfinex 的 My API Keys 分頁撤銷（Revoke）那把金鑰。接著到 Funding 頁檢查有沒有不是你掛的放貸單，把不想留的取消；再確認 Bitfinex 的自動續借設定；已經借出去的資金，到 Funding 頁查看各筆的狀態與到期日。之後需要的話，重建一把新的金鑰。</p>
+    <p>立刻到 Bitfinex 的 My API Keys 分頁撤銷（Revoke）那把金鑰。接著到 Funding 頁檢查有沒有不是你掛的放貸單，把不想留的取消；再確認 Bitfinex 的自動續借設定；已經借出去的資金，到 Funding 頁查看各筆的狀態與到期日。用 CTA 放貸機器人的話，撤銷後 CTA 帳號會停權，建好新的金鑰再到 <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline">LINE@</a> 找我們處理；停權期間，「自動續費」開著的話，月費照樣會扣。</p>
 
     <h3>忘記存 API Secret 怎麼辦？</h3>
 
-    <p>金鑰資訊只完整顯示一次，找不回來。撤銷舊的金鑰，重新建立一把；新的金鑰產生後，當場貼到工具裡設定好。要另外留備份的話，照第六節的方式離線保管。</p>
+    <p>金鑰資訊只完整顯示一次，找不回來。剛建好、還沒貼到工具裡的那把，撤銷後重新建立一把，當場貼到工具裡設定好。工具已經在用的那把，不要直接撤；要換，照第六節「定期換一把新的」的步驟。要另外留備份的話，照第六節的方式離線保管。</p>
 
     <h2>資料來源</h2>
 
