@@ -207,6 +207,8 @@
     /* 細節：選取顏色 */
     ::selection { background: rgba(229,184,75,.3); }
   </style>
+  <!-- 螢幕矮的電腦:首頁最上面收緊,三顆按鈕都留在第一眼 -->
+  <style>@media (min-width:768px) and (max-height:800px){.hero-fit{padding-top:2.25rem!important}.hero-fit>div{margin-bottom:1rem!important}.hero-fit>h1{margin-bottom:1rem!important}.hero-fit>p{margin-bottom:.5rem!important}.hero-fit>p+div{margin-top:1.75rem}}</style>
 </head>
 
 <body class="text-slate-200 antialiased">
@@ -278,29 +280,39 @@
     </div>
     <div class="orbit-ring" style="width:340px;height:340px;bottom:-140px;left:-120px;"></div>
 
-    <div class="max-w-5xl mx-auto px-4 pt-20 md:pt-28 pb-28 md:pb-36 text-center relative z-10">
-      <div class="mb-8 flex justify-center">
+    <div class="max-w-5xl mx-auto hero-fit px-4 pt-8 md:pt-28 pb-28 md:pb-36 text-center relative z-10">
+      <div class="mb-5 md:mb-8 flex justify-center">
         <img src="assets/logo-full.png" alt="CTA Logo" class="h-20 md:h-24 drop-shadow-[0_0_36px_rgba(36,58,97,0.8)]">
       </div>
 
-      <div class="font-mono text-xs tracking-[0.4em] text-ice/80 mb-6">SYSTEMATIC TRADING · AUTOMATED LENDING</div>
+      <div class="font-mono text-xs tracking-[0.4em] text-ice/80 mb-4 md:mb-6">SYSTEMATIC TRADING · AUTOMATED LENDING</div>
 
-      <h1 class="font-serif text-4xl md:text-6xl font-black leading-tight mb-6 text-white">
+      <h1 class="font-serif text-4xl md:text-6xl font-black leading-tight mb-4 md:mb-6 text-white">
         在無垠市場中<br class="md:hidden">建立你的
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-soft via-gold to-gold-soft">導航系統</span>
       </h1>
-      <p class="text-lg md:text-xl text-slate-300 mb-4 max-w-2xl mx-auto leading-relaxed">
+      <p class="text-lg md:text-xl text-slate-300 mb-2 md:mb-4 max-w-2xl mx-auto leading-relaxed">
         主動交易 × 被動收益。
       </p>
-      <p class="text-base md:text-lg text-slate-400 mb-12 max-w-2xl mx-auto leading-relaxed">
+      <p class="text-base md:text-lg text-slate-400 mb-6 md:mb-12 max-w-2xl mx-auto leading-relaxed">
         不管你想學會系統化交易，還是讓閒置資金自動運轉，我們都有適合你的方案。
       </p>
 
-      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-        <a href="course.html" class="cta-primary inline-block font-bold text-lg px-9 py-4 rounded-xl">
+      <!-- 預約一對一（統計：click_line_cta／home_hero） -->
+      <div class="mb-5 md:mb-6">
+        <a href="https://lin.ee/pFIDbQO" target="_blank" rel="noopener" onclick="gtag('event','click_line_cta',{cta_position:'home_hero'})"
+           class="cta-primary block sm:inline-block font-bold text-base sm:text-lg px-4 sm:px-16 py-4 rounded-xl">
+          免費一對一教學，加 LINE@ 預約 &rarr;
+        </a>
+        <p class="text-sm text-gold-soft mt-3">加好友後傳「官網體驗」。線上 1 小時，每天限定兩場</p>
+        <p class="text-sm text-slate-400 mt-1">只教交易規則，不報單、不代客操作</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:flex sm:flex-row gap-3 sm:gap-4 justify-center mb-10 md:mb-16">
+        <a href="course.html" class="cta-primary inline-block font-bold text-base sm:text-lg px-2 sm:px-9 py-3 sm:py-4 rounded-xl">
           我想學交易 &rarr;
         </a>
-        <a href="lending.html" class="cta-ghost inline-block font-semibold text-lg px-9 py-4 rounded-xl">
+        <a href="lending.html" class="cta-ghost inline-block font-semibold text-base sm:text-lg px-2 sm:px-9 py-3 sm:py-4 rounded-xl">
           我想自動放貸 &rarr;
         </a>
       </div>
