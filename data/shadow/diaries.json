@@ -1,6 +1,145 @@
 {
   "days": [
     {
+      "day": "2026-12-27",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 15.1,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "SKYAI": 12.5,
+            "POWER": 12.5,
+            "RIVER": 12.5,
+            "STRK": 12.5,
+            "HOME": 12.5,
+            "AKE": -12.5,
+            "ENA": 12.5,
+            "INIT": 12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": 2.7,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -8.0,
+            "ETH": -5.0,
+            "QQQ": 4.0,
+            "HYPE": 3.0,
+            "BNB": -2.0,
+            "SOL": -2.0
+          },
+          "reason": "近期損益偏弱，減碼現有空單及HYPE，續抱QQQ；總曝險降至24%，保留現金。",
+          "outcome": 0.17,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣（BTC/ETH/SOL）空頭趨勢持續，大盤走勢依舊偏弱。維持現有空頭部位控管風險。",
+          "outcome": 0.5,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "STRK": 9.3,
+            "POWER": 8.8,
+            "QNT": 7.1,
+            "BTC": -6.1,
+            "ENA": 6.0,
+            "ETH": -5.1,
+            "RIVER": 4.8,
+            "SOL": -3.9,
+            "TAO": -3.4,
+            "MU": -3.0,
+            "NEAR": -2.5,
+            "INIT": 2.1,
+            "QQQ": 2.0,
+            "SOXL": 2.0,
+            "LINK": -2.0,
+            "1000PEPE": 2.0,
+            "DOGE": -1.5,
+            "SKYAI": 1.4
+          },
+          "reason": "維持現倉73%曝險。高波動多頭(SKYAI+636%年化)風險過高,現金27%作緩衝。空頭BTC/ETH對衝下行。近日損益波動±0.8%,持倉均衡度優先於激進加碼。",
+          "outcome": -0.33,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "QQQ": 30.0,
+            "BTC": -8.0,
+            "HYPE": 10.0
+          },
+          "reason": "增持波動較低的QQQ，略加BTC空倉，少量配置HYPE；其餘留現金。走勢可能反轉。",
+          "outcome": 0.02,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "RIVER": 7.0,
+            "INIT": 6.0,
+            "STRK": 5.0,
+            "QNT": 5.0,
+            "ENA": 4.0,
+            "ZEC": 3.0,
+            "1000PEPE": 3.0,
+            "HYPE": 3.0,
+            "SOXL": 3.0,
+            "QQQ": 2.0,
+            "BTC": -4.0,
+            "ETH": -1.0,
+            "BNB": -1.0,
+            "UNI": -1.0,
+            "SOL": -1.0
+          },
+          "reason": "持久策略:保持獲利部位(RIVER/INIT/STRK/QNT穩健表現),削減超漲風險(SKYAI/POWER波動658%+),增加穩定部位(QQQ/SOXL),降做空曝險至10%。現金維持36%防禦。擁擠度已優化至15%以下。",
+          "outcome": -0.85,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -1.12,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "SKYAI": 10.0,
+            "POWER": 10.0,
+            "RIVER": 10.0,
+            "STRK": 10.0,
+            "HOME": 10.0,
+            "AKE": 10.0,
+            "ENA": 10.0,
+            "INIT": 10.0,
+            "NEAR": 10.0,
+            "MU": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -0.74,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-26",
       "next_day": null,
       "crowding": {
@@ -24689,5 +24828,5 @@
       }
     }
   ],
-  "total_days": 157
+  "total_days": 158
 }
