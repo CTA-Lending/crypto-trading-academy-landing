@@ -5,14 +5,14 @@
   "model": "claude-opus-5",
   "ok": true,
   "source": "claude",
-  "text": "2026-12-26 這一天，比特幣以外那些「山寨幣」的市場溫度是 37.6 分（滿分 100），整體處在收縮的狀態，因為這些幣近 30 天加起來跌掉超過一成。跟 30 天前比，分數只差 0.9 分幾乎沒動，但跟 7 天前比掉了 11.9 分，等於這一個禮拜降溫得比較明顯。\n\n細看納入計算的 369 種幣，五個面向差很多：資金輪動 64.9 分算是裡頭最高的，市場廣度 44.5、波動與結構 34.1 居中，而流動性只有 21.5、現貨訂單流更低到 15.9——也就是整個市場一天成交的錢和真正成交的買單都偏少。簡單說，那一天的山寨市場是「錢轉得還算快，但願意真的掏錢出來成交的人很少」。"
+  "text": "2026-12-27 這一天，山寨市場的溫度是 38.8 分（滿分 100），整體處在「收縮」的狀態，也就是這 367 種幣近 30 天加起來跌掉超過一成。拆開來看，最冷的是流動性只有 19.3 分，代表整天成交的金額和可以拿來買幣的美元代幣都偏少；現貨訂單流 34.1 分、波動與結構 31.7 分也都在低檔，真正成交的買單不多，各種幣的走勢也比較散。相對好一點的是資金輪動 60.5 分和市場廣度 43.7 分。再看變化，30 天下來溫度少了 7.4 分，光是最近 7 天就少了 9.1 分，等於降溫的速度在這一天之前是愈來愈快的。"
  },
- "asOf": "2026-12-26",
- "changeD1": -1.3,
- "changeD14": -5.7,
- "changeD30": 0.9,
- "changeD7": -11.9,
- "dataAsOfUtc": "2026-12-27T01:33:20Z",
+ "asOf": "2026-12-27",
+ "changeD1": 1.2,
+ "changeD14": -7.7,
+ "changeD30": -7.4,
+ "changeD7": -9.1,
+ "dataAsOfUtc": "2026-12-28T01:33:36Z",
  "dataOk": true,
  "derivatives": {
   "coverage": {
@@ -40,50 +40,50 @@
   }
  },
  "eventDefVersion": "event-definition-v1.0",
- "forwardLogDays": 118,
+ "forwardLogDays": 119,
  "forwardLogFirstDay": "2026-08-31",
- "forwardLogRecords": 119,
+ "forwardLogRecords": 120,
  "layers": {
-  "B": 44.5,
-  "L": 21.5,
-  "R": 64.9,
-  "S": 15.9,
-  "V": 34.1
+  "B": 43.7,
+  "L": 19.3,
+  "R": 60.5,
+  "S": 34.1,
+  "V": 31.7
  },
  "layersDetail": [
   {
    "code": "L",
    "name": "流動性",
-   "score": 21.5
+   "score": 19.3
   },
   {
    "code": "R",
    "name": "資金輪動",
-   "score": 64.9
+   "score": 60.5
   },
   {
    "code": "B",
    "name": "市場廣度",
-   "score": 44.5
+   "score": 43.7
   },
   {
    "code": "S",
    "name": "現貨訂單流",
-   "score": 15.9
+   "score": 34.1
   },
   {
    "code": "V",
    "name": "波動與結構",
-   "score": 34.1
+   "score": 31.7
   }
  ],
- "publishedAtUtc": "2026-12-27T06:00:44Z",
+ "publishedAtUtc": "2026-12-28T06:00:14Z",
  "revision": 1,
- "score": 37.6,
+ "score": 38.8,
  "scoreVersion": "score-v1.0",
  "stageCode": "contraction",
  "stageDesc": "山寨整體近 30 天下跌超過一成",
  "stageName": "收縮",
- "universeCount": 369,
+ "universeCount": 367,
  "universeVersion": "universe-v1.1"
 }
