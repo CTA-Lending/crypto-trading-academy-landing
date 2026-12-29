@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_utc": "2026-12-28T00:36:46Z",
+    "generated_utc": "2026-12-29T00:36:57Z",
     "start_capital": 10000.0,
     "brains": [
       "rule",
@@ -25,23 +25,23 @@
       "bench_eqw",
       "bench_cash"
     ],
-    "days": 159,
+    "days": 160,
     "pilot_days": 365,
     "gate_days": 252,
-    "last_date": "2026-12-28",
-    "resolved_days": 159,
-    "pending_day": "2026-12-28",
+    "last_date": "2026-12-29",
+    "resolved_days": 160,
+    "pending_day": "2026-12-29",
     "market": "USDT-M 永續合約",
     "phase": "formal_pilot",
     "epoch2_first_day": "2026-08-04",
-    "epoch2_days": 147,
+    "epoch2_days": 148,
     "voided_days": 12,
     "voided_reason": "資金費計算錯誤:被乘 3 倍(CHANGELOG-001)並有抓取分頁不足導致的時間軸錯位(CHANGELOG-002);該期間損益不得用於績效陳述",
     "sharpe_min_days": 20,
     "protocol_pilot_days": 365,
     "anchor": {
-      "seq": 174,
-      "utc": "2026-12-28T00:36:46Z",
+      "seq": 175,
+      "utc": "2026-12-29T00:36:58Z",
       "protocol_sha256": "1b953e4d9e218ef0",
       "genesis_utc": "2026-07-22T05:43:31Z",
       "genesis_protocol_sha256": "48973c29afccb2d4",
@@ -61,29 +61,29 @@
       ],
       "receipts": {
         "available": true,
-        "rows": 102,
-        "pushed_ok": 102,
+        "rows": 103,
+        "pushed_ok": 103,
         "push_failed": 0,
-        "last_commit": "83230198dd10",
-        "last_push_returned_utc": "2026-12-27T00:36:57Z",
+        "last_commit": "af2a81692a29",
+        "last_push_returned_utc": "2026-12-28T00:36:53Z",
         "max_lag_h": 0.08,
-        "measured_rows": 102
+        "measured_rows": 103
       },
       "external_timestamp": {
         "available": true,
-        "stamped_seqs": 101,
+        "stamped_seqs": 102,
         "first_seq": 73,
-        "last_seq": 173,
+        "last_seq": 174,
         "service": "OpenTimestamps(最終錨定於比特幣區塊)",
         "verify_with": "ots verify seq<N>.ots(需要 opentimestamps-client)",
         "note": "這裡列的是**已送出**的。今天這一筆要明天才出現在這個欄位(補寫跑在上鏈之前),但它的 .ots 檔已經在今天的 commit 裡。⚠️ 剛送出的是**待確認**證明,要等比特幣區塊確認後 `ots upgrade` 才完整。它只證明「這個雜湊當時就存在」,**不證明我們的數字是對的**。"
       },
-      "data_generated_utc": "2026-12-28T00:36:46Z",
+      "data_generated_utc": "2026-12-29T00:36:57Z",
       "data_age_at_anchor_h": 0.0,
       "publish_intervals": {
         "available": true,
-        "n": 174,
-        "le_24h": 171,
+        "n": 175,
+        "le_24h": 172,
         "rounding": "le_24h 是四捨五入到小數一位之後才比的;le_24h_strict 沒有四捨五入",
         "le_24h_strict": 103,
         "max_h": 48.0,
@@ -2014,121 +2014,133 @@
       "bench_btc": 7231,
       "bench_eqw": 2331,
       "bench_cash": 10000
+    },
+    {
+      "day": "2026-12-29",
+      "rule": 1980,
+      "gpt": 12343,
+      "gemini": 8949,
+      "claude": 9078,
+      "gpt_pure": 11631,
+      "guardian": 8652,
+      "bench_btc": 7213,
+      "bench_eqw": 2351,
+      "bench_cash": 10000
     }
   ],
   "final_equity": {
-    "rule": 1984,
-    "gpt": 12333,
-    "gemini": 8948,
-    "claude": 9278,
-    "gpt_pure": 11638,
-    "guardian": 8671,
-    "bench_btc": 7231,
-    "bench_eqw": 2331,
+    "rule": 1980,
+    "gpt": 12343,
+    "gemini": 8949,
+    "claude": 9078,
+    "gpt_pure": 11631,
+    "guardian": 8652,
+    "bench_btc": 7213,
+    "bench_eqw": 2351,
     "bench_cash": 10000
   },
   "metrics": {
     "rule": {
-      "total_pct": -69.96,
+      "total_pct": -70.02,
       "mdd_pct": 81.05,
       "sharpe": -1.19,
-      "days": 147,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -80.16,
-      "full_days": 159
+      "full_total_pct": -80.2,
+      "full_days": 160
     },
     "gpt": {
-      "total_pct": 33.89,
+      "total_pct": 34.0,
       "mdd_pct": 9.9,
       "sharpe": 2.68,
-      "days": 147,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": 23.33,
-      "full_days": 159
+      "full_total_pct": 23.43,
+      "full_days": 160
     },
     "gemini": {
-      "total_pct": -5.66,
+      "total_pct": -5.65,
       "mdd_pct": 22.74,
       "sharpe": -0.13,
-      "days": 147,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -10.52,
-      "full_days": 159
+      "full_total_pct": -10.51,
+      "full_days": 160
     },
     "claude": {
-      "total_pct": -1.21,
-      "mdd_pct": 38.7,
-      "sharpe": 0.17,
-      "days": 147,
+      "total_pct": -3.33,
+      "mdd_pct": 39.84,
+      "sharpe": 0.05,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -7.22,
-      "full_days": 159
+      "full_total_pct": -9.22,
+      "full_days": 160
     },
     "gpt_pure": {
-      "total_pct": 24.19,
+      "total_pct": 24.11,
       "mdd_pct": 11.38,
-      "sharpe": 1.98,
-      "days": 147,
+      "sharpe": 1.97,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": 16.38,
-      "full_days": 159
+      "full_total_pct": 16.31,
+      "full_days": 160
     },
     "guardian": {
-      "total_pct": -8.93,
+      "total_pct": -9.14,
       "mdd_pct": 22.53,
-      "sharpe": -0.8,
-      "days": 147,
+      "sharpe": -0.82,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -13.29,
-      "full_days": 159
+      "full_total_pct": -13.48,
+      "full_days": 160
     },
     "bench_btc": {
-      "total_pct": -24.15,
+      "total_pct": -24.33,
       "mdd_pct": 50.54,
-      "sharpe": -0.99,
-      "days": 147,
+      "sharpe": -1.0,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -27.69,
-      "full_days": 159
+      "full_total_pct": -27.87,
+      "full_days": 160
     },
     "bench_eqw": {
-      "total_pct": -77.76,
+      "total_pct": -77.58,
       "mdd_pct": 80.24,
-      "sharpe": -1.89,
-      "days": 147,
+      "sharpe": -1.87,
+      "days": 148,
       "undefined_returns": 0,
-      "full_total_pct": -76.69,
-      "full_days": 159
+      "full_total_pct": -76.49,
+      "full_days": 160
     },
     "bench_cash": {
       "total_pct": 0.0,
       "mdd_pct": 0.0,
       "sharpe": null,
-      "days": 147,
+      "days": 148,
       "undefined_returns": 0,
       "full_total_pct": 0.0,
-      "full_days": 159
+      "full_days": 160
     }
   },
   "current_alloc": {
     "rule": {
-      "SKYAI": 12.5,
-      "POWER": 12.5,
-      "RIVER": 12.5,
+      "MAGMA": 12.5,
       "HOME": 12.5,
+      "RIVER": 12.5,
+      "POWER": 12.5,
       "INIT": 12.5,
       "STRK": 12.5,
-      "AKE": -12.5,
-      "NEAR": -12.5
+      "SKYAI": 12.5,
+      "AKE": -12.5
     },
     "gpt": {
-      "BTC": -8.0,
-      "ETH": -5.0,
+      "BTC": -6.0,
       "QQQ": 6.0,
-      "HYPE": 2.0,
+      "ETH": -5.0,
+      "LINK": -4.0,
       "SOL": -2.0,
-      "BNB": -2.0,
-      "LINK": -3.0
+      "HYPE": 2.0,
+      "BNB": -2.0
     },
     "gemini": {
       "BTC": -20.0,
@@ -2136,62 +2148,63 @@
       "SOL": -10.0
     },
     "claude": {
+      "MAGMA": 8.0,
       "POWER": 10.0,
-      "STRK": 10.0,
-      "QNT": 8.0,
-      "ENA": 7.0,
-      "RIVER": 6.0,
-      "INIT": 5.0,
-      "SKYAI": 4.0,
-      "SOXL": 3.0,
-      "QQQ": 3.0,
+      "STRK": 9.7,
+      "QNT": 8.3,
+      "RIVER": 6.4,
+      "ENA": 7.1,
+      "INIT": 4.7,
+      "SKYAI": 2.6,
       "1000PEPE": 2.0,
+      "SOXL": 3.2,
+      "QQQ": 3.1,
       "TAO": 2.0,
-      "BTC": -8.0,
-      "ETH": -6.0,
-      "SOL": -4.0,
-      "NEAR": -3.0,
+      "BTC": -8.2,
+      "ETH": -6.1,
+      "SOL": -4.1,
+      "NEAR": -3.1,
       "MU": -2.0,
-      "LINK": -2.0,
-      "DOGE": -2.0
+      "DOGE": -2.0,
+      "LINK": -2.0
     },
     "gpt_pure": {
-      "QQQ": 30.0,
+      "QQQ": 30.1,
+      "XAU": 19.9,
       "HYPE": 10.0,
-      "BTC": -5.0,
-      "XAU": 20.0
+      "BTC": -5.0
     },
     "guardian": {
       "RIVER": 8.0,
-      "INIT": 6.0,
+      "INIT": 5.0,
       "QNT": 5.0,
-      "STRK": 5.0,
+      "STRK": 4.0,
       "ENA": 4.0,
-      "HYPE": 3.0,
       "SOXL": 3.0,
       "ZEC": 3.0,
-      "1000PEPE": 3.0,
+      "HYPE": 3.0,
+      "1000PEPE": 2.0,
       "QQQ": 2.0,
       "TAO": 2.0,
-      "BTC": -3.0,
+      "BTC": -2.0,
       "ETH": -1.0,
-      "UNI": -1.0,
-      "XAU": -1.0
+      "XAU": -1.0,
+      "UNI": -1.0
     },
     "bench_btc": {
       "BTC": 100.0
     },
     "bench_eqw": {
-      "SKYAI": 10.0,
-      "POWER": 10.0,
-      "RIVER": 10.0,
+      "MAGMA": 10.0,
       "HOME": 10.0,
+      "RIVER": 10.0,
+      "POWER": 10.0,
       "INIT": 10.0,
       "STRK": 10.0,
+      "SKYAI": 10.0,
       "AKE": 10.0,
       "NEAR": 10.0,
-      "ENA": 10.0,
-      "QNT": 10.0
+      "ENA": 10.0
     },
     "bench_cash": {}
   },
@@ -2200,7 +2213,7 @@
       "mdd_pct": 35.0,
       "violation_rate_pct": 10.0
     },
-    "denominator_days": 159,
+    "denominator_days": 160,
     "source": "PROTOCOL §4",
     "by_brain": {
       "rule": {
@@ -2243,8 +2256,8 @@
         "triggered": []
       },
       "claude": {
-        "mdd_full_pct": 38.7,
-        "mdd_epoch2_pct": 38.7,
+        "mdd_full_pct": 39.84,
+        "mdd_epoch2_pct": 39.84,
         "violation_days": 3,
         "violation_rate_pct": 1.9,
         "violation_rate_pct_as_published": 1.9,
@@ -2262,7 +2275,7 @@
         "mdd_epoch2_pct": 11.38,
         "violation_days": 23,
         "violation_rate_pct": 3.1,
-        "violation_rate_pct_as_published": 14.5,
+        "violation_rate_pct_as_published": 14.4,
         "subject_violations": 5,
         "infra_no_response": 18,
         "unclassified_violations": 0,
@@ -2326,45 +2339,45 @@
     }
   },
   "ir_comparison": {
-    "denominator_days": 146,
+    "denominator_days": 147,
     "epoch2_first_day": "2026-08-04",
     "primary_benchmark": "bench_eqw",
     "by_brain": {
       "rule": {
-        "bench_eqw": 0.37136878282165353,
-        "bench_btc": -0.574367807012754
+        "bench_eqw": 0.36086386326822356,
+        "bench_btc": -0.571916054362136
       },
       "gpt": {
-        "bench_eqw": 2.0267073592880815,
-        "bench_btc": 1.8163731117926996
+        "bench_eqw": 2.0086009807273997,
+        "bench_btc": 1.8211897961112529
       },
       "gemini": {
-        "bench_eqw": 1.5085602321564249,
-        "bench_btc": 0.547561417430114
+        "bench_eqw": 1.4916568684786924,
+        "bench_btc": 0.5526143247688662
       },
       "claude": {
-        "bench_eqw": 1.728220573681898,
-        "bench_btc": 0.8285351687906857
+        "bench_eqw": 1.6752524562854358,
+        "bench_btc": 0.7645016181379779
       },
       "gpt_pure": {
-        "bench_eqw": 1.9463781364124537,
-        "bench_btc": 1.8757409615921072
+        "bench_eqw": 1.9262561228831632,
+        "bench_btc": 1.8768289685621948
       },
       "guardian": {
-        "bench_eqw": 1.5168269420662879,
-        "bench_btc": 0.4938479826551671
+        "bench_eqw": 1.4954873209105544,
+        "bench_btc": 0.49282651515181525
       },
       "bench_btc": {
-        "bench_eqw": 1.3389977620242353,
+        "bench_eqw": 1.3176812783576053,
         "bench_btc": null
       },
       "bench_eqw": {
         "bench_eqw": null,
-        "bench_btc": -1.3389977620242353
+        "bench_btc": -1.3176812783576053
       },
       "bench_cash": {
-        "bench_eqw": 1.5647576263656608,
-        "bench_btc": 0.8273566836619831
+        "bench_eqw": 1.5472268464734225,
+        "bench_btc": 0.8337341850138985
       }
     },
     "positive_vs_bench_eqw": {
@@ -2381,7 +2394,7 @@
       {
         "a": "claude",
         "b": "gemini",
-        "corr": 0.428
+        "corr": 0.427
       },
       {
         "a": "claude",
@@ -2396,7 +2409,7 @@
       {
         "a": "claude",
         "b": "guardian",
-        "corr": 0.633
+        "corr": 0.632
       },
       {
         "a": "gemini",
@@ -2431,7 +2444,7 @@
     ],
     "mean_corr": 0.546,
     "max_corr": 0.815,
-    "denominator_days": 146,
+    "denominator_days": 147,
     "denominator_pairs": 10,
     "warning_threshold_pct": 60.0,
     "threshold_source": "硬編碼於 shadow/multi.py,PROTOCOL 未定義"
@@ -2443,91 +2456,92 @@
   },
   "current_position": {
     "rule": {
-      "SKYAI": 12.51,
-      "AKE": -12.51,
-      "RIVER": 12.51,
+      "POWER": 12.51,
+      "MAGMA": 12.51,
       "INIT": 12.51,
-      "HOME": 12.51,
+      "RIVER": 12.51,
       "STRK": 12.51,
-      "NEAR": -12.51,
-      "POWER": 12.51
+      "AKE": -12.51,
+      "HOME": 12.51,
+      "SKYAI": 12.51
     },
     "gpt": {
-      "LINK": -3.0,
+      "ETH": -5.0,
       "HYPE": 2.0,
-      "SOL": -2.0,
-      "BTC": -8.0,
+      "LINK": -4.0,
       "QQQ": 6.0,
       "BNB": -2.0,
-      "ETH": -5.0
+      "BTC": -6.0,
+      "SOL": -2.0
     },
     "gemini": {
-      "SOL": -10.0,
       "BTC": -20.0,
+      "SOL": -10.0,
       "ETH": -15.0
     },
     "claude": {
       "LINK": -2.0,
-      "SKYAI": 4.0,
-      "SOL": -4.0,
-      "MU": -2.0,
-      "1000PEPE": 2.0,
-      "DOGE": -2.0,
-      "RIVER": 6.0,
-      "INIT": 5.0,
+      "QQQ": 3.1,
+      "BTC": -8.2,
       "TAO": 2.0,
-      "STRK": 10.0,
+      "STRK": 9.7,
+      "SOL": -4.1,
+      "DOGE": -2.0,
+      "ENA": 7.1,
       "POWER": 10.0,
-      "BTC": -8.0,
-      "QQQ": 3.0,
-      "ENA": 7.0,
-      "SOXL": 3.0,
-      "ETH": -6.0,
-      "NEAR": -3.0,
-      "QNT": 8.0
+      "MU": -2.0,
+      "INIT": 4.7,
+      "MAGMA": 8.0,
+      "RIVER": 6.4,
+      "ETH": -6.1,
+      "QNT": 8.3,
+      "SOXL": 3.2,
+      "1000PEPE": 2.0,
+      "NEAR": -3.1,
+      "SKYAI": 2.6
     },
     "gpt_pure": {
+      "XAU": 19.9,
       "HYPE": 10.0,
-      "XAU": 20.01,
-      "BTC": -5.0,
-      "QQQ": 30.01
+      "QQQ": 30.1,
+      "BTC": -5.0
     },
     "guardian": {
-      "RIVER": 8.0,
-      "INIT": 6.0,
+      "ZEC": 3.0,
+      "QQQ": 2.0,
+      "BTC": -2.0,
       "TAO": 2.0,
+      "STRK": 4.0,
+      "ENA": 4.0,
+      "INIT": 5.0,
       "XAU": -1.0,
-      "STRK": 5.0,
+      "RIVER": 8.0,
       "UNI": -1.0,
       "HYPE": 3.0,
-      "BTC": -3.0,
-      "QQQ": 2.0,
-      "ENA": 4.0,
-      "ZEC": 3.0,
-      "SOXL": 3.0,
       "ETH": -1.0,
-      "1000PEPE": 3.0,
-      "QNT": 5.0
+      "QNT": 5.0,
+      "SOXL": 3.0,
+      "1000PEPE": 2.0
     },
     "bench_btc": {
       "BTC": 100.0
     },
     "bench_eqw": {
-      "SKYAI": 10.0,
-      "RIVER": 10.0,
-      "INIT": 10.0,
-      "STRK": 10.0,
-      "POWER": 10.0,
-      "AKE": 10.0,
-      "ENA": 10.0,
-      "HOME": 10.0,
-      "NEAR": 10.0,
-      "QNT": 10.0
+      "STRK": 10.01,
+      "ENA": 10.01,
+      "POWER": 10.01,
+      "MAGMA": 10.01,
+      "INIT": 10.01,
+      "RIVER": 10.01,
+      "AKE": 10.01,
+      "HOME": 10.01,
+      "NEAR": 10.01,
+      "SKYAI": 10.01
     },
     "bench_cash": {}
   },
   "current_position_missing_reason": {},
-  "position_priced_at": "2026-12-28",
+  "position_priced_at": "2026-12-29",
   "code_change_audit": {
     "available": true,
     "core_changes": 21,
@@ -2751,59 +2765,59 @@
     ]
   },
   "gross_exposure": {
-    "measured_days": 98,
+    "measured_days": 99,
     "measured_from": "2026-09-22",
     "per_brain": {
       "rule": {
         "max_pct": 247.65,
         "max_day": "2026-11-14",
-        "days": 98
+        "days": 99
       },
       "gpt": {
         "max_pct": 97.91,
         "max_day": "2026-09-22",
-        "days": 98
+        "days": 99
       },
       "gemini": {
         "max_pct": 97.2,
         "max_day": "2026-09-23",
-        "days": 98
+        "days": 99
       },
       "claude": {
         "max_pct": 101.96,
         "max_day": "2026-11-30",
-        "days": 98
+        "days": 99
       },
       "gpt_pure": {
         "max_pct": 100.21,
         "max_day": "2026-09-26",
-        "days": 98
+        "days": 99
       },
       "guardian": {
         "max_pct": 94.96,
         "max_day": "2026-11-01",
-        "days": 98
+        "days": 99
       },
       "bench_btc": {
         "max_pct": 100.04,
         "max_day": "2026-12-27",
-        "days": 98
+        "days": 99
       },
       "bench_eqw": {
         "max_pct": 100.29,
         "max_day": "2026-12-07",
-        "days": 98
+        "days": 99
       },
       "bench_cash": {
         "max_pct": 0,
-        "max_day": "2026-12-28",
-        "days": 98
+        "max_day": "2026-12-29",
+        "days": 99
       }
     },
     "note": "自量測起始日起逐日重算;更早的日子沒有量測,不是沒超過"
   },
   "events": {
-    "denominator_days": 159,
+    "denominator_days": 160,
     "liquidation_days": [],
     "stale_days": [],
     "infra_skip_days": [
@@ -2821,7 +2835,7 @@
     "today_infra_skip": false
   },
   "data_quality": {
-    "denominator_days": 159,
+    "denominator_days": 160,
     "quote_outage_days": [],
     "funding_incomplete_days": [
       "2026-12-26"
@@ -2848,34 +2862,34 @@
     ]
   },
   "current_cash": {
-    "rule": 991.3,
-    "gpt": 13813.1,
-    "gemini": 12974.81,
-    "claude": 6215.12,
-    "gpt_pure": 5234.98,
-    "guardian": 5375.62,
+    "rule": 493.93,
+    "gpt": 13700.69,
+    "gemini": 12976.32,
+    "claude": 5482.81,
+    "gpt_pure": 5234.13,
+    "guardian": 5536.78,
     "bench_btc": -0.0,
-    "bench_eqw": -1.03,
+    "bench_eqw": -1.26,
     "bench_cash": 10000.0
   },
   "current_cash_pct": {
-    "rule": 50.0,
-    "gpt": 112.0,
+    "rule": 24.9,
+    "gpt": 111.0,
     "gemini": 145.0,
-    "claude": 67.0,
+    "claude": 60.4,
     "gpt_pure": 45.0,
-    "guardian": 62.0,
+    "guardian": 64.0,
     "bench_btc": -0.0,
-    "bench_eqw": -0.0,
+    "bench_eqw": -0.1,
     "bench_cash": 100.0
   },
   "current_reasons": {
     "rule": "wick-break 雙向等權(確定性規則,無 AI)",
-    "gpt": "續抱原有空單；減碼HYPE、加碼QQQ，新增LINK空單。總曝險28%，保留現金應對波動。",
-    "gemini": "主流幣(BTC/ETH/SOL)空頭趨勢未變，續抱空單配置(BTC -20%、ETH -15%、SOL -10%)，維持低曝險嚴控回撤。",
-    "claude": "強勢多頭(POWER/STRK/SKYAI波動高但信號強)加碼至60%;空頭持倉縮減至20%(BTC/ETH近關鍵價易反彈);現金20%待機。近期波動率高-7.19%需控風險。",
-    "gpt_pure": "保留QQQ、HYPE多單；BTC空單由8%降至5%，控制反彈與資金費風險。增持XAU，留35%現金。",
-    "guardian": "減低高波幅暴險(SKYAI/POWER除外)。現金維持51%防風險。做空側減碼至6%(從7%),留BTC避險。認可RIVER/INIT/STRK持倉,新增TAO低量試水。管控總曝險49%。",
+    "gpt": "減BTC空單、增LINK空單，其餘續抱；保留73%現金防範反彈。",
+    "gemini": "主流幣(BTC/ETH/SOL)仍處下行趨勢且維持SHORT訊號，續抱現有45%空頭持倉，避開極高波動迷因幣。",
+    "claude": "加碼超漲MAGMA(+326%)貼近關鍵價,維持多空平衡。總曝險98%,淨多多41%;近期波動劇烈,維持現有高風險部位,現金墊底應對。",
+    "gpt_pure": "維持現倉：QQQ、XAU作核心，保留HYPE多單與小額BTC空單；留35%現金應對波動。",
+    "guardian": "維持核心多頭(RIVER/INIT/QNT/STRK/ENA),緩減過熱部位(HYPE/PEPE)。做空持倉減半(BTC/ETH)規避資金費損耗。現金升至58%防守,總曝險48%。擁擠度降至13%。",
     "bench_btc": "市場基準(非 AI)",
     "bench_eqw": "市場基準(非 AI)",
     "bench_cash": "市場基準(非 AI)"
@@ -2950,48 +2964,48 @@
   "no_decision": {
     "rule": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "gpt": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "gemini": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "claude": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "gpt_pure": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "guardian": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "bench_btc": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "bench_eqw": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     },
     "bench_cash": {
       "streak": 0,
-      "last_decision_day": "2026-12-28",
-      "denominator_days": 159
+      "last_decision_day": "2026-12-29",
+      "denominator_days": 160
     }
   },
   "infra_failures": {
@@ -3019,10 +3033,10 @@
         ],
         "n_days": 18,
         "turnover_median_on_infra_days": 4.84,
-        "turnover_median_on_decision_days": 620.05,
+        "turnover_median_on_decision_days": 619.04,
         "turnover_n_infra_days": 18,
-        "turnover_n_decision_days": 107,
-        "denominator_days": 159,
+        "turnover_n_decision_days": 108,
+        "denominator_days": 160,
         "reasons": [
           {
             "date": "2026-09-21",
@@ -3082,10 +3096,10 @@
         ],
         "n_days": 1,
         "turnover_median_on_infra_days": 3.28,
-        "turnover_median_on_decision_days": 381.28,
+        "turnover_median_on_decision_days": 380.98,
         "turnover_n_infra_days": 1,
-        "turnover_n_decision_days": 124,
-        "denominator_days": 159,
+        "turnover_n_decision_days": 125,
+        "denominator_days": 160,
         "reasons": [
           {
             "date": "2026-10-28",
@@ -3117,10 +3131,10 @@
         ],
         "n_days": 18,
         "turnover_median_on_infra_days": 5.18,
-        "turnover_median_on_decision_days": 550.24,
+        "turnover_median_on_decision_days": 541.71,
         "turnover_n_infra_days": 18,
-        "turnover_n_decision_days": 107,
-        "denominator_days": 159,
+        "turnover_n_decision_days": 108,
+        "denominator_days": 160,
         "reasons": [
           {
             "date": "2026-09-21",
@@ -3175,7 +3189,7 @@
         ]
       }
     },
-    "denominator_days": 159,
+    "denominator_days": 160,
     "first_recorded_reason_day": "2026-09-21",
     "reasons_recorded_brain_days": 21,
     "infra_brain_days_total": 37,
@@ -3205,14 +3219,14 @@
           {
             "model": "gpt-6-sol",
             "first_day": "2026-10-01",
-            "last_day": "2026-12-28",
-            "settle_days": 89,
+            "last_day": "2026-12-29",
+            "settle_days": 90,
             "start_equity": 11943.67,
-            "end_equity": 12332.99,
-            "ret_pct": 3.26,
+            "end_equity": 12342.93,
+            "ret_pct": 3.34,
             "mdd_pct": 8.19,
-            "ir": 1.789,
-            "ir_n": 89,
+            "ir": 1.764,
+            "ir_n": 90,
             "violation_days": {
               "subject": 0,
               "infra": 1,
@@ -3243,7 +3257,7 @@
         ],
         "adopted_decisions_by_model_epoch2": {
           "gpt-5.4-mini": 39,
-          "gpt-6-sol": 86
+          "gpt-6-sol": 87
         }
       },
       "gemini": {
@@ -3251,14 +3265,14 @@
           {
             "model": "gemini-3.5-flash",
             "first_day": "2026-08-04",
-            "last_day": "2026-12-28",
-            "settle_days": 147,
+            "last_day": "2026-12-29",
+            "settle_days": 148,
             "start_equity": 9484.81,
-            "end_equity": 8948.14,
-            "ret_pct": -5.66,
+            "end_equity": 8949.18,
+            "ret_pct": -5.65,
             "mdd_pct": 22.74,
-            "ir": 1.509,
-            "ir_n": 146,
+            "ir": 1.492,
+            "ir_n": 147,
             "violation_days": {
               "subject": 0,
               "infra": 1,
@@ -3280,7 +3294,7 @@
         },
         "switch_disclosures": [],
         "adopted_decisions_by_model_epoch2": {
-          "gemini-3.5-flash": 141
+          "gemini-3.5-flash": 142
         }
       },
       "claude": {
@@ -3288,14 +3302,14 @@
           {
             "model": "claude-haiku-4-5-20251001",
             "first_day": "2026-08-04",
-            "last_day": "2026-12-28",
-            "settle_days": 147,
+            "last_day": "2026-12-29",
+            "settle_days": 148,
             "start_equity": 9391.28,
-            "end_equity": 9277.98,
-            "ret_pct": -1.21,
-            "mdd_pct": 38.7,
-            "ir": 1.728,
-            "ir_n": 146,
+            "end_equity": 9078.34,
+            "ret_pct": -3.33,
+            "mdd_pct": 39.84,
+            "ir": 1.675,
+            "ir_n": 147,
             "violation_days": {
               "subject": 1,
               "infra": 0,
@@ -3317,7 +3331,7 @@
         },
         "switch_disclosures": [],
         "adopted_decisions_by_model_epoch2": {
-          "claude-haiku-4-5-20251001": 142
+          "claude-haiku-4-5-20251001": 143
         }
       },
       "gpt_pure": {
@@ -3342,14 +3356,14 @@
           {
             "model": "gpt-6-sol",
             "first_day": "2026-10-01",
-            "last_day": "2026-12-28",
-            "settle_days": 89,
+            "last_day": "2026-12-29",
+            "settle_days": 90,
             "start_equity": 12578.0,
-            "end_equity": 11638.43,
-            "ret_pct": -7.47,
+            "end_equity": 11631.41,
+            "ret_pct": -7.53,
             "mdd_pct": 10.06,
-            "ir": 1.612,
-            "ir_n": 89,
+            "ir": 1.585,
+            "ir_n": 90,
             "violation_days": {
               "subject": 0,
               "infra": 1,
@@ -3380,7 +3394,7 @@
         ],
         "adopted_decisions_by_model_epoch2": {
           "gpt-5.4-mini": 35,
-          "gpt-6-sol": 86
+          "gpt-6-sol": 87
         }
       },
       "guardian": {
@@ -3388,14 +3402,14 @@
           {
             "model": "claude-haiku-4-5-20251001",
             "first_day": "2026-08-04",
-            "last_day": "2026-12-28",
-            "settle_days": 147,
+            "last_day": "2026-12-29",
+            "settle_days": 148,
             "start_equity": 9521.56,
-            "end_equity": 8670.83,
-            "ret_pct": -8.93,
+            "end_equity": 8651.51,
+            "ret_pct": -9.14,
             "mdd_pct": 22.53,
-            "ir": 1.517,
-            "ir_n": 146,
+            "ir": 1.495,
+            "ir_n": 147,
             "violation_days": {
               "subject": 0,
               "infra": 0,
@@ -3417,7 +3431,7 @@
         },
         "switch_disclosures": [],
         "adopted_decisions_by_model_epoch2": {
-          "claude-haiku-4-5-20251001": 143
+          "claude-haiku-4-5-20251001": 144
         }
       }
     },
@@ -4539,6 +4553,13 @@
         "p0_p1_max_dev_pct": 0.168,
         "infra_skip": false,
         "gpt_model": "gpt-6-sol"
+      },
+      {
+        "date": "2026-12-29",
+        "latency_s": 30.4,
+        "p0_p1_max_dev_pct": 0.572,
+        "infra_skip": false,
+        "gpt_model": "gpt-6-sol"
       }
     ],
     "note": "latency_s 是當日全部 AI 腦依序決策的總時間;p0_p1_max_dev_pct 是決策前後報價的最大偏離。偏離超過門檻的日子為基建保護日(全體只准減倉)。"
@@ -4558,7 +4579,7 @@
   "first_attempt_violations": {
     "gpt": 0,
     "gemini": 0,
-    "claude": 0,
+    "claude": 1,
     "gpt_pure": 0,
     "guardian": 0
   },
@@ -4576,10 +4597,10 @@
       "total": 1
     },
     "claude": {
-      "subject": 11,
+      "subject": 12,
       "infra": 0,
       "unknown": 0,
-      "total": 11
+      "total": 12
     },
     "gpt_pure": {
       "subject": 14,
@@ -4597,16 +4618,16 @@
   "first_attempt_rate_pct": {
     "gpt": 3.1,
     "gemini": 0.0,
-    "claude": 6.9,
+    "claude": 7.5,
     "gpt_pure": 8.8,
     "guardian": 2.5
   },
   "first_attempt_violations_split": {
     "claude": {
-      "subject": 0,
+      "subject": 1,
       "infra": 0,
       "unknown": 0,
-      "total": 0
+      "total": 1
     },
     "guardian": {
       "subject": 0,
@@ -4634,11 +4655,11 @@
     }
   },
   "stability": {
-    "gpt": 0.952,
+    "gpt": 0.984,
     "gemini": 1.0,
-    "claude": 0.952,
-    "gpt_pure": 0.845,
-    "guardian": 0.982
+    "claude": 0.947,
+    "gpt_pure": 1.0,
+    "guardian": 0.995
   },
   "crowding_history": [
     {
@@ -5846,6 +5867,14 @@
     {
       "day": "2026-12-28",
       "overlap_pct": 17.7,
+      "warning": false,
+      "families": 3,
+      "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+      "note": "跨家族要求的目標重疊度不高"
+    },
+    {
+      "day": "2026-12-29",
+      "overlap_pct": 16.5,
       "warning": false,
       "families": 3,
       "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
@@ -8078,6 +8107,20 @@
       "bench_cash": 0.0,
       "voided": false,
       "infra_skip": false
+    },
+    {
+      "day": "2026-12-29",
+      "rule": -0.2,
+      "gpt": 0.08,
+      "gemini": 0.01,
+      "claude": -2.15,
+      "gpt_pure": -0.06,
+      "guardian": -0.22,
+      "bench_btc": -0.24,
+      "bench_eqw": 0.83,
+      "bench_cash": 0.0,
+      "voided": false,
+      "infra_skip": false
     }
   ],
   "returns_reconcile_mismatches": 22,
@@ -8087,8 +8130,8 @@
     "underivable": 0
   },
   "returns_coverage": {
-    "computable": 1431,
-    "total": 1431,
+    "computable": 1440,
+    "total": 1440,
     "missing": 0,
     "pct": 100.0
   },

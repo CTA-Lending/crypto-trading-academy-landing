@@ -1,6 +1,148 @@
 {
   "days": [
     {
+      "day": "2026-12-29",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 16.5,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "MAGMA": 12.5,
+            "HOME": 12.5,
+            "RIVER": 12.5,
+            "POWER": 12.5,
+            "INIT": 12.5,
+            "STRK": 12.5,
+            "SKYAI": 12.5,
+            "AKE": -12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -0.2,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -6.0,
+            "QQQ": 6.0,
+            "ETH": -5.0,
+            "LINK": -4.0,
+            "SOL": -2.0,
+            "HYPE": 2.0,
+            "BNB": -2.0
+          },
+          "reason": "減BTC空單、增LINK空單，其餘續抱；保留73%現金防範反彈。",
+          "outcome": 0.08,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -20.0,
+            "ETH": -15.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣(BTC/ETH/SOL)仍處下行趨勢且維持SHORT訊號，續抱現有45%空頭持倉，避開極高波動迷因幣。",
+          "outcome": 0.01,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "MAGMA": 8.0,
+            "POWER": 10.0,
+            "STRK": 9.7,
+            "QNT": 8.3,
+            "RIVER": 6.4,
+            "ENA": 7.1,
+            "INIT": 4.7,
+            "SKYAI": 2.6,
+            "1000PEPE": 2.0,
+            "SOXL": 3.2,
+            "QQQ": 3.1,
+            "TAO": 2.0,
+            "BTC": -8.2,
+            "ETH": -6.1,
+            "SOL": -4.1,
+            "NEAR": -3.1,
+            "MU": -2.0,
+            "DOGE": -2.0,
+            "LINK": -2.0
+          },
+          "reason": "加碼超漲MAGMA(+326%)貼近關鍵價,維持多空平衡。總曝險98%,淨多多41%;近期波動劇烈,維持現有高風險部位,現金墊底應對。",
+          "outcome": -2.15,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "QQQ": 30.1,
+            "XAU": 19.9,
+            "HYPE": 10.0,
+            "BTC": -5.0
+          },
+          "reason": "維持現倉：QQQ、XAU作核心，保留HYPE多單與小額BTC空單；留35%現金應對波動。",
+          "outcome": -0.06,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "RIVER": 8.0,
+            "INIT": 5.0,
+            "QNT": 5.0,
+            "STRK": 4.0,
+            "ENA": 4.0,
+            "SOXL": 3.0,
+            "ZEC": 3.0,
+            "HYPE": 3.0,
+            "1000PEPE": 2.0,
+            "QQQ": 2.0,
+            "TAO": 2.0,
+            "BTC": -2.0,
+            "ETH": -1.0,
+            "XAU": -1.0,
+            "UNI": -1.0
+          },
+          "reason": "維持核心多頭(RIVER/INIT/QNT/STRK/ENA),緩減過熱部位(HYPE/PEPE)。做空持倉減半(BTC/ETH)規避資金費損耗。現金升至58%防守,總曝險48%。擁擠度降至13%。",
+          "outcome": -0.22,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -0.24,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "MAGMA": 10.0,
+            "HOME": 10.0,
+            "RIVER": 10.0,
+            "POWER": 10.0,
+            "INIT": 10.0,
+            "STRK": 10.0,
+            "SKYAI": 10.0,
+            "AKE": 10.0,
+            "NEAR": 10.0,
+            "ENA": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.83,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2026-12-28",
       "next_day": null,
       "crowding": {
@@ -24969,5 +25111,5 @@
       }
     }
   ],
-  "total_days": 159
+  "total_days": 160
 }
