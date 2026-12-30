@@ -1,6 +1,31 @@
 {
- "days": 120,
+ "days": 121,
  "records": [
+  {
+   "asOf": "2026-12-29",
+   "changeD1": -5.9,
+   "changeD14": -0.9,
+   "changeD30": 2.1,
+   "changeD7": -11.2,
+   "dataOk": true,
+   "eventDefVersion": "event-definition-v1.0",
+   "generatedAtUtc": "2026-12-30T01:35:42Z",
+   "layers": {
+    "B": 48.8,
+    "L": 25.2,
+    "R": 58.9,
+    "S": 25.0,
+    "V": 37.1
+   },
+   "revision": 1,
+   "score": 40.1,
+   "scoreVersion": "score-v1.0",
+   "stageCode": "contraction",
+   "stageDesc": "山寨整體近 30 天下跌超過一成",
+   "stageName": "收縮",
+   "universeCount": 366,
+   "universeVersion": "universe-v1.1"
+  },
   {
    "asOf": "2026-12-28",
    "changeD1": 7.2,
@@ -3027,5 +3052,5 @@
    "universeVersion": "universe-v1.1"
   }
  ],
- "records_total": 121
+ "records_total": 122
 }
