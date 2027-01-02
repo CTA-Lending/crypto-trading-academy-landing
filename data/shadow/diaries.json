@@ -1,6 +1,152 @@
 {
   "days": [
     {
+      "day": "2027-01-02",
+      "next_day": null,
+      "crowding": {
+        "overlap_pct": 14.5,
+        "warning": false,
+        "families": 3,
+        "measures": "各腦**要求的目標配置**,不是帳本上的實際持倉;算在成交之前",
+        "note": "跨家族要求的目標重疊度不高"
+      },
+      "entries": {
+        "rule": {
+          "alloc": {
+            "MAGMA": 12.5,
+            "STRK": 12.5,
+            "HOME": 12.5,
+            "INIT": 12.5,
+            "AKE": 12.5,
+            "POWER": 12.5,
+            "SKYAI": -12.5,
+            "ZEC": 12.5
+          },
+          "reason": "wick-break 雙向等權(確定性規則,無 AI)",
+          "outcome": -0.47,
+          "outcome_status": "ok"
+        },
+        "gpt": {
+          "alloc": {
+            "BTC": -7.5,
+            "ETH": -6.6,
+            "XAG": 4.9,
+            "HYPE": 3.9,
+            "LINK": -3.8,
+            "SOL": -3.8,
+            "BNB": -2.8
+          },
+          "reason": "續抱現有多空部位，不追逐高波動幣；維持約33%曝險與充足現金，觀察訊號變化。",
+          "outcome": 1.14,
+          "outcome_status": "ok"
+        },
+        "gemini": {
+          "alloc": {
+            "BTC": -15.0,
+            "ETH": -10.0,
+            "SOL": -10.0
+          },
+          "reason": "主流幣種(BTC/ETH/SOL)維持空頭趨勢訊號，近期空單獲利穩定，續抱並微幅加碼空單，高現金因應波動。",
+          "outcome": 1.73,
+          "outcome_status": "ok"
+        },
+        "claude": {
+          "alloc": {
+            "MAGMA": 16.0,
+            "STRK": 9.0,
+            "BTC": -6.0,
+            "POWER": 5.0,
+            "INIT": 4.0,
+            "ENA": 4.0,
+            "NEAR": 3.0,
+            "ETH": -3.0,
+            "HOME": 3.0,
+            "ZEC": 3.0,
+            "UNI": 2.0,
+            "HYPE": 2.0,
+            "QQQ": -2.0,
+            "SOL": -1.5,
+            "XAG": 2.0,
+            "1000PEPE": 1.5,
+            "LINK": -0.5,
+            "DOGE": -0.5,
+            "CL": 1.5,
+            "XAU": -1.0
+          },
+          "reason": "持現有多頭核心(MAGMA+STRK強勢),略減空單避免牛市風險。波動率極高需降曝險至81%。加碼商品(CL/XAU)對沖,輕減做空規模以應多頭信號。現金留 19%應急。",
+          "outcome": 1.74,
+          "outcome_status": "ok"
+        },
+        "gpt_pure": {
+          "alloc": {
+            "QQQ": 29.8,
+            "XAU": 25.1
+          },
+          "reason": "維持現有QQQ與XAU持倉，保留45.1%現金；多數幣近30日走弱，高漲幅幣波動過大。",
+          "outcome": -0.43,
+          "outcome_status": "ok"
+        },
+        "guardian": {
+          "alloc": {
+            "BTC": -5.0,
+            "ETH": -4.0,
+            "SOL": -3.0,
+            "BNB": -3.0,
+            "QQQ": -2.0,
+            "STRK": 6.0,
+            "INIT": 5.0,
+            "ZEC": 4.0,
+            "QNT": 3.0,
+            "ENA": 3.0,
+            "NEAR": 2.0,
+            "UNI": 2.0,
+            "HYPE": 2.0,
+            "XAG": 2.0,
+            "1000PEPE": 2.0,
+            "XAU": -2.0,
+            "LINK": -1.0,
+            "DOGE": -1.0,
+            "TAO": -1.0,
+            "SOXL": 1.0
+          },
+          "reason": "減空單(BTC/ETH/SOL/BNB)降暴險,止損XRP/TAO/LINK;強化多頭(STRK/INIT/ZEC)追結構信號;維持20%現金緩衝,控制擁擠度,存活優先。",
+          "outcome": 0.53,
+          "outcome_status": "ok"
+        },
+        "bench_btc": {
+          "alloc": {
+            "BTC": 100.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -5.65,
+          "outcome_status": "ok"
+        },
+        "bench_eqw": {
+          "alloc": {
+            "MAGMA": 10.0,
+            "STRK": 10.0,
+            "HOME": 10.0,
+            "INIT": 10.0,
+            "AKE": 10.0,
+            "POWER": 10.0,
+            "SKYAI": 10.0,
+            "ZEC": 10.0,
+            "RIVER": 10.0,
+            "DOGE": 10.0
+          },
+          "reason": "市場基準(非 AI)",
+          "outcome": -2.46,
+          "outcome_status": "ok"
+        },
+        "bench_cash": {
+          "alloc": {},
+          "reason": "市場基準(非 AI)",
+          "outcome": 0.0,
+          "outcome_status": "ok"
+        }
+      }
+    },
+    {
       "day": "2027-01-01",
       "next_day": null,
       "crowding": {
@@ -25540,5 +25686,5 @@
       }
     }
   ],
-  "total_days": 163
+  "total_days": 164
 }
